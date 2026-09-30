@@ -60,8 +60,8 @@ its primary use as an E-Ink picture frame.
 
 ## Main Components
 
-| Component | Part | Function | Connection 
-|---|---|---|
+| Component | Part | Function | Connection |
+|---|---|---|---|
 | Main MCU | ESP32-S3-MINI | Main controller | USB, SPI, i2c, SDMMC, WiFi, Bluetooth,... |
 | Battery charger | BQ25601 | Li-Ion/Li-Po charging and power-path management | i2c | 
 | 3.3 V LDOs | ME | 3.3 V supply generation | - |
