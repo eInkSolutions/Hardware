@@ -1,2 +1,78 @@
-# Hardware
-Everything related to the hardware part of the eInk project
+# E-Ink Display Frame – Hardware
+
+Custom ESP32-S3 based hardware platform for a battery-powered E-Ink display frame.
+
+This document describes the hardware, electrical connections, power architecture,
+interfaces and major components of the PCB.
+
+> **Scope:** This README documents the hardware only. Software, firmware,
+> communication protocols and image-processing pipelines are not covered here.
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Main Components](#main-components)
+- [Block Diagram](#block-diagram)
+- [Power Architecture](#power-architecture)
+- [Main Controller](#main-controller)
+- [E-Ink Displays](#e-ink-displays)
+- [MicroSD Card](#microsd-card)
+- [Battery and Charging](#battery-and-charging)
+- [Motion Sensor](#motion-sensor)
+- [USB-C](#usb-c)
+- [Status LEDs](#status-leds)
+- [Buttons and Switches](#buttons-and-switches)
+- [Expansion Interfaces](#expansion-interfaces)
+- [GPIO Assignment](#gpio-assignment)
+- [PCB Design](#pcb-design)
+- [Assembly](#assembly)
+- [Bill of Materials](#bill-of-materials)
+- [Revision History](#revision-history)
+
+---
+
+## Overview
+
+The PCB is a custom 4-layer board designed around an ESP32-S3 module.
+
+The hardware provides:
+
+- ESP32-S3 main controller
+- 7.3" E-Ink display interface
+- Secondary display interface
+- MicroSD card storage
+- Li-Ion/Li-Po battery support
+- USB-C power input
+- Battery charging and power-path management
+- 3.3 V regulated supply
+- Accelerometer
+- Status LEDs
+- Reset and boot buttons
+- Additional GPIO expansion
+- SPI and I²C interfaces
+- Battery voltage monitoring
+
+The PCB is designed as a general-purpose embedded platform in addition to
+its primary use as an E-Ink picture frame.
+
+---
+
+## Main Components
+
+| Component | Part | Function |
+|---|---|---|
+| Main MCU | ESP32-S3 | Main controller |
+| Battery charger | BQ25601 | Li-Ion/Li-Po charging and power-path management |
+| 3.3 V regulator | [Part number] | 3.3 V supply generation |
+| Accelerometer | LIS3DH | Motion/orientation detection |
+| Storage | MicroSD | Image/data storage |
+| Main display | 7.3" E-Ink | Primary display |
+| Secondary display | [Part number] | Secondary display |
+| USB connector | USB-C | Power and USB connection |
+| Battery connector | [Part number] | External battery connection |
+
+---
+
+## Block Diagram
