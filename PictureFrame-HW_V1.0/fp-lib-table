@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "FPC") (type "KiCad") (uri "/home/zaske/Nextcloud/Synced/Projekte/Electronics/KiCAD_libs/pretty/FPC.pretty") (options "") (descr ""))
+)
