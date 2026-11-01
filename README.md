@@ -76,6 +76,9 @@ its primary use as an E-Ink picture frame.
 
 ## Block Diagram
 ![Block Diagram](https://github.com/eInkSolutions/Hardware/blob/main/Images/Blockdiagram_grob.drawio.png)
+## Power Architecture
 ![Block Diagram detailed Power Path](https://github.com/eInkSolutions/Hardware/blob/main/Images/Blockdiagram_pwerpath.drawio.png))
+
+
 
 
