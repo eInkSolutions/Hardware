@@ -48,7 +48,7 @@ The hardware provides:
 - Battery charging and power-path management
 - 3.3 V regulated supplies (LDOs)
 - Accelerometer
-- Status LEDs
+- Status LEDs (BatteryManager)
 - Reset and boot buttons
 - Additional GPIO expansion
 - SPI and I²C interfaces
@@ -62,16 +62,20 @@ its primary use as an E-Ink picture frame.
 
 | Component | Part | Function | Connection |
 |---|---|---|---|
-| Main MCU | ESP32-S3-MINI | Main controller | USB, SPI, i2c, SDMMC, WiFi, Bluetooth,... |
+| Main MCU | ESP32-S3-MINI | Main controller | USB-c, SPI, i2c, SDMMC, WiFi, Bluetooth,... |
 | Battery charger | BQ25601 | Li-Ion/Li-Po charging and power-path management | i2c | 
 | 3.3 V LDOs | ME | 3.3 V supply generation | - |
 | Accelerometer | LIS3DH | Motion/orientation detection | i2c |
 | Storage | MicroSD | Image/data storage | SDMMC-4Bit |
-|  E-Ink display | 7.3" E-Ink | Primary display | SPI |
-|  E-Ink display | 15.3" E-Ink | Secondary display | SPI |
+|  E-Ink display connector and periphery | 7.3" E-Ink | display | SPI |
+|  E-Ink display connector and periphery| 15.3" E-Ink | display | SPI |
 | USB connector | USB-C | Power and USB connection | USB 2.0 |
-| Battery connector | 3-Pin JST | External battery connection | - |
+| Battery connector | 3-Pin JST | External battery connection | NTC Temp. detection supported|
 
 ---
 
 ## Block Diagram
+![Block Diagram](https://github.com/eInkSolutions/Hardware/blob/main/Images/Blockdiagram_grob.drawio.png)
+![Block Diagram detailed Power Path]([https://github.com/eInkSolutions/Hardware/blob/main/Images/Blockdiagram.drawio.png](https://github.com/eInkSolutions/Hardware/blob/main/Images/Blockdiagram_pwerpath.drawio.png))
+
+
