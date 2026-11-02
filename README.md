@@ -145,7 +145,7 @@ The three auxiliary analog input pins of the LIS3DH are accessible via a dedicat
 ## GPIO assignment
 The following table provides an overview of the ESP32-S3 GPIO assignments
 and their connections to the individual components.
-
 ![GPIO assignment](https://github.com/eInkSolutions/Hardware/blob/main/Images/PinningList_ESP32-S3.png)
+[PinningList_ESP32-S3.ods](https://github.com/eInkSolutions/Hardware/blob/main/PictureFrame-HW_V1.0/PinningList_ESP32-S3.ods)
 
 
