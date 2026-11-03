@@ -1,4 +1,5 @@
 # E-Ink Display Frame – Hardware
+![3D-Picture of PCB](https://github.com/eInkSolutions/Hardware/blob/main/Images/E-Ink_Bilderrahmen3D.png)
 
 Custom ESP32-S3 based hardware platform for a battery-powered E-Ink display frame.
 
@@ -142,10 +143,49 @@ Additionally, a dedicated SPI connector is available, allowing external SPI-base
 
 The three auxiliary analog input pins of the LIS3DH are accessible via a dedicated pin header, allowing external analog signals to be connected for additional sensing applications.
 
-## GPIO assignment
-The following table provides an overview of the ESP32-S3 GPIO assignments
-and their connections to the individual components.
-![GPIO assignment](https://github.com/eInkSolutions/Hardware/blob/main/Images/PinningList_ESP32-S3.png)
-[PinningList_ESP32-S3.ods](https://github.com/eInkSolutions/Hardware/blob/main/PictureFrame-HW_V1.0/PinningList_ESP32-S3.ods)
+## GPIO Assignment
 
+The following table provides an overview of the ESP32-S3 GPIO assignments and their connections to the individual components.
+
+![GPIO Assignment](https://github.com/eInkSolutions/Hardware/blob/main/Images/PinningList_ESP32-S3.png)
+
+The original spreadsheet is also available for download: [PinningList_ESP32-S3.ods](https://github.com/eInkSolutions/Hardware/blob/main/PictureFrame-HW_V1.0/PinningList_ESP32-S3.ods).
+
+## PCB Design
+
+The PCB features a four-layer stack-up:
+
+- **Top layer:** Signal routing and component placement
+- **Layer 2:** Solid ground plane
+- **Layer 3:** Power distribution
+- **Bottom layer:** Signal routing
+
+Most components are placed on the top side of the PCB. Only the two FPC connectors for the displays are located on the bottom side.
+
+The PCB layout is available below:
+
+- [Top Layer](https://github.com/eInkSolutions/Hardware/blob/main/Images/Layout_Top.pdf)
+- [Bottom Layer](https://github.com/eInkSolutions/Hardware/blob/main/Images/Layout_Bottom.pdf)
+
+For the complete PCB layout and schematics, see the [KiCad project](https://github.com/eInkSolutions/Hardware/blob/main/PictureFrame-HW_V1.0/).
+
+## Assembly
+
+The PCB was ordered from JLCPCB with most components already assembled (PCBA). Only a few larger components and through-hole (THT) components require additional manual assembly:
+
+- **USB-C connector**
+- **50-pin and 60-pin FPC connectors**
+- **Main power switch**
+- **Reset button**
+- **Boot button**
+
+## Bill of Materials
+
+The complete Bill of Materials (BOM) is available in the KiCad project.
+
+## Revision History
+
+| Revision | Date | Description |
+|---|---|---|
+| V1.0 | 2026-09-30 | Initial hardware release. |
 
