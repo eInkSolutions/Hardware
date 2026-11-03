@@ -1,6 +1,4 @@
 # E-Ink Display Frame – Hardware
-![3D-Picture of PCB](https://github.com/eInkSolutions/Hardware/blob/main/Images/E-Ink_Bilderrahmen3D.png)
-
 Custom ESP32-S3 based hardware platform for a battery-powered E-Ink display frame.
 
 This document describes the hardware, electrical connections, power architecture,
@@ -8,6 +6,8 @@ interfaces and major components of the PCB.
 
 > **Scope:** This README documents the hardware only. Software, firmware,
 > communication protocols and image-processing pipelines are not covered here.
+
+![3D-Picture of PCB](https://github.com/eInkSolutions/Hardware/blob/main/Images/E-Ink_Bilderrahmen3D.png)
 
 ---
 
