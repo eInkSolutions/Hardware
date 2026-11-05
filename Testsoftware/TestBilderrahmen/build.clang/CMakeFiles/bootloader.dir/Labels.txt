@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/workspace/TestBilderrahmen/build.clang/CMakeFiles/bootloader
+/workspace/TestBilderrahmen/build.clang/CMakeFiles/bootloader.rule
+/workspace/TestBilderrahmen/build.clang/CMakeFiles/bootloader-complete.rule
+/workspace/TestBilderrahmen/build.clang/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/workspace/TestBilderrahmen/build.clang/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/workspace/TestBilderrahmen/build.clang/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/workspace/TestBilderrahmen/build.clang/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/workspace/TestBilderrahmen/build.clang/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/workspace/TestBilderrahmen/build.clang/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/workspace/TestBilderrahmen/build.clang/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

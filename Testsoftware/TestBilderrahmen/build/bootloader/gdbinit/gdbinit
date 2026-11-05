@@ -1,0 +1,2 @@
+source /workspace/TestBilderrahmen/build/bootloader/gdbinit/symbols
+source /workspace/TestBilderrahmen/build/bootloader/gdbinit/connect

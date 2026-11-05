@@ -1,0 +1,102 @@
+Command: /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /workspace/TestBilderrahmen/build/TestBilderrahmen.elf /workspace/TestBilderrahmen/build/bootloader/bootloader.elf -m '/opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python' '/opt/esp/idf/tools/idf.py'
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size availaESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4004883e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f54
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.2-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Oct 29 2026 09:19:00[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.4[0m
+[0;32mI (32) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0ab94h ( 43924) map[0m
+[0;32mI (95) esp_image: segment 1: paddr=0001abbc vaddr=3fc90700 size=03128h ( 12584) load[0m
+[0;32mI (98) esp_image: segment 2: paddr=0001dcec vaddr=40374000 size=0232ch (  9004) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=182e8h ( 99048) map[0m
+[0;32mI (127) esp_image: segment 4: paddr=00038310 vaddr=4037632c size=0a358h ( 41816) load[0m
+[0;32mI (137) esp_image: segment 5: paddr=00042670 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (143) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (143) boot: Disabling RNG early entropy source...[0m
+[0;32mI (155) cpu_start: Multicore app[0m
+[0;32mI (163) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (164) cpu_start: Pro cpu start user code[0m
+[0;32mI (164) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (166) app_init: Application information:[0m
+[0;32mI (169) app_init: Project name:     TestBilderrahmen[0m
+[0;32mI (174) app_init: App version:      1[0m
+[0;32mI (177) app_init: Compile time:     Oct 29 2026 09:19:15[0m
+[0;32mI (182) app_init: ELF file SHA256:  d98415af9...[0m
+[0;32mI (187) app_init: ESP-IDF:          v6.0.2-dirty[0m
+[0;32mI (191) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (195) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (199) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (203) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (209) heap_init: At 3FC941F0 len 00055520 (341 KiB): RAM[0m
+[0;32mI (214) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (219) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (225) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (231) spi_flash: detected chip: gd[0m
+[0;32mI (233) spi_flash: flash io: dio[0m
+[0;33mW (236) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (249) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (255) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (262) main_task: Started on CPU0[0m
+[0;32mI (262) main_task: Calling app_main()[0m
+[0;32mI (272) LIS3DH: LIS3DH detected![0m
+[0;32mI (272) LIS3DH: LIS3DH initilaised successfull[0m
+[0;32mI (272) BQ25601: BQ25601 detected![0m
+[1;31mE (282) BQ25601: Reg00 is: 0x04[0m
+[0;32mI (282) MAIN: X: 0.033 g | Y: -0.002 g | Z: 1.039 g[0m
+[0;32mI (382) MAIN: X: 0.032 g | Y: 0.001 g | Z: 1.044 g[0m
+[0;32mI (482) MAIN: X: 0.034 g | Y: 0.000 g | Z: 1.040 g[0m
+[0;32mI (582) MAIN: X: 0.033 g | Y: 0.000 g | Z: 1.046 g[0m
+[0;32mI (682) MAIN: X: 0.035 g | Y: 0.002 g | Z: 1.041 g[0m
+[0;32mI (782) MAIN: X: 0.030 g | Y: -0.001 g | Z: 1.041 g[0m
+[0;32mI (882) MAIN: X: 0.035 g | Y: 0.001 g | Z: 1.047 g[0m
+[0;32mI (982) MAIN: X: 0.035 g | Y: -0.006 g | Z: 1.037 g[0m
+[0;32mI (1082) MAIN: X: 0.032 g | Y: 0.000 g | Z: 1.040 g[0m
+[0;32mI (1182) MAIN: X: 0.032 g | Y: -0.002 g | Z: 1.045 g[0m
+[0;32mI (1282) MAIN: X: 0.031 g | Y: 0.002 g | Z: 1.040 g[0m
+[0;32mI (1382) MAIN: X: 0.031 g | Y: 0.003 g | Z: 1.043 g[0m
+[0;32mI (1482) MAIN: X: 0.028 g | Y: -0.001 g | Z: 1.042 g[0m
+[0;32mI (1582) MAIN: X: 0.035 g | Y: 0.000 g | Z: 1.040 g[0m
+[0;32mI (1682) MAIN: X: 0.030 g | Y: 0.004 g | Z: 1.038 g[0m
+[0;32mI (1782) MAIN: X: 0.033 g | Y: 0.004 g | Z: 1.044 g[0m
+[0;32mI (1882) MAIN: X: 0.034 g | Y: 0.001 g | Z: 1.046 g[0m
+[0;32mI (1982) MAIN: X: 0.032 g | Y: 0.003 g | Z: 1.039 g[0m
+[0;32mI (2082) MAIN: X: 0.032 g | Y: 0.000 g | Z: 1.044 g[0m
+[0;32mI (2182) MAIN: X: 0.031 g | Y: -0.002 g | Z: 1.047 g[0m
+[0;32mI (2282) MAIN: X: 0.033 g | Y: 0.003 g | Z: 1.042 g[0m
+[0;32mI (2382) MAIN: X: 0.032 g | Y: 0.002 g | Z: 1.041 g[0m
+[0;32mI (2482) MAIN: X: 0.032 g | Y: 0.002 g | Z: 1.041 g[0m
+[0;32mI (2582) MAIN: X: 0.035 g | Y: 0.004 g | Z: 1.044 g[0m
+[0;32mI (2682) MAIN: X: 0.031 g | Y: 0.000 g | Z: 1.042 g[0m
+[0;32mI (2782) MAIN: X: 0.032 g | Y: 0.001 g | Z: 1.045 g[0m
+[0;32mI (2882) MAIN: X: 0.044 g | Y: -0.002 g | Z: 1.047 g[0m
+[0;32mI (2982) MAIN: X: 0.035 g | Y: 0.000 g | Z: 1.046 g[0m
+[0;32mI (3082) MAIN: X: 0.030 g | Y: 0.002 g | Z: 1.047 g[0m
+[0;32mI (3182) MAIN: X: 0.029 g | Y: 0.004 g | Z: 1.047 g[0m
+[0;32mI (3282) MAIN: X: 0.031 g | Y: 0.000 g | Z: 1.047 g[0m
+[0;32mI (3382) MAIN: X: 0.033 g | Y: -0.001 g | Z: 1.043 g[0m
+[0;32mI (3482) MAIN: X: 0.032 g | Y: 0.000 g | Z: 1.044 g[0m
+[0;32mI (3582) MAIN: X: 0.030 g | Y: 0.003 g | Z: 1.039 g[0m
+[0;32mI (3682) MAIN: X: 0.030 g | Y: 0.000 g | Z: 1.043 g[0m
+[0;32mI (3782) MAIN: X: 0.032 g | Y: 0.002 g | Z: 1.054 g[0m
+[0;32mI (3882) MAIN: X: 0.030 g | Y: -0.001 g | Z: 1.044 g[0m
+[0;32mI (3982) MAIN: X: 0.033 g | Y: 0.003 g | Z: 1.042 g[0m
+[0;32mI (4082) MAIN: X: 0.033 g | Y: -0.002 g | Z: 1.044 g[0m

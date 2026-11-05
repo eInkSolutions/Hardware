@@ -1,0 +1,2 @@
+source /workspace/TestBilderrahmen/build.clang/gdbinit/symbols
+source /workspace/TestBilderrahmen/build.clang/gdbinit/connect
