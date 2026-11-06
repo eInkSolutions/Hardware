@@ -42,7 +42,7 @@ The hardware provides:
 
 - ESP32-S3 main controller
 - 7.3" E-Ink display interface
-- 15.3" E-Ink display interface
+- 13.3" E-Ink display interface
 - MicroSD card storage
 - Li-Po battery support
 - USB-C power input
