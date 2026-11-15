@@ -31,7 +31,7 @@ interfaces and major components of the PCB.
 - [Assembly](#assembly)
 - [Bill of Materials](#bill-of-materials)
 - [Revision History](#revision-history)
-- [Planned Features and Improvements (V2)](#planned-features-and-improvements-(v2))
+- [Planned Features and Improvements (V2)](#planned-features-and-improvements-v2)
   
 
 ---
