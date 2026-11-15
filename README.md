@@ -31,6 +31,8 @@ interfaces and major components of the PCB.
 - [Assembly](#assembly)
 - [Bill of Materials](#bill-of-materials)
 - [Revision History](#revision-history)
+- [Planned Features and Improvements (V2)](#planned-features-and-improvements-(v2))
+  
 
 ---
 
@@ -189,3 +191,80 @@ The complete Bill of Materials (BOM) is available in the KiCad project.
 |---|---|---|
 | V1.0 | 2026-09-30 | Initial hardware release. |
 
+## Planned Features and Improvements (V2)
+
+The following list contains ideas and planned improvements for a potential second hardware revision. Some features are still under consideration and require further evaluation.
+
+### 1. Comfort & Usability
+
+- [ ] **Spring-loaded microSD card slot**
+  - Replace the current push-in/pull-out microSD connector with a push-push mechanism.
+  - Allow the card to be inserted and ejected more conveniently.
+
+- [ ] **Operation status LED**
+  - Add an LED directly connected to an ESP32 GPIO.
+  - Provide visual feedback about the device's operating state.
+
+### 2. Cost Optimization
+
+- [ ] **Replace ESP32-S3-MINI with ESP32-S3-WROOM**
+  - Evaluate a module with castellated side pads instead of bottom-mounted contacts.
+  - Potentially eliminate the need for X-ray inspection during PCBA.
+  - Enable the use of the more affordable Economy PCBA service instead of Standard PCBA.
+  - Compare module variants, dimensions and available memory configurations.
+
+- [ ] **Find a more economical accelerometer**
+  - Evaluate alternatives to the currently used LIS3DH.
+  - Prefer a larger and easier-to-assemble package.
+  - Avoid packages requiring X-ray inspection where possible.
+  - Compare price, availability and technical specifications.
+
+- [ ] **Consolidate display-related circuitry**
+  - Investigate whether the power supply and driver circuitry for the 7.3" and 13.3" displays can be partially combined.
+  - Reduce duplicated components where possible.
+  - Simplify the overall design and reduce BOM costs.
+
+### 3. Additional Features
+
+- [ ] **Real-Time Clock (RTC)**
+  - Integrate a dedicated RTC for independent timekeeping.
+  - Maintain accurate time even without an active Wi-Fi connection.
+  - Evaluate suitable RTC ICs and backup power requirements.
+
+- [ ] **Additional time display**
+  - Consider integrating a 7-segment display or another small display.
+  - Provide a dedicated clock display for the picture frame.
+
+- [ ] **Modular display adapter PCB**
+  - Develop a separate adapter PCB for connecting different display types.
+  - Support additional displays such as LCDs and alternative e-paper panels.
+  - Define a standardized interface between the main PCB and display adapters.
+  - Allow new display adapters to be developed without redesigning the main PCB.
+
+### 4. Hardware Improvements
+
+- [ ] **Redesign battery connector**
+  - Use a smaller connector.
+  - Change the connector orientation to a 90° side-facing configuration.
+  - Improve cable routing and mechanical integration.
+
+- [ ] **Evaluate external Flash memory**
+  - Investigate whether additional external Flash memory provides any practical benefits.
+  - Evaluate use cases such as storing image data, caching and firmware updates.
+  - Determine whether the internal ESP32-S3 Flash is sufficient.
+  - Consider OTA firmware updates as a potential application.
+
+### 5. Platform & Architecture Considerations
+
+- [ ] **Evaluate a reusable ESP32-S3 core board**
+  - Consider separating the ESP32-S3, USB-C interface and battery management from application-specific circuitry.
+  - Develop a reusable hardware platform for future projects.
+  - Define standardized power and communication interfaces.
+  - Evaluate the economic benefits of reusing a pre-assembled core board.
+
+- [ ] **Evaluate modular hardware architecture**
+  - Separate core functionality from application-specific hardware.
+  - Allow different display and peripheral boards to be connected.
+  - Keep the architecture flexible without unnecessarily increasing manufacturing costs.
+
+*Note: The platform concept is still under consideration. Not every future project necessarily requires an ESP32-S3; low-power applications may benefit more from ESP32-C6 or other microcontrollers.*
