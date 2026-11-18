@@ -103,8 +103,8 @@ The board supports two types of E-Ink displays from Waveshare as well as the che
 
 - [Waveshare 7.3-inch E-Ink Spectra 6 Display](https://www.waveshare.com/7.3inch-e-paper-hat-e.htm?sku=27863)
 - [Good Display 7.3-inch E-Ink Spectra 6 Display](https://buy-lcd.com/products/gdep073e01)
-- [Waveshare 13.3-inch E-Ink Spectra 6 Display](https://www.waveshare.com/13.3inch-e-paper-hat-plus-e.htm?sku=29353)(not tested yet)
-- [Good Display 13.3-inch E-Ink Spectra 6 Display](https://buy-lcd.com/products/gdep133c02)(not tested yet)
+- [Waveshare 13.3-inch E-Ink Spectra 6 Display](https://www.waveshare.com/13.3inch-e-paper-hat-plus-e.htm?sku=29353) (not tested yet)
+- [Good Display 13.3-inch E-Ink Spectra 6 Display](https://buy-lcd.com/products/gdep133c02) (not tested yet)
 
 The corresponding display driver circuitry, normally provided by the Waveshare HAT and HAT+, is integrated directly into the board. Therefore, no additional driver boards are required.
 
