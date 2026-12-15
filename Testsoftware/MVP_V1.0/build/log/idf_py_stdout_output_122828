@@ -1,0 +1,57 @@
+Command: ninja all
+[1/10] Performing build step for 'bootloader'
+[1/1] cd /workspace/tesserae-device-photopainter-7.3-bin/build/bootloader && /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /workspace/tesserae-device-photopainter-7.3-bin/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/src/CMakeFiles/__idf_src.dir/epd_driver.c.obj
+[5/10] Building C object esp-idf/src/CMakeFiles/__idf_src.dir/main.c.obj
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:407:13: warning: 'generate_test_frame' defined but not used [-Wunused-function]
+  407 | static void generate_test_frame(uint8_t *frame) {
+      |             ^~~~~~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:397:13: warning: 'maybe_show_splash' defined but not used [-Wunused-function]
+  397 | static void maybe_show_splash(esp_reset_reason_t reset_reason, bool has_creds) {
+      |             ^~~~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:357:13: warning: 'publish_heartbeat' defined but not used [-Wunused-function]
+  357 | static void publish_heartbeat(int sleep_s, esp_reset_reason_t reset_reason) {
+      |             ^~~~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:317:13: warning: 'ensure_time_synced' defined but not used [-Wunused-function]
+  317 | static void ensure_time_synced(int wait_ms, bool force_resync) {
+      |             ^~~~~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:263:13: warning: 'run_provisioning_then_reboot' defined but not used [-Wunused-function]
+  263 | static void run_provisioning_then_reboot(void) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:197:13: warning: 'sleep_forever_or_until_timer' defined but not used [-Wunused-function]
+  197 | static void sleep_forever_or_until_timer(void) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:154:25: warning: 'load_transport_mode' defined but not used [-Wunused-function]
+  154 | static transport_mode_t load_transport_mode(void) {
+      |                         ^~~~~~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:137:13: warning: 'button_hold_seen' defined but not used [-Wunused-function]
+  137 | static bool button_hold_seen(void) {
+      |             ^~~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:134:13: warning: 'button_tap_seen' defined but not used [-Wunused-function]
+  134 | static bool button_tap_seen(void) {
+      |             ^~~~~~~~~~~~~~~
+/workspace/tesserae-device-photopainter-7.3-bin/src/main.c:81:13: warning: 'button_watch_task' defined but not used [-Wunused-function]
+   81 | static void button_watch_task(void *arg) {
+      |             ^~~~~~~~~~~~~~~~~
+[6/10] Linking C static library esp-idf/src/libsrc.a
+[7/10] Generating esp-idf/esp_system/ld/sections.ld
+NOTE: /opt/esp/idf/components/bt/host/nimble/Kconfig.in:1421: 
+BT_NIMBLE_MESH_PROVISIONER: 'default 0' is not a valid bool value (only 'y' and 
+'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/fatfs/Kconfig:230: FATFS_PRINT_LLI: 'default 0' is
+not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/fatfs/Kconfig:235: FATFS_PRINT_FLOAT: 'default 0' 
+is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 
+'n'.
+[8/10] Linking CXX executable tesserae-photopainter-7.3-bin-client.elf
+[9/10] Generating binary image from built executable
+esptool v5.3.1
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+Generated /workspace/tesserae-device-photopainter-7.3-bin/build/tesserae-photopainter-7.3-bin-client.bin
+[10/10] cd /workspace/tesserae-device-photopainter-7.3-bin/build && /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /workspace/tesserae-device-photopainter-7.3-bin/build/partition_table/partition-table.bin /workspace/tesserae-device-photopainter-7.3-bin/build/tesserae-photopainter-7.3-bin-client.bin
+tesserae-photopainter-7.3-bin-client.bin binary size 0x38c80 bytes. Smallest app partition is 0x300000 bytes. 0x2c7380 bytes (93%) free.

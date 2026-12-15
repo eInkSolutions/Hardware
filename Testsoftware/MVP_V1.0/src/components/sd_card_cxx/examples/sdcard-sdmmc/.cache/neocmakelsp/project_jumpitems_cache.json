@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-11T13:56:25.587956814+09:00",
+  "data": {
+    "EXTRA_COMPONENT_DIRS": {
+      "location": {
+        "uri": "file:///home/zaske/projects/hardware/Bilderrahmen/Software/Testsoftware/tesserae-device-photopainter-7.3-bin/src/components/sd_card_cxx/examples/sdcard-sdmmc/CMakeLists.txt",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 4
+          },
+          "end": {
+            "line": 4,
+            "character": 24
+          }
+        }
+      },
+      "document_info": "defined variable\nfrom: /home/zaske/projects/hardware/Bilderrahmen/Software/Testsoftware/tesserae-device-photopainter-7.3-bin/src/components/sd_card_cxx/examples/sdcard-sdmmc/CMakeLists.txt",
+      "is_function": false
+    }
+  }
+}

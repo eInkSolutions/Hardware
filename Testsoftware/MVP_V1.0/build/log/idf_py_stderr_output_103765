@@ -1,0 +1,14 @@
+Command: ninja all
+NOTE: /opt/esp/idf/components/bt/host/nimble/Kconfig.in:1421: BT_NIMBLE_MESH_PROVISIONER: 'default 0' is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/fatfs/Kconfig:230: FATFS_PRINT_LLI: 'default 0' is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/fatfs/Kconfig:235: FATFS_PRINT_FLOAT: 'default 0' is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/bt/sdkconfig.rename.esp32s3:4: duplicate rename mapping for CONFIG_BT_NIMBLE_COEX_PHY_CODED_TX_RX_TLIM_EN: previous target CONFIG_BT_LE_COEX_PHY_CODED_TX_RX_TLIM_EN, new target CONFIG_BT_CTRL_COEX_PHY_CODED_TX_RX_TLIM_EN - last mapping is used
+NOTE: /opt/esp/idf/components/bt/sdkconfig.rename.esp32s3:5: duplicate rename mapping for CONFIG_BT_NIMBLE_COEX_PHY_CODED_TX_RX_TLIM_DIS: previous target CONFIG_BT_LE_COEX_PHY_CODED_TX_RX_TLIM_DIS, new target CONFIG_BT_CTRL_COEX_PHY_CODED_TX_RX_TLIM_DIS - last mapping is used
+Loading defaults file /workspace/tesserae-device-photopainter-7.3-bin/sdkconfig.defaults...
+NOTE: unknown kconfig symbol 'MQTT_PROTOCOL_311' assigned to 'y' in /workspace/tesserae-device-photopainter-7.3-bin/sdkconfig.defaults
+NOTE: Kconfig parser version: 1
+NOTE: Kconfig defaults policy: use sdkconfig
+NOTE: Status: Finished with notifications
+NOTE: /opt/esp/idf/components/esp_psram/Kconfig.spiram.common:97: SPIRAM_MALLOC_ALWAYSINTERNAL has user-set value 16384 from /tmp/kconfgen_tmpbf1dyxh5 but is not visible (disabled dependency)
+NOTE: /opt/esp/idf/components/esp_psram/Kconfig.spiram.common:109: SPIRAM_TRY_ALLOCATE_WIFI_LWIP has user-set value y from /tmp/kconfgen_tmpbf1dyxh5 but is not visible (disabled dependency)
+HINT: Disabled symbols/choices are not written into sdkconfig file. Setting their user value has no effect.

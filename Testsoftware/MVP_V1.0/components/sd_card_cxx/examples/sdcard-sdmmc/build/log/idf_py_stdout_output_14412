@@ -1,0 +1,165 @@
+Command: /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/sdcard-sdmmc.elf /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/bootloader/bootloader.elf -m '/opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python' '/opt/esp/idf/tools/idf.py'
+[0;32mI (134) esp_image: segment 3: paddr=0004ae28 vaddr=3fc907cc size core: 0[0mESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4004883e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f54
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.2-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov  3 2026 15:14:28[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.4[0m
+[0;32mI (32) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0fd24h ( 64804) map[0m
+[0;32mI (99) esp_image: segment 1: paddr=0001fd4c vaddr=3fc90500 size=002cch (   716) load[0m
+[0;32mI (99) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=2ae00h (175616) map[0m
+[0;32mI (134) esp_image: segment 3: paddr=0004ae28 vaddr=3fc907cc size=02f38h ( 12088) load[0m
+[0;32mI (137) esp_image: segment 4: paddr=0004dd68 vaddr=40374000 size=0c414h ( 50196) load[0m
+[0;32mI (150) esp_image: segment 5: paddr=0005a184 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (155) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (156) boot: Disabling RNG early entropy source...[0m
+[0;32mI (167) cpu_start: Multicore app[0m
+D (167) cpu_start: Pro cpu up
+D (168) cpu_start: Starting app cpu, entry point is 0x403754ac
+D (0) cpu_start: App cpu up
+D (176) clk: RTC_SLOW_CLK calibration value: 3424704
+[0;32mI (186) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+D (187) cpu_start: calling init function: 0x420023ec on core: 0
+D (187) cpu_start: calling init function: 0x42002bbc on core: 0
+[0;32mI (192) cpu_start: Pro cpu start user code[0m
+[0;32mI (196) cpu_start: cpu freq: 160000000 Hz[0m
+D (199) cpu_start: calling init function: 0x4200231c on core: 0
+[0;32mI (205) app_init: Application information:[0m
+[0;32mI (209) app_init: Project name:     sdcard-sdmmc[0m
+[0;32mI (213) app_init: App version:      8000c18-dirty[0m
+[0;32mI (218) app_init: Compile time:     Nov  3 2026 15:14:31[0m
+[0;32mI (223) app_init: ELF file SHA256:  ed699eaf9...[0m
+[0;32mI (227) app_init: ESP-IDF:          v6.0.2-dirty[0m
+D (231) cpu_start: calling init function: 0x42002400 on core: 0
+[0;32mI (237) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (241) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (245) efuse_init: Chip rev:         v0.2[0m
+D (249) cpu_start: calling init function: 0x4200438c on core: 0
+D (254) memory_layout: Checking 6 reserved memory ranges:
+D (259) memory_layout: Reserved memory range 0x3fc84000 - 0x3fc90500
+D (266) memory_layout: Reserved memory range 0x3fc90500 - 0x3fc94140
+D (272) memory_layout: Reserved memory range 0x3fceee34 - 0x3fcf0000
+D (278) memory_layout: Reserved memory range 0x40374000 - 0x40380500
+D (284) memory_layout: Reserved memory range 0x600fe000 - 0x600fe000
+D (290) memory_layout: Reserved memory range 0x600fffe8 - 0x60100000
+D (296) memory_layout: Building list of available memory regions:
+D (302) memory_layout: Available memory region 0x3fc94140 - 0x3fca0000
+D (308) memory_layout: Available memory region 0x3fca0000 - 0x3fcb0000
+D (314) memory_layout: Available memory region 0x3fcb0000 - 0x3fcc0000
+D (320) memory_layout: Available memory region 0x3fcc0000 - 0x3fcd0000
+D (327) memory_layout: Available memory region 0x3fcd0000 - 0x3fce0000
+D (333) memory_layout: Available memory region 0x3fce0000 - 0x3fce9710
+D (339) memory_layout: Available memory region 0x3fce9710 - 0x3fceee34
+D (345) memory_layout: Available memory region 0x3fcf0000 - 0x3fcf8000
+D (352) memory_layout: Available memory region 0x600fe000 - 0x600fffe8
+[0;32mI (358) heap_init: Initializing. RAM available for dynamic allocation:[0m
+D (364) heap_init: New heap initialised at 0x3fc94140
+[0;32mI (369) heap_init: At 3FC94140 len 000555D0 (341 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+D (379) heap_init: New heap initialised at 0x3fcf0000
+[0;32mI (384) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+D (389) heap_init: New heap initialised at 0x600fe000
+[0;32mI (394) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+D (399) cpu_start: calling init function: 0x42007fb4 on core: 0
+D (405) cpu_start: calling init function: 0x420078b4 on core: 0
+D (411) cpu_start: calling init function: 0x42002c08 on core: 0
+D (417) intr_alloc: Connected src 39 to int 1 (cpu 0)
+D (421) cpu_start: calling init function: 0x42002c18 on core: 0
+D (427) cpu_start: calling init function: 0x420088f4 on core: 0
+D (432) cpu_start: calling init function: 0x42009040 on core: 0
+D (438) cpu_start: calling init function: 0x42009fa0 on core: 0
+D (444) cpu_start: calling init function: 0x4200226c on core: 0
+D (449) cpu_start: calling init function: 0x420078c0 on core: 0
+D (455) cpu_start: calling init function: 0x4200269c on core: 0
+D (461) spi_flash: trying chip: issi
+D (464) spi_flash: trying chip: gd
+[0;32mI (467) spi_flash: detected chip: gd[0m
+[0;32mI (470) spi_flash: flash io: dio[0m
+[0;33mW (473) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+D (485) cpu_start: calling init function: 0x4200249c on core: 0
+D (491) cpu_start: calling init function: 0x420268dc on core: 0
+D (497) cpu_start: calling init function: 0x4201a0d0 on core: 0
+D (502) cpu_start: calling init function: 0x42005458 on core: 0
+[0;32mI (508) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (514) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+D (521) cpu_start: calling init function: 0x42002c24 on core: 0
+D (526) cpu_start: calling init function: 0x420089cc on core: 0
+D (532) cpu_start: calling init function: 0x42002c30 on core: 0
+D (538) intr_alloc: Connected src 79 to int 2 (cpu 0)
+D (542) app_start: Starting scheduler on CPU0
+D (547) intr_alloc: Connected src 57 to int 3 (cpu 0)
+D (547) intr_alloc: Connected src 80 to int 0 (cpu 1)
+D (547) app_start: Starting scheduler on CPU1
+D (557) intr_alloc: Connected src 58 to int 1 (cpu 1)
+[0;32mI (547) main_task: Started on CPU0[0m
+D (567) heap_init: New heap initialised at 0x3fce9710
+D (567) intr_alloc: Connected src 52 to int 5 (cpu 0)
+[0;32mI (577) main_task: Calling app_main()[0m
+[0;32mI (577) TEST_APP: Starting SD card test[0m
+[0;32mI (577) SDMMC_Backend: Initializing SD card[0m
+[0;32mI (587) SDMMC_Backend: SD Freq Setting...[0m
+[0;32mI (587) SDMMC_Backend: Additional SD-Card speed not yet implemented... using default[0m
+[0;32mI (597) SDMMC_Backend: SD Power Setting...[0m
+[0;32mI (597) SDMMC_Backend: SD Power not yet implemented[0m
+[0;32mI (607) SDMMC_Backend: SD Slot Setting...[0m
+[0;32mI (607) SDMMC_Backend: Loaded Default SD Slot Settings[0m
+[0;32mI (617) SDMMC_Backend: Using custom SDMMC GPIO configuration[0m
+[0;32mI (617) SDMMC_Backend: Mounting filesystem[0m
+D (617) SDMMC_Backend: SDMMC configuration:
+D (627) SDMMC_Backend:   Mount point: /sdcard
+D (627) SDMMC_Backend:   Host slot: 1
+D (637) SDMMC_Backend:   Host frequency: 20000000 Hz
+D (637) SDMMC_Backend:   Bus width: 1
+D (637) SDMMC_Backend:   CMD GPIO: 5
+D (647) SDMMC_Backend:   CLK GPIO: 4
+D (647) SDMMC_Backend:   D0 GPIO: 48
+D (647) SDMMC_Backend:   D1 GPIO: 4
+D (657) SDMMC_Backend:   D2 GPIO: 12
+D (657) SDMMC_Backend:   D3 GPIO: 13
+D (657) SDMMC_Backend:   Format if mount failed: false
+D (667) SDMMC_Backend:   Max files: 5
+D (667) SDMMC_Backend:   Allocation unit size: 16384
+D (677) SD_HOST: ctlr->dma_desc addr: 0x3fce9bfc
+D (677) intr_alloc: Connected src 30 to int 8 (cpu 0)
+D (687) SD_HOST: peripheral version 5342270a, hardware config 03c44c83
+D (687) SD_HOST: using GPIO4 as clk pin
+D (697) SD_HOST: using GPIO5 as cmd pin
+D (697) SD_HOST: using GPIO48 as d0 pin
+D (697) SD_HOST: freq: 400 khz, state: 0
+D (707) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (707) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (717) SD_HOST: width: 1, state: 0
+D (717) SD_HOST: slot_id=1 width=1
+D (717) SD_HOST: slot_id=1 ddr=0
+D (727) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (727) SD_HOST: difference between delay phases is 15625 ps
+D (737) SD_HOST: host sampling edge is delayed by 0 ps
+D (737) SD_HOST: delay line not supported, fallback to 0 delay line
+D (747) SD_TRANS: process_command_response: error 0x108  (status=00000002)
+[1;31mE (757) sdmmc_io: sdmmc_io_reset: unexpected return: 0x108[0m
+D (757) sdmmc_init: sdmmc_card_init: sdmmc_io_reset returned 0x108
+[1;31mE (767) vfs_fat_sdmmc: sdmmc_card_init failed (0x108).[0m
+[1;31mE (767) vfs_fat_sdmmc: esp_vfs_fat_sdmmc_sdcard_init failed (0x108).[0m
+[1;31mE (777) SDMMC_Backend: Failed to initialize the card (ESP_ERR_INVALID_RESPONSE). Make sure SD card lines have pull-up resistors in place.[0m
+[1;31mE (787) TEST_APP: Failed to mount SD card[0m
+[0;33mW (787) SDMMC_Backend: Noting to unmount[0m
+[0;32mI (797) main_task: Returned from app_main()[0m

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-15T19:02:03.463965918+09:00",
+  "data": {
+    "/home/zaske/projects/hardware/Bilderrahmen/Hardware/Testsoftware/MVP_V1.0/CMakeLists.txt": [
+      {
+        "label": "EXTRA_COMPONENT_DIRS",
+        "kind": 12,
+        "detail": "Value",
+        "documentation": "defined variable\nfrom: /home/zaske/projects/hardware/Bilderrahmen/Hardware/Testsoftware/MVP_V1.0/CMakeLists.txt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,392 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      The target system is: Generic -  - 
+      The host system is: Linux - 7.2.14-arch1-1 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang 
+      Build flags: --target=xtensa-esp-elf;-mcpu=esp32s3
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is Clang, found in:
+        /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/4.0.3/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang++ 
+      Build flags: --target=xtensa-esp-elf;-mcpu=esp32s3
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is Clang, found in:
+        /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/4.0.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" did not match "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)
+      Target: riscv32-esp-unknown-elf
+      Thread model: posix
+      InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1284 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Checking whether the ASM compiler is AppleClang using "--version" did not match "(Apple (clang|LLVM) version)":
+      Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)
+      Target: riscv32-esp-unknown-elf
+      Thread model: posix
+      InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerId.cmake:1271 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineASMCompiler.cmake:139 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Checking whether the ASM compiler is Clang using "--version" matched "(clang version)":
+      Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)
+      Target: riscv32-esp-unknown-elf
+      Thread model: posix
+      InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-xoZgHk"
+      binary: "/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-xoZgHk"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_C_FLAGS: "--target=xtensa-esp-elf -mcpu=esp32s3 "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-nostartfiles --ld-path=xtensa-esp32s3-elf-clang-ld -z noexecstack "
+      CMAKE_MODULE_PATH: "/opt/esp/idf/tools/cmake;/opt/esp/idf/tools/cmake/third_party"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-xoZgHk'
+        
+        Run Build Command(s): /opt/esp/tools/tools/ninja/1.12.1/ninja -v cmTC_cb6e5
+        [1/2] /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang   --target=xtensa-esp-elf -mcpu=esp32s3     -v -MD -MT CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -MF CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj.d -o CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -c /opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeCCompilerABI.c
+        Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)
+        Target: xtensa-esp-unknown-elf
+        Thread model: posix
+        InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin
+         (in-process)
+         "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang-20" -cc1 -triple xtensa-esp-unknown-elf -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -nostdsysteminc -target-cpu esp32s3 -target-feature +density -target-feature +fp -target-feature +windowed -target-feature +bool -target-feature +loop -target-feature +sext -target-feature +nsa -target-feature +clamps -target-feature +minmax -target-feature +mul32 -target-feature +mul32high -target-feature +div32 -target-feature +mac16 -target-feature +s32c1i -target-feature +threadptr -target-feature +atomctl -target-feature +memctl -target-feature +debug -target-feature +exception -target-feature +highpriinterrupts -target-feature +coprocessor -target-feature +interrupt -target-feature +rvector -target-feature +timerint -target-feature +prid -target-feature +regprotect -target-feature +miscsr -target-feature +esp32s3 -debugger-tuning=gdb -fdebug-compilation-dir=/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-xoZgHk -v -fcoverage-compilation-dir=/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-xoZgHk -resource-dir /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20 -dependency-file CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj.d -MT CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -sys-header-deps -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -faddrsig -o CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -x c /opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 20.1.1 based upon LLVM 20.1.1 default target riscv32-esp-elf
+        ignoring duplicate directory "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include
+         /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include
+        End of search list.
+        [2/2] : && /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang --target=xtensa-esp-elf -mcpu=esp32s3 -nostartfiles --ld-path=xtensa-esp32s3-elf-clang-ld -z noexecstack  -v CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -o cmTC_cb6e5   && :
+        Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)
+        Target: xtensa-esp-unknown-elf
+        Thread model: posix
+        InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin
+         "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld" -o cmTC_cb6e5 -X -z noexecstack CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -L/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib -lc -lnosys /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: warning: cannot find entry symbol _start; defaulting to 00400074
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:191 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include]
+          add: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include]
+        end of search list found
+        collapse include dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include] ==> [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include]
+        collapse include dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include] ==> [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include]
+        implicit include dirs: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include;/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-xoZgHk']
+        ignore line: []
+        ignore line: [Run Build Command(s): /opt/esp/tools/tools/ninja/1.12.1/ninja -v cmTC_cb6e5]
+        ignore line: [[1/2] /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang   --target=xtensa-esp-elf -mcpu=esp32s3     -v -MD -MT CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -MF CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj.d -o CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -c /opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeCCompilerABI.c]
+        ignore line: [Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)]
+        ignore line: [Target: xtensa-esp-unknown-elf]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin]
+        ignore line: [ (in-process)]
+        ignore line: [ "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang-20" -cc1 -triple xtensa-esp-unknown-elf -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -nostdsysteminc -target-cpu esp32s3 -target-feature +density -target-feature +fp -target-feature +windowed -target-feature +bool -target-feature +loop -target-feature +sext -target-feature +nsa -target-feature +clamps -target-feature +minmax -target-feature +mul32 -target-feature +mul32high -target-feature +div32 -target-feature +mac16 -target-feature +s32c1i -target-feature +threadptr -target-feature +atomctl -target-feature +memctl -target-feature +debug -target-feature +exception -target-feature +highpriinterrupts -target-feature +coprocessor -target-feature +interrupt -target-feature +rvector -target-feature +timerint -target-feature +prid -target-feature +regprotect -target-feature +miscsr -target-feature +esp32s3 -debugger-tuning=gdb -fdebug-compilation-dir=/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-xoZgHk -v -fcoverage-compilation-dir=/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-xoZgHk -resource-dir /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20 -dependency-file CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj.d -MT CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -sys-header-deps -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -faddrsig -o CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -x c /opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 20.1.1 based upon LLVM 20.1.1 default target riscv32-esp-elf]
+        ignore line: [ignoring duplicate directory "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include]
+        ignore line: [ /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include]
+        ignore line: [End of search list.]
+        ignore line: [[2/2] : && /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang --target=xtensa-esp-elf -mcpu=esp32s3 -nostartfiles --ld-path=xtensa-esp32s3-elf-clang-ld -z noexecstack  -v CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -o cmTC_cb6e5   && :]
+        ignore line: [Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)]
+        ignore line: [Target: xtensa-esp-unknown-elf]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin]
+        link line: [ "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld" -o cmTC_cb6e5 -X -z noexecstack CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj -L/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib -lc -lnosys /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a]
+          arg [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_cb6e5] ==> ignore
+          arg [-X] ==> ignore
+          arg [-znoexecstack] ==> ignore
+          arg [CMakeFiles/cmTC_cb6e5.dir/CMakeCCompilerABI.c.obj] ==> ignore
+          arg [-L/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib] ==> dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib]
+          arg [-lc] ==> lib [c]
+          arg [-lnosys] ==> lib [nosys]
+          arg [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a] ==> lib [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a]
+        ignore line: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: warning: cannot find entry symbol _start]
+        ignore line: [ defaulting to 00400074]
+        ignore line: []
+        ignore line: []
+        remove lib [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a]
+        collapse library dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib] ==> [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib]
+        implicit libs: [c;nosys]
+        implicit objs: []
+        implicit dirs: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-lNwr2O"
+      binary: "/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-lNwr2O"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_FLAGS: "--target=xtensa-esp-elf -mcpu=esp32s3 "
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "-nostartfiles --ld-path=xtensa-esp32s3-elf-clang-ld -z noexecstack "
+      CMAKE_MODULE_PATH: "/opt/esp/idf/tools/cmake;/opt/esp/idf/tools/cmake/third_party"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-lNwr2O'
+        
+        Run Build Command(s): /opt/esp/tools/tools/ninja/1.12.1/ninja -v cmTC_7574e
+        [1/2] /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang++   --target=xtensa-esp-elf -mcpu=esp32s3     -v -MD -MT CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -MF CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj.d -o CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -c /opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp
+        Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)
+        Target: xtensa-esp-unknown-elf
+        Thread model: posix
+        InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin
+         (in-process)
+         "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang-20" -cc1 -triple xtensa-esp-unknown-elf -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -nostdsysteminc -target-cpu esp32s3 -target-feature +density -target-feature +fp -target-feature +windowed -target-feature +bool -target-feature +loop -target-feature +sext -target-feature +nsa -target-feature +clamps -target-feature +minmax -target-feature +mul32 -target-feature +mul32high -target-feature +div32 -target-feature +mac16 -target-feature +s32c1i -target-feature +threadptr -target-feature +atomctl -target-feature +memctl -target-feature +debug -target-feature +exception -target-feature +highpriinterrupts -target-feature +coprocessor -target-feature +interrupt -target-feature +rvector -target-feature +timerint -target-feature +prid -target-feature +regprotect -target-feature +miscsr -target-feature +esp32s3 -debugger-tuning=gdb -fdebug-compilation-dir=/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-lNwr2O -v -fcoverage-compilation-dir=/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-lNwr2O -resource-dir /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20 -dependency-file CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj.d -MT CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -sys-header-deps -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include/c++/14.2.0 -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/include/c++/14.2.0 -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include -fdeprecated-macro -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -x c++ /opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 20.1.1 based upon LLVM 20.1.1 default target riscv32-esp-elf
+        ignoring duplicate directory "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include/c++/14.2.0
+         /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/include/c++/14.2.0
+         /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include
+         /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include
+        End of search list.
+        [2/2] : && /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang++ --target=xtensa-esp-elf -mcpu=esp32s3 -nostartfiles --ld-path=xtensa-esp32s3-elf-clang-ld -z noexecstack  -v CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_7574e   && :
+        Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)
+        Target: xtensa-esp-unknown-elf
+        Thread model: posix
+        InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin
+         "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld" -o cmTC_7574e -X -z noexecstack CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -L/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib -lstdc++ -lm -lc -lnosys /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: warning: cannot find entry symbol _start; defaulting to 00400074
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:191 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include/c++/14.2.0]
+          add: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/include/c++/14.2.0]
+          add: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include]
+          add: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include]
+        end of search list found
+        collapse include dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include/c++/14.2.0] ==> [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include/c++/14.2.0]
+        collapse include dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/include/c++/14.2.0] ==> [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/include/c++/14.2.0]
+        collapse include dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include] ==> [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include]
+        collapse include dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include] ==> [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include]
+        implicit include dirs: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include/c++/14.2.0;/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/include/c++/14.2.0;/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include;/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeDetermineCompilerABI.cmake:227 (message)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "/opt/esp/idf/tools/cmake/project.cmake:622 (__project)"
+      - "CMakeLists.txt:8 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-lNwr2O']
+        ignore line: []
+        ignore line: [Run Build Command(s): /opt/esp/tools/tools/ninja/1.12.1/ninja -v cmTC_7574e]
+        ignore line: [[1/2] /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang++   --target=xtensa-esp-elf -mcpu=esp32s3     -v -MD -MT CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -MF CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj.d -o CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -c /opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)]
+        ignore line: [Target: xtensa-esp-unknown-elf]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin]
+        ignore line: [ (in-process)]
+        ignore line: [ "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang-20" -cc1 -triple xtensa-esp-unknown-elf -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -nostdsysteminc -target-cpu esp32s3 -target-feature +density -target-feature +fp -target-feature +windowed -target-feature +bool -target-feature +loop -target-feature +sext -target-feature +nsa -target-feature +clamps -target-feature +minmax -target-feature +mul32 -target-feature +mul32high -target-feature +div32 -target-feature +mac16 -target-feature +s32c1i -target-feature +threadptr -target-feature +atomctl -target-feature +memctl -target-feature +debug -target-feature +exception -target-feature +highpriinterrupts -target-feature +coprocessor -target-feature +interrupt -target-feature +rvector -target-feature +timerint -target-feature +prid -target-feature +regprotect -target-feature +miscsr -target-feature +esp32s3 -debugger-tuning=gdb -fdebug-compilation-dir=/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-lNwr2O -v -fcoverage-compilation-dir=/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-lNwr2O -resource-dir /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20 -dependency-file CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj.d -MT CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -sys-header-deps -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include/c++/14.2.0 -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/include/c++/14.2.0 -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include -internal-isystem /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include -fdeprecated-macro -ferror-limit 19 -fno-signed-char -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -x c++ /opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 20.1.1 based upon LLVM 20.1.1 default target riscv32-esp-elf]
+        ignore line: [ignoring duplicate directory "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include/c++/14.2.0]
+        ignore line: [ /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/include/c++/14.2.0]
+        ignore line: [ /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang/20/include]
+        ignore line: [ /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/include]
+        ignore line: [End of search list.]
+        ignore line: [[2/2] : && /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang++ --target=xtensa-esp-elf -mcpu=esp32s3 -nostartfiles --ld-path=xtensa-esp32s3-elf-clang-ld -z noexecstack  -v CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_7574e   && :]
+        ignore line: [Espressif clang version 20.1.1 (https://github.com/espressif/llvm-project.git esp-20.1.1_20250829)]
+        ignore line: [Target: xtensa-esp-unknown-elf]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin]
+        link line: [ "/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld" -o cmTC_7574e -X -z noexecstack CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj -L/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib -lstdc++ -lm -lc -lnosys /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a]
+          arg [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_7574e] ==> ignore
+          arg [-X] ==> ignore
+          arg [-znoexecstack] ==> ignore
+          arg [CMakeFiles/cmTC_7574e.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [-L/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib] ==> dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib]
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lc] ==> lib [c]
+          arg [-lnosys] ==> lib [nosys]
+          arg [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a] ==> lib [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a]
+        ignore line: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: warning: cannot find entry symbol _start]
+        ignore line: [ defaulting to 00400074]
+        ignore line: []
+        ignore line: []
+        remove lib [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib/libclang_rt.builtins.a]
+        collapse library dir [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/../lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib] ==> [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib]
+        implicit libs: [stdc++;m;c;nosys]
+        implicit objs: []
+        implicit dirs: [/opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/lib/clang-runtimes/xtensa-esp-unknown-elf/esp32s3/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/FindThreads.cmake:97 (check_c_source_compiles)"
+      - "/opt/esp/tools/tools/cmake/4.0.3/share/cmake-4.0/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "/opt/esp/idf/components/mbedtls/mbedtls/CMakeLists.txt:127 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-IsErnm"
+      binary: "/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-IsErnm"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_C_FLAGS: "--target=xtensa-esp-elf -mcpu=esp32s3 "
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-nostartfiles --ld-path=xtensa-esp32s3-elf-clang-ld -z noexecstack "
+      CMAKE_MODULE_PATH: "/opt/esp/idf/tools/cmake;/opt/esp/idf/tools/cmake/third_party"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-IsErnm'
+        
+        Run Build Command(s): /opt/esp/tools/tools/ninja/1.12.1/ninja -v cmTC_4516d
+        [1/2] /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang -DCMAKE_HAVE_LIBC_PTHREAD  --target=xtensa-esp-elf -mcpu=esp32s3 -MD -MT CMakeFiles/cmTC_4516d.dir/src.c.obj -MF CMakeFiles/cmTC_4516d.dir/src.c.obj.d -o CMakeFiles/cmTC_4516d.dir/src.c.obj -c /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build.clang/CMakeFiles/CMakeScratch/TryCompile-IsErnm/src.c
+        [2/2] : && /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clang --target=xtensa-esp-elf -mcpu=esp32s3 -nostartfiles --ld-path=xtensa-esp32s3-elf-clang-ld -z noexecstack CMakeFiles/cmTC_4516d.dir/src.c.obj -o cmTC_4516d   && :
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: CMakeFiles/cmTC_4516d.dir/src.c.obj:(.literal+0x14): warning: pthread_atfork is not implemented and will always fail
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: CMakeFiles/cmTC_4516d.dir/src.c.obj:(.literal+0xc): warning: pthread_cancel is not implemented and will always fail
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: CMakeFiles/cmTC_4516d.dir/src.c.obj:(.literal+0x4): warning: pthread_create is not implemented and will always fail
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: CMakeFiles/cmTC_4516d.dir/src.c.obj:(.literal+0x8): warning: pthread_detach is not implemented and will always fail
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: CMakeFiles/cmTC_4516d.dir/src.c.obj:(.literal+0x18): warning: pthread_exit is not implemented and will always fail
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: CMakeFiles/cmTC_4516d.dir/src.c.obj:(.literal+0x10): warning: pthread_join is not implemented and will always fail
+        /opt/esp/tools/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/xtensa-esp32s3-elf-clang-ld: warning: cannot find entry symbol _start; defaulting to 00400074
+        
+      exitCode: 0
+...

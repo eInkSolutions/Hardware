@@ -1,0 +1,461 @@
+Command: /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/sdcard-sdmmc.elf /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/bootloader/bootloader.elf -m '/opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python' '/opt/esp/idf/tools/idf.py'
+...
+IESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40048836
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f54
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.2-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov  3 2026 15:14:28[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.4[0m
+[0;32mI (32) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0fd54h ( 64852) map[0m
+[0;32mI (99) esp_image: segment 1: paddr=0001fd7c vaddr=3fc90500 size=0029ch (   668) load[0m
+[0;32mI (99) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=2ae3ch (175676) map[0m
+[0;32mI (134) esp_image: segment 3: paddr=0004ae64 vaddr=3fc9079c size=02f68h ( 12136) load[0m
+[0;32mI (137) esp_image: segment 4: paddr=0004ddd4 vaddr=40374000 size=0c414h ( 50196) load[0m
+[0;32mI (150) esp_image: segment 5: paddr=0005a1f0 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (155) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (156) boot: Disabling RNG early entropy source...[0m
+[0;32mI (167) cpu_start: Multicore app[0m
+D (167) cpu_start: Pro cpu up
+D (168) cpu_start: Starting app cpu, entry point is 0x403754ac
+D (0) cpu_start: App cpu up
+D (176) clk: RTC_SLOW_CLK calibration value: 3424922
+[0;32mI (186) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+D (187) cpu_start: calling init function: 0x420023f0 on core: 0
+D (187) cpu_start: calling init function: 0x42002bc0 on core: 0
+[0;32mI (192) cpu_start: Pro cpu start user code[0m
+[0;32mI (196) cpu_start: cpu freq: 160000000 Hz[0m
+D (199) cpu_start: calling init function: 0x42002320 on core: 0
+[0;32mI (205) app_init: Application information:[0m
+[0;32mI (209) app_init: Project name:     sdcard-sdmmc[0m
+[0;32mI (213) app_init: App version:      8000c18-dirty[0m
+[0;32mI (218) app_init: Compile time:     Nov  3 2026 15:32:08[0m
+[0;32mI (223) app_init: ELF file SHA256:  b39c4834f...[0m
+[0;32mI (227) app_init: ESP-IDF:          v6.0.2-dirty[0m
+D (231) cpu_start: calling init function: 0x42002404 on core: 0
+[0;32mI (237) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (241) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (245) efuse_init: Chip rev:         v0.2[0m
+D (249) cpu_start: calling init function: 0x42004390 on core: 0
+D (254) memory_layout: Checking 6 reserved memory ranges:
+D (259) memory_layout: Reserved memory range 0x3fc84000 - 0x3fc90500
+D (266) memory_layout: Reserved memory range 0x3fc90500 - 0x3fc94140
+D (272) memory_layout: Reserved memory range 0x3fceee34 - 0x3fcf0000
+D (278) memory_layout: Reserved memory range 0x40374000 - 0x40380500
+D (284) memory_layout: Reserved memory range 0x600fe000 - 0x600fe000
+D (290) memory_layout: Reserved memory range 0x600fffe8 - 0x60100000
+D (296) memory_layout: Building list of available memory regions:
+D (302) memory_layout: Available memory region 0x3fc94140 - 0x3fca0000
+D (308) memory_layout: Available memory region 0x3fca0000 - 0x3fcb0000
+D (314) memory_layout: Available memory region 0x3fcb0000 - 0x3fcc0000
+D (320) memory_layout: Available memory region 0x3fcc0000 - 0x3fcd0000
+D (327) memory_layout: Available memory region 0x3fcd0000 - 0x3fce0000
+D (333) memory_layout: Available memory region 0x3fce0000 - 0x3fce9710
+D (339) memory_layout: Available memory region 0x3fce9710 - 0x3fceee34
+D (345) memory_layout: Available memory region 0x3fcf0000 - 0x3fcf8000
+D (352) memory_layout: Available memory region 0x600fe000 - 0x600fffe8
+[0;32mI (358) heap_init: Initializing. RAM available for dynamic allocation:[0m
+D (364) heap_init: New heap initialised at 0x3fc94140
+[0;32mI (369) heap_init: At 3FC94140 len 000555D0 (341 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+D (379) heap_init: New heap initialised at 0x3fcf0000
+[0;32mI (384) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+D (389) heap_init: New heap initialised at 0x600fe000
+[0;32mI (394) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+D (399) cpu_start: calling init function: 0x42007fb8 on core: 0
+D (405) cpu_start: calling init function: 0x420078b8 on core: 0
+D (411) cpu_start: calling init function: 0x42002c0c on core: 0
+D (417) intr_alloc: Connected src 39 to int 1 (cpu 0)
+D (421) cpu_start: calling init function: 0x42002c1c on core: 0
+D (427) cpu_start: calling init function: 0x420088f8 on core: 0
+D (432) cpu_start: calling init function: 0x42009044 on core: 0
+D (438) cpu_start: calling init function: 0x42009fa4 on core: 0
+D (444) cpu_start: calling init function: 0x42002270 on core: 0
+D (449) cpu_start: calling init function: 0x420078c4 on core: 0
+D (455) cpu_start: calling init function: 0x420026a0 on core: 0
+D (461) spi_flash: trying chip: issi
+D (464) spi_flash: trying chip: gd
+[0;32mI (467) spi_flash: detected chip: gd[0m
+[0;32mI (470) spi_flash: flash io: dio[0m
+[0;33mW (473) spi_flash: Detected size(8192k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+D (485) cpu_start: calling init function: 0x420024a0 on core: 0
+D (491) cpu_start: calling init function: 0x42026918 on core: 0
+D (497) cpu_start: calling init function: 0x4201a10c on core: 0
+D (502) cpu_start: calling init function: 0x4200545c on core: 0
+[0;32mI (508) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (514) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+D (521) cpu_start: calling init function: 0x42002c28 on core: 0
+D (526) cpu_start: calling init function: 0x420089d0 on core: 0
+D (532) cpu_start: calling init function: 0x42002c34 on core: 0
+D (538) intr_alloc: Connected src 79 to int 2 (cpu 0)
+D (542) app_start: Starting scheduler on CPU0
+D (547) intr_alloc: Connected src 57 to int 3 (cpu 0)
+D (547) intr_alloc: Connected src 80 to int 0 (cpu 1)
+D (547) app_start: Starting scheduler on CPU1
+D (557) intr_alloc: Connected src 58 to int 1 (cpu 1)
+[0;32mI (547) main_task: Started on CPU0[0m
+D (567) heap_init: New heap initialised at 0x3fce9710
+D (567) intr_alloc: Connected src 52 to int 5 (cpu 0)
+[0;32mI (577) main_task: Calling app_main()[0m
+[0;32mI (577) TEST_APP: Starting SD card test[0m
+[0;32mI (577) SDMMC_Backend: Initializing SD card[0m
+[0;32mI (587) SDMMC_Backend: SD Freq Setting...[0m
+[0;32mI (587) SDMMC_Backend: Additional SD-Card speed not yet implemented... using default[0m
+[0;32mI (597) SDMMC_Backend: SD Power Setting...[0m
+[0;32mI (597) SDMMC_Backend: SD Power not yet implemented[0m
+[0;32mI (607) SDMMC_Backend: SD Slot Setting...[0m
+[0;32mI (607) SDMMC_Backend: Loaded Default SD Slot Settings[0m
+[0;32mI (617) SDMMC_Backend: Using custom SDMMC GPIO configuration[0m
+[0;32mI (617) SDMMC_Backend: 4Bit Mode selection[0m
+[0;32mI (617) SDMMC_Backend: Mounting filesystem[0m
+D (627) SDMMC_Backend: SDMMC configuration:
+D (627) SDMMC_Backend:   Mount point: /sdcard
+D (637) SDMMC_Backend:   Host slot: 1
+D (637) SDMMC_Backend:   Host frequency: 20000000 Hz
+D (637) SDMMC_Backend:   Bus width: 4
+D (647) SDMMC_Backend:   CMD GPIO: 5
+D (647) SDMMC_Backend:   CLK GPIO: 4
+D (647) SDMMC_Backend:   D0 GPIO: 48
+D (657) SDMMC_Backend:   D1 GPIO: 47
+D (657) SDMMC_Backend:   D2 GPIO: 38
+D (657) SDMMC_Backend:   D3 GPIO: 21
+D (667) SDMMC_Backend:   Format if mount failed: false
+D (667) SDMMC_Backend:   Max files: 5
+D (677) SDMMC_Backend:   Allocation unit size: 16384
+D (677) SD_HOST: ctlr->dma_desc addr: 0x3fce9bfc
+D (687) intr_alloc: Connected src 30 to int 8 (cpu 0)
+D (687) SD_HOST: peripheral version 5342270a, hardware config 03c44c83
+D (697) SD_HOST: using GPIO4 as clk pin
+D (697) SD_HOST: using GPIO5 as cmd pin
+D (697) SD_HOST: using GPIO48 as d0 pin
+D (707) SD_HOST: using GPIO47 as d1 pin
+D (707) SD_HOST: using GPIO38 as d2 pin
+D (707) gpio: GPIO[21]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 
+D (717) SD_HOST: freq: 400 khz, state: 0
+D (727) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (727) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (737) SD_HOST: width: 1, state: 0
+D (737) SD_HOST: slot_id=1 width=1
+D (737) SD_HOST: slot_id=1 ddr=0
+D (747) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (747) SD_HOST: difference between delay phases is 15625 ps
+D (757) SD_HOST: host sampling edge is delayed by 0 ps
+D (757) SD_HOST: delay line not supported, fallback to 0 delay line
+D (767) SD_TRANS: process_command_response: error 0x107  (status=00000100)
+D (777) SD_HOST: freq: 400 khz, state: 0
+D (777) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (777) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (787) SD_HOST: width: 1, state: 0
+D (787) SD_HOST: slot_id=1 width=1
+D (797) SD_HOST: slot_id=1 ddr=0
+D (797) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (807) SD_HOST: difference between delay phases is 15625 ps
+D (807) SD_HOST: host sampling edge is delayed by 0 ps
+D (817) SD_HOST: delay line not supported, fallback to 0 delay line
+D (837) SD_HOST: freq: 400 khz, state: 0
+D (837) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (837) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (837) SD_HOST: width: 1, state: 0
+D (837) SD_HOST: slot_id=1 width=1
+D (847) SD_HOST: slot_id=1 ddr=0
+D (847) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (857) SD_HOST: difference between delay phases is 15625 ps
+D (857) SD_HOST: host sampling edge is delayed by 0 ps
+D (867) SD_HOST: delay line not supported, fallback to 0 delay line
+D (867) sdmmc_sd: SDHC/SDXC card
+D (867) SD_HOST: freq: 400 khz, state: 0
+D (877) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (877) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (887) SD_HOST: width: 1, state: 0
+D (887) SD_HOST: slot_id=1 width=1
+D (897) SD_HOST: slot_id=1 ddr=0
+D (897) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (907) SD_HOST: difference between delay phases is 15625 ps
+D (907) SD_HOST: host sampling edge is delayed by 0 ps
+D (917) SD_HOST: delay line not supported, fallback to 0 delay line
+D (917) SD_TRANS: process_command_response: error 0x107  (status=00000100)
+D (927) sdmmc_io: sdmmc_init_io: io_send_op_cond (1) returned 0x107; not IO card
+D (937) SD_HOST: freq: 400 khz, state: 0
+D (937) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (937) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (947) SD_HOST: width: 1, state: 0
+D (947) SD_HOST: slot_id=1 width=1
+D (957) SD_HOST: slot_id=1 ddr=0
+D (957) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (967) SD_HOST: difference between delay phases is 15625 ps
+D (967) SD_HOST: host sampling edge is delayed by 0 ps
+D (977) SD_HOST: delay line not supported, fallback to 0 delay line
+D (977) SD_HOST: freq: 400 khz, state: 0
+D (987) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (987) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (997) SD_HOST: width: 1, state: 0
+D (997) SD_HOST: slot_id=1 width=1
+D (997) SD_HOST: slot_id=1 ddr=0
+D (1007) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1007) SD_HOST: difference between delay phases is 15625 ps
+D (1017) SD_HOST: host sampling edge is delayed by 0 ps
+D (1017) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1037) SD_HOST: freq: 400 khz, state: 0
+D (1037) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1037) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1047) SD_HOST: width: 1, state: 0
+D (1047) SD_HOST: slot_id=1 width=1
+D (1047) SD_HOST: slot_id=1 ddr=0
+D (1047) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1057) SD_HOST: difference between delay phases is 15625 ps
+D (1067) SD_HOST: host sampling edge is delayed by 0 ps
+D (1067) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1077) SD_HOST: freq: 400 khz, state: 0
+D (1077) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1087) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1087) SD_HOST: width: 1, state: 0
+D (1097) SD_HOST: slot_id=1 width=1
+D (1097) SD_HOST: slot_id=1 ddr=0
+D (1097) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1107) SD_HOST: difference between delay phases is 15625 ps
+D (1107) SD_HOST: host sampling edge is delayed by 0 ps
+D (1117) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1137) SD_HOST: freq: 400 khz, state: 0
+D (1137) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1137) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1137) SD_HOST: width: 1, state: 0
+D (1137) SD_HOST: slot_id=1 width=1
+D (1147) SD_HOST: slot_id=1 ddr=0
+D (1147) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1157) SD_HOST: difference between delay phases is 15625 ps
+D (1157) SD_HOST: host sampling edge is delayed by 0 ps
+D (1167) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1167) SD_HOST: freq: 400 khz, state: 0
+D (1177) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1177) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1187) SD_HOST: width: 1, state: 0
+D (1187) SD_HOST: slot_id=1 width=1
+D (1197) SD_HOST: slot_id=1 ddr=0
+D (1197) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1197) SD_HOST: difference between delay phases is 15625 ps
+D (1207) SD_HOST: host sampling edge is delayed by 0 ps
+D (1207) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1227) SD_HOST: freq: 400 khz, state: 0
+D (1227) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1227) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1237) SD_HOST: width: 1, state: 0
+D (1237) SD_HOST: slot_id=1 width=1
+D (1237) SD_HOST: slot_id=1 ddr=0
+D (1247) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1247) SD_HOST: difference between delay phases is 15625 ps
+D (1257) SD_HOST: host sampling edge is delayed by 0 ps
+D (1257) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1267) SD_HOST: freq: 400 khz, state: 0
+D (1267) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1277) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1277) SD_HOST: width: 1, state: 0
+D (1287) SD_HOST: slot_id=1 width=1
+D (1287) SD_HOST: slot_id=1 ddr=0
+D (1287) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1297) SD_HOST: difference between delay phases is 15625 ps
+D (1307) SD_HOST: host sampling edge is delayed by 0 ps
+D (1307) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1317) sdmmc_common: host_ocr=0xff8000 card_ocr=0xc0ff8000
+D (1317) sdmmc_common: sdmmc_card_init: host_ocr=00ff8000, card_ocr=c0ff8000
+D (1327) sdmmc_init: sdmmc_card_init: card type is SD
+D (1327) SD_HOST: freq: 400 khz, state: 0
+D (1337) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1337) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1347) SD_HOST: width: 1, state: 0
+D (1347) SD_HOST: slot_id=1 width=1
+D (1357) SD_HOST: slot_id=1 ddr=0
+D (1357) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1367) SD_HOST: difference between delay phases is 15625 ps
+D (1367) SD_HOST: host sampling edge is delayed by 0 ps
+D (1377) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1377) SD_HOST: freq: 400 khz, state: 0
+D (1387) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1387) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1397) SD_HOST: width: 1, state: 0
+D (1397) SD_HOST: slot_id=1 width=1
+D (1397) SD_HOST: slot_id=1 ddr=0
+D (1407) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1407) SD_HOST: difference between delay phases is 15625 ps
+D (1417) SD_HOST: host sampling edge is delayed by 0 ps
+D (1417) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1427) SD_HOST: freq: 400 khz, state: 0
+D (1427) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1437) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1447) SD_HOST: width: 1, state: 0
+D (1447) SD_HOST: slot_id=1 width=1
+D (1447) SD_HOST: slot_id=1 ddr=0
+D (1447) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1457) SD_HOST: difference between delay phases is 15625 ps
+D (1467) SD_HOST: host sampling edge is delayed by 0 ps
+D (1467) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1477) SD_HOST: freq: 400 khz, state: 0
+D (1477) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1487) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1487) SD_HOST: width: 1, state: 0
+D (1497) SD_HOST: slot_id=1 width=1
+D (1497) SD_HOST: slot_id=1 ddr=0
+D (1497) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1507) SD_HOST: difference between delay phases is 15625 ps
+D (1507) SD_HOST: host sampling edge is delayed by 0 ps
+D (1517) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1527) SD_HOST: freq: 400 khz, state: 0
+D (1527) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1527) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1537) SD_HOST: width: 1, state: 0
+D (1537) SD_HOST: slot_id=1 width=1
+D (1547) SD_HOST: slot_id=1 ddr=0
+D (1547) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1557) SD_HOST: difference between delay phases is 15625 ps
+D (1557) SD_HOST: host sampling edge is delayed by 0 ps
+D (1567) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1567) SD_HOST: freq: 400 khz, state: 0
+D (1577) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1577) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1587) SD_HOST: width: 1, state: 0
+D (1587) SD_HOST: slot_id=1 width=1
+D (1597) SD_HOST: slot_id=1 ddr=0
+D (1597) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1597) SD_HOST: difference between delay phases is 15625 ps
+D (1607) SD_HOST: host sampling edge is delayed by 0 ps
+D (1617) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1617) SD_HOST: freq: 400 khz, state: 0
+D (1617) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1627) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1637) SD_HOST: width: 1, state: 0
+D (1637) SD_HOST: slot_id=1 width=1
+D (1637) SD_HOST: slot_id=1 ddr=0
+D (1647) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1647) SD_HOST: difference between delay phases is 15625 ps
+D (1657) SD_HOST: host sampling edge is delayed by 0 ps
+D (1657) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1667) SD_HOST: freq: 400 khz, state: 0
+D (1667) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1677) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1677) SD_HOST: width: 1, state: 0
+D (1687) SD_HOST: slot_id=1 width=1
+D (1687) SD_HOST: slot_id=1 ddr=0
+D (1687) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1697) SD_HOST: difference between delay phases is 15625 ps
+D (1707) SD_HOST: host sampling edge is delayed by 0 ps
+D (1707) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1717) SD_HOST: freq: 400 khz, state: 0
+D (1717) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1727) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1727) SD_HOST: width: 1, state: 0
+D (1737) SD_HOST: slot_id=1 width=1
+D (1737) SD_HOST: slot_id=1 ddr=0
+D (1737) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1747) SD_HOST: difference between delay phases is 15625 ps
+D (1747) SD_HOST: host sampling edge is delayed by 0 ps
+D (1757) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1767) sdmmc_common: sdmmc_init_host_bus_width: using 4-bit bus
+[0;33mW (1767) SD_HOST: input line delay not supported, fallback to 0 delay[0m
+D (1777) SD_HOST: freq: 400 khz, state: 0
+D (1777) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1777) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1787) SD_HOST: width: 4, state: 1
+D (1797) SD_HOST: using GPIO21 as d3 pin
+D (1797) SD_HOST: slot_id=1 width=4
+D (1797) SD_HOST: slot_id=1 ddr=0
+D (1807) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1807) SD_HOST: difference between delay phases is 15625 ps
+D (1817) SD_HOST: host sampling edge is delayed by 0 ps
+D (1817) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1827) SD_HOST: freq: 400 khz, state: 0
+D (1827) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1837) SD_HOST: slot_id=1 clk_src=6 host_div=10 card_div=20 freq=400kHz (max 400kHz)
+D (1837) SD_HOST: width: 4, state: 1
+D (1847) SD_HOST: using GPIO21 as d3 pin
+D (1847) SD_HOST: slot_id=1 width=4
+D (1847) SD_HOST: slot_id=1 ddr=0
+D (1857) SD_HOST: slot->freq.freq_hz: 400000, delay_phase_total_num: 4
+D (1857) SD_HOST: difference between delay phases is 15625 ps
+D (1867) SD_HOST: host sampling edge is delayed by 0 ps
+D (1867) SD_HOST: delay line not supported, fallback to 0 delay line
+[0;33mW (1877) SD_HOST: input line delay not supported, fallback to 0 delay[0m
+D (1887) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1887) SD_HOST: freq: 20000 khz, state: 1
+D (1887) SD_HOST: clk_src_freq_hz: 160000000 hz
+D (1897) SD_HOST: slot_id=1 clk_src=6 host_div=8 card_div=0 freq=20000kHz (max 20000kHz)
+D (1907) SD_HOST: width: 4, state: 1
+D (1907) SD_HOST: using GPIO21 as d3 pin
+D (1907) SD_HOST: slot_id=1 width=4
+D (1917) SD_HOST: slot_id=1 ddr=0
+D (1917) SD_HOST: slot->freq.freq_hz: 20000000, delay_phase_total_num: 4
+D (1927) SD_HOST: difference between delay phases is 12500 ps
+D (1927) SD_HOST: host sampling edge is delayed by 0 ps
+D (1937) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1937) SD_HOST: width: 4, state: 1
+D (1947) SD_HOST: using GPIO21 as d3 pin
+D (1947) SD_HOST: slot_id=1 width=4
+D (1947) SD_HOST: slot_id=1 ddr=0
+D (1957) SD_HOST: slot->freq.freq_hz: 20000000, delay_phase_total_num: 4
+D (1957) SD_HOST: difference between delay phases is 12500 ps
+D (1967) SD_HOST: host sampling edge is delayed by 0 ps
+D (1967) SD_HOST: delay line not supported, fallback to 0 delay line
+D (1977) vfs_fat_sdmmc: using pdrv=0
+D (1977) SD_HOST: width: 4, state: 1
+D (1987) SD_HOST: using GPIO21 as d3 pin
+D (1987) SD_HOST: slot_id=1 width=4
+D (1987) SD_HOST: slot_id=1 ddr=0
+D (1997) SD_HOST: slot->freq.freq_hz: 20000000, delay_phase_total_num: 4
+D (1997) SD_HOST: difference between delay phases is 12500 ps
+D (2007) SD_HOST: host sampling edge is delayed by 0 ps
+D (2007) SD_HOST: delay line not supported, fallback to 0 delay line
+D (2017) SD_HOST: width: 4, state: 1
+D (2017) SD_HOST: using GPIO21 as d3 pin
+D (2027) SD_HOST: slot_id=1 width=4
+D (2027) SD_HOST: slot_id=1 ddr=0
+D (2027) SD_HOST: slot->freq.freq_hz: 20000000, delay_phase_total_num: 4
+D (2037) SD_HOST: difference between delay phases is 12500 ps
+D (2037) SD_HOST: host sampling edge is delayed by 0 ps
+D (2047) SD_HOST: delay line not supported, fallback to 0 delay line
+D (2057) SD_HOST: width: 4, state: 1
+D (2057) SD_HOST: using GPIO21 as d3 pin
+D (2057) SD_HOST: slot_id=1 width=4
+D (2057) SD_HOST: slot_id=1 ddr=0
+D (2067) SD_HOST: slot->freq.freq_hz: 20000000, delay_phase_total_num: 4
+D (2067) SD_HOST: difference between delay phases is 12500 ps
+D (2077) SD_HOST: host sampling edge is delayed by 0 ps
+D (2077) SD_HOST: delay line not supported, fallback to 0 delay line
+D (2087) SD_HOST: width: 4, state: 1
+D (2087) SD_HOST: using GPIO21 as d3 pin
+D (2097) SD_HOST: slot_id=1 width=4
+D (2097) SD_HOST: slot_id=1 ddr=0
+D (2097) SD_HOST: slot->freq.freq_hz: 20000000, delay_phase_total_num: 4
+D (2107) SD_HOST: difference between delay phases is 12500 ps
+D (2117) SD_HOST: host sampling edge is delayed by 0 ps
+D (2117) SD_HOST: delay line not supported, fallback to 0 delay line
+D (2127) SD_HOST: width: 4, state: 1
+D (2127) SD_HOST: using GPIO21 as d3 pin
+D (2127) SD_HOST: slot_id=1 width=4
+D (2137) SD_HOST: slot_id=1 ddr=0
+D (2137) SD_HOST: slot->freq.freq_hz: 20000000, delay_phase_total_num: 4
+D (2147) SD_HOST: difference between delay phases is 12500 ps
+D (2147) SD_HOST: host sampling edge is delayed by 0 ps
+D (2157) SD_HOST: delay line not supported, fallback to 0 delay line
+[0;33mW (2157) vfs_fat_sdmmc: failed to mount card (13)[0m
+[1;31mE (2167) vfs_fat_sdmmc: esp_vfs_fat_mount_internal failed (0xffffffff).[0m
+[1;31mE (2167) vfs_fat_sdmmc: esp_vfs_fat_mount_initialized failed (0xffffffff).[0m
+[1;31mE (2177) SDMMC_Backend: Failed to mount filesystem. [0m
+[1;31mE (2177) TEST_APP: Failed to mount SD card[0m
+[0;33mW (2187) SDMMC_Backend: Noting to unmount[0m
+[0;32mI (2187) main_task: Returned from app_main()[0m

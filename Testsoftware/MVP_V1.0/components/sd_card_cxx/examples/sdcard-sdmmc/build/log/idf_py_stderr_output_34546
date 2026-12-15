@@ -1,0 +1,80 @@
+Command: /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/sdcard-sdmmc.elf /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/bootloader/bootloader.elf -m '/opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python' '/opt/esp/idf/tools/idf.py'
+[0;33m--- esp-idf-monitor 1.9.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x400490d5: [0;33musb_uart_device_rx_one_char[0m[0m in [0;32mROM[0m
+[0m--- 0x403c8700: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x403c8908: [0;33mcall_start_cpu0[0m[0m at [0;32m/opt/esp/idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[0m--- 0x40375668: [0;33mext_mem_init[0m[0m at [0;32m/opt/esp/idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m549[0m
+[0m--- (inlined by) [0;33mcall_start_cpu0[0m[0m at [0;32m/opt/esp/idf/components/esp_system/port/cpu_start.c[0m[0m:[1;31m990[0m
+[0m--- 0x42001ca4: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x42002474: [0;33mspi_flash_op_unlock[0m[0m at [0;32m/opt/esp/idf/components/spi_flash/cache_utils.c[0m[0m:[1;31m78[0m
+[0m--- 0x42001bd4: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0;33m--- Warning: Checksum mismatch between flashed and built applications. Checksum of built application is cd50eeb1dea789bb070df30f97c241cfd78961b59d3f52a3aa26c106ff7f892f[0m
+[0m--- 0x42001cb8: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x42003c34: [0;33mheap_caps_get_info[0m[0m at [0;32m/opt/esp/idf/components/heap/heap_caps.c[0m[0m:[1;31m385[0m
+[0m--- 0x40374000: [0;33m_WindowOverflow4[0m[0m at [0;32m/opt/esp/idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2051[0m
+[0m--- 0x420079c4: [0;33mpthread_mutex_init[0m[0m at [0;32m/opt/esp/idf/components/pthread/pthread.c[0m[0m:[1;31m631[0m
+[0m--- 0x420072ac: [0;33mxSemaphoreCreateGenericWithCaps[0m[0m at [0;32m/opt/esp/idf/components/freertos/esp_additions/idf_additions.c[0m[0m:[1;31m310[0m
+[0m--- 0x420024c0: [0;33mspi_flash_mmap[0m[0m at [0;32m/opt/esp/idf/components/spi_flash/flash_mmap.c[0m[0m:[1;31m70[0m
+[0m--- 0x420024d0: [0;33mspi_flash_mmap[0m[0m at [0;32m/opt/esp/idf/components/spi_flash/flash_mmap.c[0m[0m:[1;31m79[0m
+[0m--- 0x4200830c: [0;33muart_read[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m299[0m
+[0m--- 0x42008a70: [0;33musb_serial_jtag_fcntl[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.c[0m[0m:[1;31m324[0m
+[0m--- 0x420096d8: [0;33mesp_vfs_readdir[0m[0m at [0;32m/opt/esp/idf/components/vfs/vfs_calls.c[0m[0m:[1;31m331[0m
+[0m--- 0x42001b24: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x420072b8: [0;33mxSemaphoreCreateGenericWithCaps[0m[0m at [0;32m/opt/esp/idf/components/freertos/esp_additions/idf_additions.c[0m[0m:[1;31m314[0m
+[0m--- 0x42001f54: [0;33mconsole_read[0m[0m at [0;32m/opt/esp/idf/components/esp_stdio/stdio_vfs.c[0m[0m:[1;31m120[0m
+[0m--- 0x42001d54: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x420122b4: [0;33mallocate_dma_buf[0m[0m at [0;32m/opt/esp/idf/components/sdmmc/sdmmc_cmd.c[0m[0m:[1;31m28[0m
+[0m--- 0x4201032c: [0;33msdmmc_slot_io_config[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/src/sd_host_sdmmc.c[0m[0m:[1;31m1231[0m
+[0m--- 0x42004e50: [0;33mclk_ll_rtc_fast_get_src[0m[0m at [0;32m/opt/esp/idf/components/esp_hal_clock/esp32s3/include/hal/clk_tree_ll.h[0m[0m:[1;31m596[0m
+[0m--- (inlined by) [0;33mesp_clk_tree_lp_fast_get_freq_hz[0m[0m at [0;32m/opt/esp/idf/components/esp_hw_support/port/esp_clk_tree_common.c[0m[0m:[1;31m189[0m
+[0m--- 0x420024dc: [0;33mspi_flash_mmap[0m[0m at [0;32m/opt/esp/idf/components/spi_flash/flash_mmap.c[0m[0m:[1;31m80[0m
+[0m--- 0x420083e4: [0;33muart_write[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m238[0m
+[0m--- 0x420024e8: [0;33mspi_flash_mmap[0m[0m at [0;32m/opt/esp/idf/components/spi_flash/flash_mmap.c[0m[0m:[1;31m85[0m
+[0m--- 0x4200f25a: [0;33msdmmc_host_do_transaction[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/legacy/src/sdmmc_transaction.c[0m[0m:[1;31m22[0m
+[0m--- 0x4200f66c: [0;33msdmmc_host_set_bus_ddr_mode[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/legacy/src/sdmmc_host.c[0m[0m:[1;31m212[0m
+[0m--- 0x40378591: [0;33mspi_flash_hal_erase_sector[0m[0m at [0;32m/opt/esp/idf/components/esp_hal_mspi/spi_flash_hal_iram.c[0m[0m:[1;31m49[0m
+[0m--- 0x42007b0d: [0;33mpthread_key_create[0m[0m at [0;32m/opt/esp/idf/components/pthread/pthread_local_storage.c[0m[0m:[1;31m65[0m
+[0m--- 0x4200828d: [0;33muart_fsync[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m409[0m
+[0m--- 0x42009059: [0;33munregister_fd[0m[0m at [0;32m/opt/esp/idf/components/vfs/vfs.c[0m[0m:[1;31m788[0m
+[0m--- 0x420075aa: [0;33madjust_boot_time[0m[0m at [0;32m/opt/esp/idf/components/esp_libc/src/time.c[0m[0m:[1;31m75[0m
+[0m--- 0x42001a30: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x42009059: [0;33munregister_fd[0m[0m at [0;32m/opt/esp/idf/components/vfs/vfs.c[0m[0m:[1;31m788[0m
+[0m--- 0x420075aa: [0;33madjust_boot_time[0m[0m at [0;32m/opt/esp/idf/components/esp_libc/src/time.c[0m[0m:[1;31m75[0m
+[0m--- 0x420126ed: [0;33msdmmc_send_cmd_send_csd[0m[0m at [0;32m/opt/esp/idf/components/sdmmc/sdmmc_cmd.c[0m[0m:[1;31m338[0m
+[0m--- 0x4201092a: [0;33msd_host_slot_get_clk_dividers[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/src/sd_host_sdmmc.c[0m[0m:[1;31m1035[0m
+[0m--- 0x42010d6d: [0;33msd_host_sdmmc_controller_add_slot[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/src/sd_host_sdmmc.c[0m[0m:[1;31m151[0m
+[0m--- 0x4201180b: [0;33mwait_for_busy_cleared[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/src/sd_trans_sdmmc.c[0m[0m:[1;31m469[0m
+[0m--- 0x40377f2f: [0;33mspimem_flash_ll_set_read_mode[0m[0m at [0;32m/opt/esp/idf/components/esp_hal_mspi/esp32s3/include/hal/spimem_flash_ll.h[0m[0m:[1;31m468[0m
+[0m--- 0x4200ae1b: [0;33mmount_volume[0m[0m at [0;32m/opt/esp/idf/components/fatfs/src/ff.c[0m[0m:[1;31m3423[0m
+[0m--- 0x4200b0d9: [0;33mget_fat[0m[0m at [0;32m/opt/esp/idf/components/fatfs/src/ff.c[0m[0m:[1;31m1180[0m
+[0m--- 0x4200b278: [0;33mcreate_chain[0m[0m at [0;32m/opt/esp/idf/components/fatfs/src/ff.c[0m[0m:[1;31m1606[0m
+[0m--- 0x4200ac70: [0;33mmount_volume[0m[0m at [0;32m/opt/esp/idf/components/fatfs/src/ff.c[0m[0m:[1;31m3529[0m
+[0m--- 0x42006f67: [0;33mxPortEnterCriticalTimeoutSafe[0m[0m at [0;32m/opt/esp/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m566[0m
+[0m--- (inlined by) [0;33mvPortEnterCriticalSafe[0m[0m at [0;32m/opt/esp/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m575[0m
+[0m--- (inlined by) [0;33mesp_sleep_sub_mode_config[0m[0m at [0;32m/opt/esp/idf/components/esp_hw_support/sleep_modes.c[0m[0m:[1;31m2528[0m
+[0m--- 0x42016eae: [0;33mgpio_sleep_set_direction[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m950[0m
+[0m--- 0x4200f25a: [0;33msdmmc_host_do_transaction[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/legacy/src/sdmmc_transaction.c[0m[0m:[1;31m22[0m
+[0m--- 0x4200f66c: [0;33msdmmc_host_set_bus_ddr_mode[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/legacy/src/sdmmc_host.c[0m[0m:[1;31m212[0m
+[0m--- 0x40378591: [0;33mspi_flash_hal_erase_sector[0m[0m at [0;32m/opt/esp/idf/components/esp_hal_mspi/spi_flash_hal_iram.c[0m[0m:[1;31m49[0m
+[0m--- 0x42007b12: [0;33mpthread_key_create[0m[0m at [0;32m/opt/esp/idf/components/pthread/pthread_local_storage.c[0m[0m:[1;31m65[0m
+[0m--- 0x4200828d: [0;33muart_fsync[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_uart/src/uart_vfs.c[0m[0m:[1;31m409[0m
+[0m--- 0x42009059: [0;33munregister_fd[0m[0m at [0;32m/opt/esp/idf/components/vfs/vfs.c[0m[0m:[1;31m788[0m
+[0m--- 0x420075aa: [0;33madjust_boot_time[0m[0m at [0;32m/opt/esp/idf/components/esp_libc/src/time.c[0m[0m:[1;31m75[0m
+[0m--- 0x42001a30: [0;33m_stext[0m[0m at [0;32m??[0m[0m:[1;31m?[0m
+[0m--- 0x42009059: [0;33munregister_fd[0m[0m at [0;32m/opt/esp/idf/components/vfs/vfs.c[0m[0m:[1;31m788[0m
+[0m--- 0x420075aa: [0;33madjust_boot_time[0m[0m at [0;32m/opt/esp/idf/components/esp_libc/src/time.c[0m[0m:[1;31m75[0m
+[0m--- 0x420126ed: [0;33msdmmc_send_cmd_send_csd[0m[0m at [0;32m/opt/esp/idf/components/sdmmc/sdmmc_cmd.c[0m[0m:[1;31m338[0m
+[0m--- 0x4201092a: [0;33msd_host_slot_get_clk_dividers[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/src/sd_host_sdmmc.c[0m[0m:[1;31m1035[0m
+[0m--- 0x42010d6d: [0;33msd_host_sdmmc_controller_add_slot[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/src/sd_host_sdmmc.c[0m[0m:[1;31m151[0m
+[0m--- 0x4201180b: [0;33mwait_for_busy_cleared[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_sdmmc/src/sd_trans_sdmmc.c[0m[0m:[1;31m469[0m
+[0m--- 0x40377ed1: [0;33mspimem_flash_ll_set_read_mode[0m[0m at [0;32m/opt/esp/idf/components/esp_hal_mspi/esp32s3/include/hal/spimem_flash_ll.h[0m[0m:[1;31m456[0m
+[0m--- 0x4200adfc: [0;33mmount_volume[0m[0m at [0;32m/opt/esp/idf/components/fatfs/src/ff.c[0m[0m:[1;31m3601[0m
+[0m--- 0x4200b0d9: [0;33mget_fat[0m[0m at [0;32m/opt/esp/idf/components/fatfs/src/ff.c[0m[0m:[1;31m1180[0m
+[0m--- 0x4200b278: [0;33mcreate_chain[0m[0m at [0;32m/opt/esp/idf/components/fatfs/src/ff.c[0m[0m:[1;31m1606[0m
+[0m--- 0x4200ac70: [0;33mmount_volume[0m[0m at [0;32m/opt/esp/idf/components/fatfs/src/ff.c[0m[0m:[1;31m3529[0m
+[0m--- 0x42006f67: [0;33mxPortEnterCriticalTimeoutSafe[0m[0m at [0;32m/opt/esp/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m566[0m
+[0m--- (inlined by) [0;33mvPortEnterCriticalSafe[0m[0m at [0;32m/opt/esp/idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h[0m[0m:[1;31m575[0m
+[0m--- (inlined by) [0;33mesp_sleep_sub_mode_config[0m[0m at [0;32m/opt/esp/idf/components/esp_hw_support/sleep_modes.c[0m[0m:[1;31m2528[0m
+[0m--- 0x42016eae: [0;33mgpio_sleep_set_direction[0m[0m at [0;32m/opt/esp/idf/components/esp_driver_gpio/src/gpio.c[0m[0m:[1;31m950[0m
+[0m

@@ -1,0 +1,3213 @@
+Command: /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/sdcard-sdmmc.elf /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/bootloader/bootloader.elf -m '/opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python' '/opt/esp/idf/tools/idf.py'
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x400490d5
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f54
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.2-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Nov  4 2026 11:53:33[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (28) boot: efuse block revision: v1.4[0m
+[0;32mI (32) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (43) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[0;32mI (76) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0df6ch ( 57196) map[0m
+[0;32mI (97) esp_image: segment 1: paddr=0001df94 vaddr=3fc93300 size=02084h (  8324) load[0m
+[0;32mI (99) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=19260h (103008) map[0m
+[0;32mI (120) esp_image: segment 3: paddr=00039288 vaddr=3fc95384 size=01300h (  4864) load[0m
+[0;32mI (122) esp_image: segment 4: paddr=0003a590 vaddr=40374000 size=0f28ch ( 62092) load[0m
+[0;32mI (138) esp_image: segment 5: paddr=00049824 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (145) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (145) boot: Disabling RNG early entropy source...[0m
+[0;32mI (156) cpu_start: Multicore app[0m
+D (156) cpu_start: Pro cpu up[0m
+D (156) cpu_start: Starting app cpu, entry point is 0x40375668[0m
+D (0) cpu_start: App cpu up[0m
+D (166) clk: RTC_SLOW_CLK calibration value: 3419200[0m
+[0;32mI (177) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+D (178) cpu_start: calling init function: 0x42001ca4 on core: 0[0m
+D (179) cpu_start: calling init function: 0x42002474 on core: 0[0m
+[0;32mI (185) cpu_start: Pro cpu start user code[0m
+[0;32mI (189) cpu_start: cpu freq: 240000000 Hz[0m
+D (194) cpu_start: calling init function: 0x42001bd4 on core: 0[0m
+[0;32mI (200) app_init: Application information:[0m
+[0;32mI (205) app_init: Project name:     tesserae-photopainter-7.3-bin-c[0m
+[0;32mI (212) app_init: App version:      v0.3.1-dirty[0m
+[0;32mI (217) app_init: Compile time:     Nov  4 2026 11:53:37[0m
+[0;32mI (223) app_init: ELF file SHA256:  eb038d32f...[0m
+[0;32mI (228) app_init: ESP-IDF:          v6.0.2-dirty[0m
+D (234) cpu_start: calling init function: 0x42001cb8 on core: 0[0m
+[0;32mI (240) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (244) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (249) efuse_init: Chip rev:         v0.2[0m
+D (254) cpu_start: calling init function: 0x42003c34 on core: 0[0m
+D (260) memory_layout: Checking 6 reserved memory ranges:[0m
+D (266) memory_layout: Reserved memory range 0x3fc84000 - 0x3fc93300[0m
+D (272) memory_layout: Reserved memory range 0x3fc93300 - 0x3fc970b0[0m
+D (278) memory_layout: Reserved memory range 0x3fceee34 - 0x3fcf0000[0m
+D (285) memory_layout: Reserved memory range 0x40374000 - 0x40383300[0m
+D (291) memory_layout: Reserved memory range 0x600fe000 - 0x600fe000[0m
+D (298) memory_layout: Reserved memory range 0x600fffe8 - 0x60100000[0m
+D (304) memory_layout: Building list of available memory regions:[0m
+D (310) memory_layout: Available memory region 0x3fc970b0 - 0x3fca0000[0m
+D (317) memory_layout: Available memory region 0x3fca0000 - 0x3fcb0000[0m
+D (324) memory_layout: Available memory region 0x3fcb0000 - 0x3fcc0000[0m
+D (330) memory_layout: Available memory region 0x3fcc0000 - 0x3fcd0000[0m
+D (337) memory_layout: Available memory region 0x3fcd0000 - 0x3fce0000[0m
+D (343) memory_layout: Available memory region 0x3fce0000 - 0x3fce9710[0m
+D (350) memory_layout: Available memory region 0x3fce9710 - 0x3fceee34[0m
+D (356) memory_layout: Available memory region 0x3fcf0000 - 0x3fcf8000[0m
+D (363) memory_layout: Available memory region 0x600fe000 - 0x600fffe8[0m
+[0;32mI (370) heap_init: Initializing. RAM available for dynamic allocation:[0m
+D (377) heap_init: New heap initialised at 0x3fc970b0[0m
+[0;32mI (382) heap_init: At 3FC970B0 len 00052660 (329 KiB): RAM[0m
+[0;32mI (388) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+D (394) heap_init: New heap initialised at 0x3fcf0000[0m
+[0;32mI (399) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+D (406) heap_init: New heap initialised at 0x600fe000[0m
+[0;32mI (411) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+D (417) cpu_start: calling init function: 0x420079c4 on core: 0[0m
+D (423) cpu_start: calling init function: 0x420072ac on core: 0[0m
+D (429) cpu_start: calling init function: 0x420024c0 on core: 0[0m
+D (435) intr_alloc: Connected src 39 to int 1 (cpu 0)[0m
+D (440) cpu_start: calling init function: 0x420024d0 on core: 0[0m
+D (446) cpu_start: calling init function: 0x4200830c on core: 0[0m
+D (452) cpu_start: calling init function: 0x42008a70 on core: 0[0m
+D (458) cpu_start: calling init function: 0x420096d8 on core: 0[0m
+D (464) cpu_start: calling init function: 0x42001b24 on core: 0[0m
+D (470) cpu_start: calling init function: 0x420072b8 on core: 0[0m
+D (476) cpu_start: calling init function: 0x42001f54 on core: 0[0m
+D (482) spi_flash: trying chip: issi[0m
+D (486) spi_flash: trying chip: gd[0m
+[0;32mI (489) spi_flash: detected chip: gd[0m
+[0;32mI (493) spi_flash: flash io: dio[0m
+D (497) cpu_start: calling init function: 0x42001d54 on core: 0[0m
+D (503) cpu_start: calling init function: 0x420122b4 on core: 0[0m
+D (509) cpu_start: calling init function: 0x4201032c on core: 0[0m
+D (515) cpu_start: calling init function: 0x42004e50 on core: 0[0m
+[0;32mI (521) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (529) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+D (536) cpu_start: calling init function: 0x420024dc on core: 0[0m
+D (542) cpu_start: calling init function: 0x420083e4 on core: 0[0m
+D (548) cpu_start: calling init function: 0x420024e8 on core: 0[0m
+D (554) intr_alloc: Connected src 79 to int 2 (cpu 0)[0m
+D (559) app_start: Starting scheduler on CPU0[0m
+D (563) intr_alloc: Connected src 57 to int 3 (cpu 0)[0m
+D (563) intr_alloc: Connected src 80 to int 0 (cpu 1)[0m
+D (568) app_start: Starting scheduler on CPU1[0m
+D (573) intr_alloc: Connected src 58 to int 1 (cpu 1)[0m
+[0;32mI (563) main_task: Started on CPU0[0m
+D (582) heap_init: New heap initialised at 0x3fce9710[0m
+D (587) intr_alloc: Connected src 52 to int 5 (cpu 0)[0m
+[0;32mI (592) main_task: Calling app_main()[0m
+D (597) i2c.common: new bus(0) at 0x3fce9db0[0m
+D (601) i2c.common: bus clock source frequency: 40000000hz[0m
+D (607) intr_alloc: Connected src 42 to int 8 (cpu 0)[0m
+[0;32mI (612) BQ25601: BQ25601 detected![0m
+[0;31mE (616) BQ25601: Reg00 is: 0x1D[0m
+[0;31mE (620) BQ25601: Reg01 is: 0x1C[0m
+[0;31mE (624) BQ25601: Reg02 is: 0x08[0m
+[0;31mE (628) BQ25601: Reg03 is: 0x10[0m
+[0;31mE (632) BQ25601: Reg04 is: 0x58[0m
+[0;31mE (635) BQ25601: Reg05 is: 0x8D[0m
+[0;31mE (639) BQ25601: Reg06 is: 0x66[0m
+[0;31mE (643) BQ25601: Reg07 is: 0x4C[0m
+[0;31mE (647) BQ25601: Reg08 is: 0x45[0m
+[0;31mE (650) BQ25601: Reg09 is: 0x05[0m
+[0;31mE (654) BQ25601: Reg0A is: 0x80[0m
+[0;31mE (658) BQ25601: Reg0B is: 0x11[0m
+[0;32mI (661) main: ================================[0m
+[0;32mI (667) main: Starting ePaper display test[0m
+[0;32mI (671) main: ================================[0m
+[0;32mI (676) main: Allocating framebuffer (192000 bytes)...[0m
+[0;32mI (682) main: Generating test image...[0m
+[0;32mI (687) main: Initializing ePaper interface...[0m
+D (692) gpio: GPIO[9]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+D (701) gpio: GPIO[10]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+D (709) gpio: GPIO[14]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+D (718) gpio: GPIO[13]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+D (727) spi_common: SPI3 use gpio matrix.[0m
+D (731) intr_alloc: Connected src 22 to int 9 (cpu 0)[0m
+D (736) spi_hal: eff: 10000, limit: 80000k(/0), 0 dummy, -1 delay[0m
+D (742) spi_master: SPI3: New device added to CS5, effective clock: 10000000 Hz[0m
+[0;32mI (749) main: ePaper interface initialized[0m
+[0;32mI (754) main: Displaying test image...[0m
+D (1248) spi_master: device5 locked the bus[0m
+D (1248) spi_master: device5 release bus[0m
+D (1248) spi_master: device5 locked the bus[0m
+D (1249) spi_master: device5 release bus[0m
+D (1253) spi_master: device5 locked the bus[0m
+D (1257) spi_master: device5 release bus[0m
+D (1261) spi_master: device5 locked the bus[0m
+D (1266) spi_master: device5 release bus[0m
+D (1270) spi_master: device5 locked the bus[0m
+D (1274) spi_master: device5 release bus[0m
+D (1278) spi_master: device5 locked the bus[0m
+D (1282) spi_master: device5 release bus[0m
+D (1286) spi_master: device5 locked the bus[0m
+D (1290) spi_master: device5 release bus[0m
+D (1294) spi_master: device5 locked the bus[0m
+D (1299) spi_master: device5 release bus[0m
+D (1302) spi_master: device5 locked the bus[0m
+D (1307) spi_master: device5 release bus[0m
+D (1311) spi_master: device5 locked the bus[0m
+D (1315) spi_master: device5 release bus[0m
+D (1319) spi_master: device5 locked the bus[0m
+D (1323) spi_master: device5 release bus[0m
+D (1327) spi_master: device5 locked the bus[0m
+D (1332) spi_master: device5 release bus[0m
+D (1335) spi_master: device5 locked the bus[0m
+D (1340) spi_master: device5 release bus[0m
+[0;32mI (1344) epd: Send inital sequence[0m
+D (1358) spi_master: device5 locked the bus[0m
+D (1358) spi_master: device5 release bus[0m
+[0;32mI (1358) epd: Sending 192000 bytes in 128-byte chunks (rotated 180)[0m
+D (1363) spi_master: device5 locked the bus[0m
+D (1367) spi_master: device5 release bus[0m
+D (1371) spi_master: device5 locked the bus[0m
+D (1376) spi_master: device5 release bus[0m
+D (1379) spi_master: device5 locked the bus[0m
+D (1384) spi_master: device5 release bus[0m
+D (1388) spi_master: device5 locked the bus[0m
+D (1392) spi_master: device5 release bus[0m
+D (1396) spi_master: device5 locked the bus[0m
+D (1400) spi_master: device5 release bus[0m
+D (1404) spi_master: device5 locked the bus[0m
+D (1409) spi_master: device5 release bus[0m
+D (1412) spi_master: device5 locked the bus[0m
+D (1417) spi_master: device5 release bus[0m
+D (1421) spi_master: device5 locked the bus[0m
+D (1425) spi_master: device5 release bus[0m
+D (1429) spi_master: device5 locked the bus[0m
+D (1433) spi_master: device5 release bus[0m
+D (1437) spi_master: device5 locked the bus[0m
+D (1442) spi_master: device5 release bus[0m
+D (1445) spi_master: device5 locked the bus[0m
+D (1450) spi_master: device5 release bus[0m
+D (1454) spi_master: device5 locked the bus[0m
+D (1458) spi_master: device5 release bus[0m
+D (1462) spi_master: device5 locked the bus[0m
+D (1466) spi_master: device5 release bus[0m
+D (1470) spi_master: device5 locked the bus[0m
+D (1475) spi_master: device5 release bus[0m
+D (1478) spi_master: device5 locked the bus[0m
+D (1483) spi_master: device5 release bus[0m
+D (1487) spi_master: device5 locked the bus[0m
+D (1491) spi_master: device5 release bus[0m
+D (1495) spi_master: device5 locked the bus[0m
+D (1499) spi_master: device5 release bus[0m
+D (1503) spi_master: device5 locked the bus[0m
+D (1508) spi_master: device5 release bus[0m
+D (1511) spi_master: device5 locked the bus[0m
+D (1516) spi_master: device5 release bus[0m
+D (1520) spi_master: device5 locked the bus[0m
+D (1524) spi_master: device5 release bus[0m
+D (1528) spi_master: device5 locked the bus[0m
+D (1532) spi_master: device5 release bus[0m
+D (1536) spi_master: device5 locked the bus[0m
+D (1541) spi_master: device5 release bus[0m
+D (1544) spi_master: device5 locked the bus[0m
+D (1549) spi_master: device5 release bus[0m
+D (1553) spi_master: device5 locked the bus[0m
+D (1557) spi_master: device5 release bus[0m
+D (1561) spi_master: device5 locked the bus[0m
+D (1565) spi_master: device5 release bus[0m
+D (1569) spi_master: device5 locked the bus[0m
+D (1574) spi_master: device5 release bus[0m
+D (1577) spi_master: device5 locked the bus[0m
+D (1582) spi_master: device5 release bus[0m
+D (1586) spi_master: device5 locked the bus[0m
+D (1590) spi_master: device5 release bus[0m
+D (1594) spi_master: device5 locked the bus[0m
+D (1598) spi_master: device5 release bus[0m
+D (1602) spi_master: device5 locked the bus[0m
+D (1606) spi_master: device5 release bus[0m
+D (1610) spi_master: device5 locked the bus[0m
+D (1615) spi_master: device5 release bus[0m
+D (1619) spi_master: device5 locked the bus[0m
+D (1623) spi_master: device5 release bus[0m
+D (1627) spi_master: device5 locked the bus[0m
+D (1631) spi_master: device5 release bus[0m
+D (1635) spi_master: device5 locked the bus[0m
+D (1639) spi_master: device5 release bus[0m
+D (1643) spi_master: device5 locked the bus[0m
+D (1648) spi_master: device5 release bus[0m
+D (1652) spi_master: device5 locked the bus[0m
+D (1656) spi_master: device5 release bus[0m
+D (1660) spi_master: device5 locked the bus[0m
+D (1664) spi_master: device5 release bus[0m
+D (1668) spi_master: device5 locked the bus[0m
+D (1672) spi_master: device5 release bus[0m
+D (1676) spi_master: device5 locked the bus[0m
+D (1681) spi_master: device5 release bus[0m
+D (1685) spi_master: device5 locked the bus[0m
+D (1689) spi_master: device5 release bus[0m
+D (1693) spi_master: device5 locked the bus[0m
+D (1697) spi_master: device5 release bus[0m
+D (1701) spi_master: device5 locked the bus[0m
+D (1705) spi_master: device5 release bus[0m
+D (1709) spi_master: device5 locked the bus[0m
+D (1714) spi_master: device5 release bus[0m
+D (1718) spi_master: device5 locked the bus[0m
+D (1722) spi_master: device5 release bus[0m
+D (1726) spi_master: device5 locked the bus[0m
+D (1730) spi_master: device5 release bus[0m
+D (1734) spi_master: device5 locked the bus[0m
+D (1738) spi_master: device5 release bus[0m
+D (1742) spi_master: device5 locked the bus[0m
+D (1747) spi_master: device5 release bus[0m
+D (1751) spi_master: device5 locked the bus[0m
+D (1755) spi_master: device5 release bus[0m
+D (1759) spi_master: device5 locked the bus[0m
+D (1763) spi_master: device5 release bus[0m
+D (1767) spi_master: device5 locked the bus[0m
+D (1771) spi_master: device5 release bus[0m
+D (1775) spi_master: device5 locked the bus[0m
+D (1780) spi_master: device5 release bus[0m
+D (1784) spi_master: device5 locked the bus[0m
+D (1788) spi_master: device5 release bus[0m
+D (1792) spi_master: device5 locked the bus[0m
+D (1796) spi_master: device5 release bus[0m
+D (1800) spi_master: device5 locked the bus[0m
+D (1804) spi_master: device5 release bus[0m
+D (1808) spi_master: device5 locked the bus[0m
+D (1813) spi_master: device5 release bus[0m
+D (1817) spi_master: device5 locked the bus[0m
+D (1821) spi_master: device5 release bus[0m
+D (1825) spi_master: device5 locked the bus[0m
+D (1829) spi_master: device5 release bus[0m
+D (1833) spi_master: device5 locked the bus[0m
+D (1837) spi_master: device5 release bus[0m
+D (1841) spi_master: device5 locked the bus[0m
+D (1846) spi_master: device5 release bus[0m
+D (1849) spi_master: device5 locked the bus[0m
+D (1854) spi_master: device5 release bus[0m
+D (1858) spi_master: device5 locked the bus[0m
+D (1862) spi_master: device5 release bus[0m
+D (1866) spi_master: device5 locked the bus[0m
+D (1870) spi_master: device5 release bus[0m
+D (1874) spi_master: device5 locked the bus[0m
+D (1879) spi_master: device5 release bus[0m
+D (1882) spi_master: device5 locked the bus[0m
+D (1887) spi_master: device5 release bus[0m
+D (1891) spi_master: device5 locked the bus[0m
+D (1895) spi_master: device5 release bus[0m
+D (1899) spi_master: device5 locked the bus[0m
+D (1903) spi_master: device5 release bus[0m
+D (1907) spi_master: device5 locked the bus[0m
+D (1912) spi_master: device5 release bus[0m
+D (1915) spi_master: device5 locked the bus[0m
+D (1920) spi_master: device5 release bus[0m
+D (1924) spi_master: device5 locked the bus[0m
+D (1928) spi_master: device5 release bus[0m
+D (1932) spi_master: device5 locked the bus[0m
+D (1936) spi_master: device5 release bus[0m
+D (1940) spi_master: device5 locked the bus[0m
+D (1945) spi_master: device5 release bus[0m
+D (1948) spi_master: device5 locked the bus[0m
+D (1953) spi_master: device5 release bus[0m
+D (1957) spi_master: device5 locked the bus[0m
+D (1961) spi_master: device5 release bus[0m
+D (1965) spi_master: device5 locked the bus[0m
+D (1969) spi_master: device5 release bus[0m
+D (1973) spi_master: device5 locked the bus[0m
+D (1978) spi_master: device5 release bus[0m
+D (1981) spi_master: device5 locked the bus[0m
+D (1986) spi_master: device5 release bus[0m
+D (1990) spi_master: device5 locked the bus[0m
+D (1994) spi_master: device5 release bus[0m
+D (1998) spi_master: device5 locked the bus[0m
+D (2002) spi_master: device5 release bus[0m
+D (2006) spi_master: device5 locked the bus[0m
+D (2011) spi_master: device5 release bus[0m
+D (2014) spi_master: device5 locked the bus[0m
+D (2019) spi_master: device5 release bus[0m
+D (2023) spi_master: device5 locked the bus[0m
+D (2027) spi_master: device5 release bus[0m
+D (2031) spi_master: device5 locked the bus[0m
+D (2035) spi_master: device5 release bus[0m
+D (2039) spi_master: device5 locked the bus[0m
+D (2044) spi_master: device5 release bus[0m
+D (2047) spi_master: device5 locked the bus[0m
+D (2052) spi_master: device5 release bus[0m
+D (2056) spi_master: device5 locked the bus[0m
+D (2060) spi_master: device5 release bus[0m
+D (2064) spi_master: device5 locked the bus[0m
+D (2068) spi_master: device5 release bus[0m
+D (2072) spi_master: device5 locked the bus[0m
+D (2076) spi_master: device5 release bus[0m
+D (2080) spi_master: device5 locked the bus[0m
+D (2085) spi_master: device5 release bus[0m
+D (2089) spi_master: device5 locked the bus[0m
+D (2093) spi_master: device5 release bus[0m
+D (2097) spi_master: device5 locked the bus[0m
+D (2101) spi_master: device5 release bus[0m
+D (2105) spi_master: device5 locked the bus[0m
+D (2109) spi_master: device5 release bus[0m
+D (2113) spi_master: device5 locked the bus[0m
+D (2118) spi_master: device5 release bus[0m
+D (2122) spi_master: device5 locked the bus[0m
+D (2126) spi_master: device5 release bus[0m
+D (2130) spi_master: device5 locked the bus[0m
+D (2134) spi_master: device5 release bus[0m
+D (2138) spi_master: device5 locked the bus[0m
+D (2142) spi_master: device5 release bus[0m
+D (2146) spi_master: device5 locked the bus[0m
+D (2151) spi_master: device5 release bus[0m
+D (2155) spi_master: device5 locked the bus[0m
+D (2159) spi_master: device5 release bus[0m
+D (2163) spi_master: device5 locked the bus[0m
+D (2167) spi_master: device5 release bus[0m
+D (2171) spi_master: device5 locked the bus[0m
+D (2175) spi_master: device5 release bus[0m
+D (2179) spi_master: device5 locked the bus[0m
+D (2184) spi_master: device5 release bus[0m
+D (2188) spi_master: device5 locked the bus[0m
+D (2192) spi_master: device5 release bus[0m
+D (2196) spi_master: device5 locked the bus[0m
+D (2200) spi_master: device5 release bus[0m
+D (2204) spi_master: device5 locked the bus[0m
+D (2208) spi_master: device5 release bus[0m
+D (2212) spi_master: device5 locked the bus[0m
+D (2217) spi_master: device5 release bus[0m
+D (2221) spi_master: device5 locked the bus[0m
+D (2225) spi_master: device5 release bus[0m
+D (2229) spi_master: device5 locked the bus[0m
+D (2233) spi_master: device5 release bus[0m
+D (2237) spi_master: device5 locked the bus[0m
+D (2241) spi_master: device5 release bus[0m
+D (2245) spi_master: device5 locked the bus[0m
+D (2250) spi_master: device5 release bus[0m
+D (2254) spi_master: device5 locked the bus[0m
+D (2258) spi_master: device5 release bus[0m
+D (2262) spi_master: device5 locked the bus[0m
+D (2266) spi_master: device5 release bus[0m
+D (2270) spi_master: device5 locked the bus[0m
+D (2274) spi_master: device5 release bus[0m
+D (2278) spi_master: device5 locked the bus[0m
+D (2283) spi_master: device5 release bus[0m
+D (2287) spi_master: device5 locked the bus[0m
+D (2291) spi_master: device5 release bus[0m
+D (2295) spi_master: device5 locked the bus[0m
+D (2299) spi_master: device5 release bus[0m
+D (2303) spi_master: device5 locked the bus[0m
+D (2307) spi_master: device5 release bus[0m
+D (2311) spi_master: device5 locked the bus[0m
+D (2316) spi_master: device5 release bus[0m
+D (2320) spi_master: device5 locked the bus[0m
+D (2324) spi_master: device5 release bus[0m
+D (2328) spi_master: device5 locked the bus[0m
+D (2332) spi_master: device5 release bus[0m
+D (2336) spi_master: device5 locked the bus[0m
+D (2340) spi_master: device5 release bus[0m
+D (2344) spi_master: device5 locked the bus[0m
+D (2349) spi_master: device5 release bus[0m
+D (2352) spi_master: device5 locked the bus[0m
+D (2357) spi_master: device5 release bus[0m
+D (2361) spi_master: device5 locked the bus[0m
+D (2365) spi_master: device5 release bus[0m
+D (2369) spi_master: device5 locked the bus[0m
+D (2373) spi_master: device5 release bus[0m
+D (2377) spi_master: device5 locked the bus[0m
+D (2382) spi_master: device5 release bus[0m
+D (2385) spi_master: device5 locked the bus[0m
+D (2390) spi_master: device5 release bus[0m
+D (2394) spi_master: device5 locked the bus[0m
+D (2398) spi_master: device5 release bus[0m
+D (2402) spi_master: device5 locked the bus[0m
+D (2406) spi_master: device5 release bus[0m
+D (2410) spi_master: device5 locked the bus[0m
+D (2415) spi_master: device5 release bus[0m
+D (2418) spi_master: device5 locked the bus[0m
+D (2423) spi_master: device5 release bus[0m
+D (2427) spi_master: device5 locked the bus[0m
+D (2431) spi_master: device5 release bus[0m
+D (2435) spi_master: device5 locked the bus[0m
+D (2439) spi_master: device5 release bus[0m
+D (2443) spi_master: device5 locked the bus[0m
+D (2448) spi_master: device5 release bus[0m
+D (2451) spi_master: device5 locked the bus[0m
+D (2456) spi_master: device5 release bus[0m
+D (2460) spi_master: device5 locked the bus[0m
+D (2464) spi_master: device5 release bus[0m
+D (2468) spi_master: device5 locked the bus[0m
+D (2472) spi_master: device5 release bus[0m
+D (2476) spi_master: device5 locked the bus[0m
+D (2481) spi_master: device5 release bus[0m
+D (2484) spi_master: device5 locked the bus[0m
+D (2489) spi_master: device5 release bus[0m
+D (2493) spi_master: device5 locked the bus[0m
+D (2497) spi_master: device5 release bus[0m
+D (2501) spi_master: device5 locked the bus[0m
+D (2505) spi_master: device5 release bus[0m
+D (2509) spi_master: device5 locked the bus[0m
+D (2514) spi_master: device5 release bus[0m
+D (2517) spi_master: device5 locked the bus[0m
+D (2522) spi_master: device5 release bus[0m
+D (2526) spi_master: device5 locked the bus[0m
+D (2530) spi_master: device5 release bus[0m
+D (2534) spi_master: device5 locked the bus[0m
+D (2538) spi_master: device5 release bus[0m
+D (2542) spi_master: device5 locked the bus[0m
+D (2546) spi_master: device5 release bus[0m
+D (2550) spi_master: device5 locked the bus[0m
+D (2555) spi_master: device5 release bus[0m
+D (2559) spi_master: device5 locked the bus[0m
+D (2563) spi_master: device5 release bus[0m
+D (2567) spi_master: device5 locked the bus[0m
+D (2571) spi_master: device5 release bus[0m
+D (2575) spi_master: device5 locked the bus[0m
+D (2579) spi_master: device5 release bus[0m
+D (2583) spi_master: device5 locked the bus[0m
+D (2588) spi_master: device5 release bus[0m
+D (2592) spi_master: device5 locked the bus[0m
+D (2596) spi_master: device5 release bus[0m
+D (2600) spi_master: device5 locked the bus[0m
+D (2604) spi_master: device5 release bus[0m
+D (2608) spi_master: device5 locked the bus[0m
+D (2612) spi_master: device5 release bus[0m
+D (2616) spi_master: device5 locked the bus[0m
+D (2621) spi_master: device5 release bus[0m
+D (2625) spi_master: device5 locked the bus[0m
+D (2629) spi_master: device5 release bus[0m
+D (2633) spi_master: device5 locked the bus[0m
+D (2637) spi_master: device5 release bus[0m
+D (2641) spi_master: device5 locked the bus[0m
+D (2645) spi_master: device5 release bus[0m
+D (2649) spi_master: device5 locked the bus[0m
+D (2654) spi_master: device5 release bus[0m
+D (2658) spi_master: device5 locked the bus[0m
+D (2662) spi_master: device5 release bus[0m
+D (2666) spi_master: device5 locked the bus[0m
+D (2670) spi_master: device5 release bus[0m
+D (2674) spi_master: device5 locked the bus[0m
+D (2678) spi_master: device5 release bus[0m
+D (2682) spi_master: device5 locked the bus[0m
+D (2687) spi_master: device5 release bus[0m
+D (2691) spi_master: device5 locked the bus[0m
+D (2695) spi_master: device5 release bus[0m
+D (2699) spi_master: device5 locked the bus[0m
+D (2703) spi_master: device5 release bus[0m
+D (2707) spi_master: device5 locked the bus[0m
+D (2711) spi_master: device5 release bus[0m
+D (2715) spi_master: device5 locked the bus[0m
+D (2720) spi_master: device5 release bus[0m
+D (2724) spi_master: device5 locked the bus[0m
+D (2728) spi_master: device5 release bus[0m
+D (2732) spi_master: device5 locked the bus[0m
+D (2736) spi_master: device5 release bus[0m
+D (2740) spi_master: device5 locked the bus[0m
+D (2744) spi_master: device5 release bus[0m
+D (2748) spi_master: device5 locked the bus[0m
+D (2753) spi_master: device5 release bus[0m
+D (2757) spi_master: device5 locked the bus[0m
+D (2761) spi_master: device5 release bus[0m
+D (2765) spi_master: device5 locked the bus[0m
+D (2769) spi_master: device5 release bus[0m
+D (2773) spi_master: device5 locked the bus[0m
+D (2777) spi_master: device5 release bus[0m
+D (2781) spi_master: device5 locked the bus[0m
+D (2786) spi_master: device5 release bus[0m
+D (2790) spi_master: device5 locked the bus[0m
+D (2794) spi_master: device5 release bus[0m
+D (2798) spi_master: device5 locked the bus[0m
+D (2802) spi_master: device5 release bus[0m
+D (2806) spi_master: device5 locked the bus[0m
+D (2810) spi_master: device5 release bus[0m
+D (2814) spi_master: device5 locked the bus[0m
+D (2819) spi_master: device5 release bus[0m
+D (2822) spi_master: device5 locked the bus[0m
+D (2827) spi_master: device5 release bus[0m
+D (2831) spi_master: device5 locked the bus[0m
+D (2835) spi_master: device5 release bus[0m
+D (2839) spi_master: device5 locked the bus[0m
+D (2843) spi_master: device5 release bus[0m
+D (2847) spi_master: device5 locked the bus[0m
+D (2852) spi_master: device5 release bus[0m
+D (2855) spi_master: device5 locked the bus[0m
+D (2860) spi_master: device5 release bus[0m
+D (2864) spi_master: device5 locked the bus[0m
+D (2868) spi_master: device5 release bus[0m
+D (2872) spi_master: device5 locked the bus[0m
+D (2876) spi_master: device5 release bus[0m
+D (2880) spi_master: device5 locked the bus[0m
+D (2885) spi_master: device5 release bus[0m
+D (2888) spi_master: device5 locked the bus[0m
+D (2893) spi_master: device5 release bus[0m
+D (2897) spi_master: device5 locked the bus[0m
+D (2901) spi_master: device5 release bus[0m
+D (2905) spi_master: device5 locked the bus[0m
+D (2909) spi_master: device5 release bus[0m
+D (2913) spi_master: device5 locked the bus[0m
+D (2918) spi_master: device5 release bus[0m
+D (2921) spi_master: device5 locked the bus[0m
+D (2926) spi_master: device5 release bus[0m
+D (2930) spi_master: device5 locked the bus[0m
+D (2934) spi_master: device5 release bus[0m
+D (2938) spi_master: device5 locked the bus[0m
+D (2942) spi_master: device5 release bus[0m
+D (2946) spi_master: device5 locked the bus[0m
+D (2951) spi_master: device5 release bus[0m
+D (2954) spi_master: device5 locked the bus[0m
+D (2959) spi_master: device5 release bus[0m
+D (2963) spi_master: device5 locked the bus[0m
+D (2967) spi_master: device5 release bus[0m
+D (2971) spi_master: device5 locked the bus[0m
+D (2975) spi_master: device5 release bus[0m
+D (2979) spi_master: device5 locked the bus[0m
+D (2984) spi_master: device5 release bus[0m
+D (2987) spi_master: device5 locked the bus[0m
+D (2992) spi_master: device5 release bus[0m
+D (2996) spi_master: device5 locked the bus[0m
+D (3000) spi_master: device5 release bus[0m
+D (3004) spi_master: device5 locked the bus[0m
+D (3008) spi_master: device5 release bus[0m
+D (3012) spi_master: device5 locked the bus[0m
+D (3017) spi_master: device5 release bus[0m
+D (3020) spi_master: device5 locked the bus[0m
+D (3025) spi_master: device5 release bus[0m
+D (3029) spi_master: device5 locked the bus[0m
+D (3033) spi_master: device5 release bus[0m
+D (3037) spi_master: device5 locked the bus[0m
+D (3041) spi_master: device5 release bus[0m
+D (3045) spi_master: device5 locked the bus[0m
+D (3049) spi_master: device5 release bus[0m
+D (3053) spi_master: device5 locked the bus[0m
+D (3058) spi_master: device5 release bus[0m
+D (3062) spi_master: device5 locked the bus[0m
+D (3066) spi_master: device5 release bus[0m
+D (3070) spi_master: device5 locked the bus[0m
+D (3074) spi_master: device5 release bus[0m
+D (3078) spi_master: device5 locked the bus[0m
+D (3082) spi_master: device5 release bus[0m
+D (3086) spi_master: device5 locked the bus[0m
+D (3091) spi_master: device5 release bus[0m
+D (3095) spi_master: device5 locked the bus[0m
+D (3099) spi_master: device5 release bus[0m
+D (3103) spi_master: device5 locked the bus[0m
+D (3107) spi_master: device5 release bus[0m
+D (3111) spi_master: device5 locked the bus[0m
+D (3115) spi_master: device5 release bus[0m
+D (3119) spi_master: device5 locked the bus[0m
+D (3124) spi_master: device5 release bus[0m
+D (3128) spi_master: device5 locked the bus[0m
+D (3132) spi_master: device5 release bus[0m
+D (3136) spi_master: device5 locked the bus[0m
+D (3140) spi_master: device5 release bus[0m
+D (3144) spi_master: device5 locked the bus[0m
+D (3148) spi_master: device5 release bus[0m
+D (3152) spi_master: device5 locked the bus[0m
+D (3157) spi_master: device5 release bus[0m
+D (3161) spi_master: device5 locked the bus[0m
+D (3165) spi_master: device5 release bus[0m
+D (3169) spi_master: device5 locked the bus[0m
+D (3173) spi_master: device5 release bus[0m
+D (3177) spi_master: device5 locked the bus[0m
+D (3181) spi_master: device5 release bus[0m
+D (3185) spi_master: device5 locked the bus[0m
+D (3190) spi_master: device5 release bus[0m
+D (3194) spi_master: device5 locked the bus[0m
+D (3198) spi_master: device5 release bus[0m
+D (3202) spi_master: device5 locked the bus[0m
+D (3206) spi_master: device5 release bus[0m
+D (3210) spi_master: device5 locked the bus[0m
+D (3214) spi_master: device5 release bus[0m
+D (3218) spi_master: device5 locked the bus[0m
+D (3223) spi_master: device5 release bus[0m
+D (3227) spi_master: device5 locked the bus[0m
+D (3231) spi_master: device5 release bus[0m
+D (3235) spi_master: device5 locked the bus[0m
+D (3239) spi_master: device5 release bus[0m
+D (3243) spi_master: device5 locked the bus[0m
+D (3247) spi_master: device5 release bus[0m
+D (3251) spi_master: device5 locked the bus[0m
+D (3256) spi_master: device5 release bus[0m
+D (3260) spi_master: device5 locked the bus[0m
+D (3264) spi_master: device5 release bus[0m
+D (3268) spi_master: device5 locked the bus[0m
+D (3272) spi_master: device5 release bus[0m
+D (3276) spi_master: device5 locked the bus[0m
+D (3280) spi_master: device5 release bus[0m
+D (3284) spi_master: device5 locked the bus[0m
+D (3289) spi_master: device5 release bus[0m
+D (3292) spi_master: device5 locked the bus[0m
+D (3297) spi_master: device5 release bus[0m
+D (3301) spi_master: device5 locked the bus[0m
+D (3305) spi_master: device5 release bus[0m
+D (3309) spi_master: device5 locked the bus[0m
+D (3313) spi_master: device5 release bus[0m
+D (3317) spi_master: device5 locked the bus[0m
+D (3322) spi_master: device5 release bus[0m
+D (3325) spi_master: device5 locked the bus[0m
+D (3330) spi_master: device5 release bus[0m
+D (3334) spi_master: device5 locked the bus[0m
+D (3338) spi_master: device5 release bus[0m
+D (3342) spi_master: device5 locked the bus[0m
+D (3346) spi_master: device5 release bus[0m
+D (3350) spi_master: device5 locked the bus[0m
+D (3355) spi_master: device5 release bus[0m
+D (3358) spi_master: device5 locked the bus[0m
+D (3363) spi_master: device5 release bus[0m
+D (3367) spi_master: device5 locked the bus[0m
+D (3371) spi_master: device5 release bus[0m
+D (3375) spi_master: device5 locked the bus[0m
+D (3379) spi_master: device5 release bus[0m
+D (3383) spi_master: device5 locked the bus[0m
+D (3388) spi_master: device5 release bus[0m
+D (3391) spi_master: device5 locked the bus[0m
+D (3396) spi_master: device5 release bus[0m
+D (3400) spi_master: device5 locked the bus[0m
+D (3404) spi_master: device5 release bus[0m
+D (3408) spi_master: device5 locked the bus[0m
+D (3412) spi_master: device5 release bus[0m
+D (3416) spi_master: device5 locked the bus[0m
+D (3421) spi_master: device5 release bus[0m
+D (3424) spi_master: device5 locked the bus[0m
+D (3429) spi_master: device5 release bus[0m
+D (3433) spi_master: device5 locked the bus[0m
+D (3437) spi_master: device5 release bus[0m
+D (3441) spi_master: device5 locked the bus[0m
+D (3445) spi_master: device5 release bus[0m
+D (3449) spi_master: device5 locked the bus[0m
+D (3454) spi_master: device5 release bus[0m
+D (3457) spi_master: device5 locked the bus[0m
+D (3462) spi_master: device5 release bus[0m
+D (3466) spi_master: device5 locked the bus[0m
+D (3470) spi_master: device5 release bus[0m
+D (3474) spi_master: device5 locked the bus[0m
+D (3478) spi_master: device5 release bus[0m
+D (3482) spi_master: device5 locked the bus[0m
+D (3487) spi_master: device5 release bus[0m
+D (3490) spi_master: device5 locked the bus[0m
+D (3495) spi_master: device5 release bus[0m
+D (3499) spi_master: device5 locked the bus[0m
+D (3503) spi_master: device5 release bus[0m
+D (3507) spi_master: device5 locked the bus[0m
+D (3511) spi_master: device5 release bus[0m
+D (3515) spi_master: device5 locked the bus[0m
+D (3519) spi_master: device5 release bus[0m
+D (3523) spi_master: device5 locked the bus[0m
+D (3528) spi_master: device5 release bus[0m
+D (3532) spi_master: device5 locked the bus[0m
+D (3536) spi_master: device5 release bus[0m
+D (3540) spi_master: device5 locked the bus[0m
+D (3544) spi_master: device5 release bus[0m
+D (3548) spi_master: device5 locked the bus[0m
+D (3552) spi_master: device5 release bus[0m
+D (3556) spi_master: device5 locked the bus[0m
+D (3561) spi_master: device5 release bus[0m
+D (3565) spi_master: device5 locked the bus[0m
+D (3569) spi_master: device5 release bus[0m
+D (3573) spi_master: device5 locked the bus[0m
+D (3577) spi_master: device5 release bus[0m
+D (3581) spi_master: device5 locked the bus[0m
+D (3585) spi_master: device5 release bus[0m
+D (3589) spi_master: device5 locked the bus[0m
+D (3594) spi_master: device5 release bus[0m
+D (3598) spi_master: device5 locked the bus[0m
+D (3602) spi_master: device5 release bus[0m
+D (3606) spi_master: device5 locked the bus[0m
+D (3610) spi_master: device5 release bus[0m
+D (3614) spi_master: device5 locked the bus[0m
+D (3618) spi_master: device5 release bus[0m
+D (3622) spi_master: device5 locked the bus[0m
+D (3627) spi_master: device5 release bus[0m
+D (3631) spi_master: device5 locked the bus[0m
+D (3635) spi_master: device5 release bus[0m
+D (3639) spi_master: device5 locked the bus[0m
+D (3643) spi_master: device5 release bus[0m
+D (3647) spi_master: device5 locked the bus[0m
+D (3651) spi_master: device5 release bus[0m
+D (3655) spi_master: device5 locked the bus[0m
+D (3660) spi_master: device5 release bus[0m
+D (3664) spi_master: device5 locked the bus[0m
+D (3668) spi_master: device5 release bus[0m
+D (3672) spi_master: device5 locked the bus[0m
+D (3676) spi_master: device5 release bus[0m
+D (3680) spi_master: device5 locked the bus[0m
+D (3684) spi_master: device5 release bus[0m
+D (3688) spi_master: device5 locked the bus[0m
+D (3693) spi_master: device5 release bus[0m
+D (3697) spi_master: device5 locked the bus[0m
+D (3701) spi_master: device5 release bus[0m
+D (3705) spi_master: device5 locked the bus[0m
+D (3709) spi_master: device5 release bus[0m
+D (3713) spi_master: device5 locked the bus[0m
+D (3717) spi_master: device5 release bus[0m
+D (3721) spi_master: device5 locked the bus[0m
+D (3726) spi_master: device5 release bus[0m
+D (3730) spi_master: device5 locked the bus[0m
+D (3734) spi_master: device5 release bus[0m
+D (3738) spi_master: device5 locked the bus[0m
+D (3742) spi_master: device5 release bus[0m
+D (3746) spi_master: device5 locked the bus[0m
+D (3750) spi_master: device5 release bus[0m
+D (3754) spi_master: device5 locked the bus[0m
+D (3759) spi_master: device5 release bus[0m
+D (3762) spi_master: device5 locked the bus[0m
+D (3767) spi_master: device5 release bus[0m
+D (3771) spi_master: device5 locked the bus[0m
+D (3775) spi_master: device5 release bus[0m
+D (3779) spi_master: device5 locked the bus[0m
+D (3783) spi_master: device5 release bus[0m
+D (3787) spi_master: device5 locked the bus[0m
+D (3792) spi_master: device5 release bus[0m
+D (3795) spi_master: device5 locked the bus[0m
+D (3800) spi_master: device5 release bus[0m
+D (3804) spi_master: device5 locked the bus[0m
+D (3808) spi_master: device5 release bus[0m
+D (3812) spi_master: device5 locked the bus[0m
+D (3816) spi_master: device5 release bus[0m
+D (3820) spi_master: device5 locked the bus[0m
+D (3825) spi_master: device5 release bus[0m
+D (3828) spi_master: device5 locked the bus[0m
+D (3833) spi_master: device5 release bus[0m
+D (3837) spi_master: device5 locked the bus[0m
+D (3841) spi_master: device5 release bus[0m
+D (3845) spi_master: device5 locked the bus[0m
+D (3849) spi_master: device5 release bus[0m
+D (3853) spi_master: device5 locked the bus[0m
+D (3858) spi_master: device5 release bus[0m
+D (3861) spi_master: device5 locked the bus[0m
+D (3866) spi_master: device5 release bus[0m
+D (3870) spi_master: device5 locked the bus[0m
+D (3874) spi_master: device5 release bus[0m
+D (3878) spi_master: device5 locked the bus[0m
+D (3882) spi_master: device5 release bus[0m
+D (3886) spi_master: device5 locked the bus[0m
+D (3891) spi_master: device5 release bus[0m
+D (3894) spi_master: device5 locked the bus[0m
+D (3899) spi_master: device5 release bus[0m
+D (3903) spi_master: device5 locked the bus[0m
+D (3907) spi_master: device5 release bus[0m
+D (3911) spi_master: device5 locked the bus[0m
+D (3915) spi_master: device5 release bus[0m
+D (3919) spi_master: device5 locked the bus[0m
+D (3924) spi_master: device5 release bus[0m
+D (3927) spi_master: device5 locked the bus[0m
+D (3932) spi_master: device5 release bus[0m
+D (3936) spi_master: device5 locked the bus[0m
+D (3940) spi_master: device5 release bus[0m
+D (3944) spi_master: device5 locked the bus[0m
+D (3948) spi_master: device5 release bus[0m
+D (3952) spi_master: device5 locked the bus[0m
+D (3957) spi_master: device5 release bus[0m
+D (3960) spi_master: device5 locked the bus[0m
+D (3965) spi_master: device5 release bus[0m
+D (3969) spi_master: device5 locked the bus[0m
+D (3973) spi_master: device5 release bus[0m
+D (3977) spi_master: device5 locked the bus[0m
+D (3981) spi_master: device5 release bus[0m
+D (3985) spi_master: device5 locked the bus[0m
+D (3989) spi_master: device5 release bus[0m
+D (3993) spi_master: device5 locked the bus[0m
+D (3998) spi_master: device5 release bus[0m
+D (4002) spi_master: device5 locked the bus[0m
+D (4006) spi_master: device5 release bus[0m
+D (4010) spi_master: device5 locked the bus[0m
+D (4014) spi_master: device5 release bus[0m
+D (4018) spi_master: device5 locked the bus[0m
+D (4022) spi_master: device5 release bus[0m
+D (4026) spi_master: device5 locked the bus[0m
+D (4031) spi_master: device5 release bus[0m
+D (4035) spi_master: device5 locked the bus[0m
+D (4039) spi_master: device5 release bus[0m
+D (4043) spi_master: device5 locked the bus[0m
+D (4047) spi_master: device5 release bus[0m
+D (4051) spi_master: device5 locked the bus[0m
+D (4055) spi_master: device5 release bus[0m
+D (4059) spi_master: device5 locked the bus[0m
+D (4064) spi_master: device5 release bus[0m
+D (4068) spi_master: device5 locked the bus[0m
+D (4072) spi_master: device5 release bus[0m
+D (4076) spi_master: device5 locked the bus[0m
+D (4080) spi_master: device5 release bus[0m
+D (4084) spi_master: device5 locked the bus[0m
+D (4088) spi_master: device5 release bus[0m
+D (4092) spi_master: device5 locked the bus[0m
+D (4097) spi_master: device5 release bus[0m
+D (4101) spi_master: device5 locked the bus[0m
+D (4105) spi_master: device5 release bus[0m
+D (4109) spi_master: device5 locked the bus[0m
+D (4113) spi_master: device5 release bus[0m
+D (4117) spi_master: device5 locked the bus[0m
+D (4121) spi_master: device5 release bus[0m
+D (4125) spi_master: device5 locked the bus[0m
+D (4130) spi_master: device5 release bus[0m
+D (4134) spi_master: device5 locked the bus[0m
+D (4138) spi_master: device5 release bus[0m
+D (4142) spi_master: device5 locked the bus[0m
+D (4146) spi_master: device5 release bus[0m
+D (4150) spi_master: device5 locked the bus[0m
+D (4154) spi_master: device5 release bus[0m
+D (4158) spi_master: device5 locked the bus[0m
+D (4163) spi_master: device5 release bus[0m
+D (4167) spi_master: device5 locked the bus[0m
+D (4171) spi_master: device5 release bus[0m
+D (4175) spi_master: device5 locked the bus[0m
+D (4179) spi_master: device5 release bus[0m
+D (4183) spi_master: device5 locked the bus[0m
+D (4187) spi_master: device5 release bus[0m
+D (4191) spi_master: device5 locked the bus[0m
+D (4196) spi_master: device5 release bus[0m
+D (4200) spi_master: device5 locked the bus[0m
+D (4204) spi_master: device5 release bus[0m
+D (4208) spi_master: device5 locked the bus[0m
+D (4212) spi_master: device5 release bus[0m
+D (4216) spi_master: device5 locked the bus[0m
+D (4220) spi_master: device5 release bus[0m
+D (4224) spi_master: device5 locked the bus[0m
+D (4229) spi_master: device5 release bus[0m
+D (4233) spi_master: device5 locked the bus[0m
+D (4237) spi_master: device5 release bus[0m
+D (4241) spi_master: device5 locked the bus[0m
+D (4245) spi_master: device5 release bus[0m
+D (4249) spi_master: device5 locked the bus[0m
+D (4253) spi_master: device5 release bus[0m
+D (4257) spi_master: device5 locked the bus[0m
+D (4262) spi_master: device5 release bus[0m
+D (4265) spi_master: device5 locked the bus[0m
+D (4270) spi_master: device5 release bus[0m
+D (4274) spi_master: device5 locked the bus[0m
+D (4278) spi_master: device5 release bus[0m
+D (4282) spi_master: device5 locked the bus[0m
+D (4286) spi_master: device5 release bus[0m
+D (4290) spi_master: device5 locked the bus[0m
+D (4295) spi_master: device5 release bus[0m
+D (4298) spi_master: device5 locked the bus[0m
+D (4303) spi_master: device5 release bus[0m
+D (4307) spi_master: device5 locked the bus[0m
+D (4311) spi_master: device5 release bus[0m
+D (4315) spi_master: device5 locked the bus[0m
+D (4319) spi_master: device5 release bus[0m
+D (4323) spi_master: device5 locked the bus[0m
+D (4328) spi_master: device5 release bus[0m
+D (4331) spi_master: device5 locked the bus[0m
+D (4336) spi_master: device5 release bus[0m
+D (4340) spi_master: device5 locked the bus[0m
+D (4344) spi_master: device5 release bus[0m
+D (4348) spi_master: device5 locked the bus[0m
+D (4352) spi_master: device5 release bus[0m
+D (4356) spi_master: device5 locked the bus[0m
+D (4361) spi_master: device5 release bus[0m
+D (4364) spi_master: device5 locked the bus[0m
+D (4369) spi_master: device5 release bus[0m
+D (4373) spi_master: device5 locked the bus[0m
+D (4377) spi_master: device5 release bus[0m
+D (4381) spi_master: device5 locked the bus[0m
+D (4385) spi_master: device5 release bus[0m
+D (4389) spi_master: device5 locked the bus[0m
+D (4394) spi_master: device5 release bus[0m
+D (4397) spi_master: device5 locked the bus[0m
+D (4402) spi_master: device5 release bus[0m
+D (4406) spi_master: device5 locked the bus[0m
+D (4410) spi_master: device5 release bus[0m
+D (4414) spi_master: device5 locked the bus[0m
+D (4418) spi_master: device5 release bus[0m
+D (4422) spi_master: device5 locked the bus[0m
+D (4427) spi_master: device5 release bus[0m
+D (4430) spi_master: device5 locked the bus[0m
+D (4435) spi_master: device5 release bus[0m
+D (4439) spi_master: device5 locked the bus[0m
+D (4443) spi_master: device5 release bus[0m
+D (4447) spi_master: device5 locked the bus[0m
+D (4451) spi_master: device5 release bus[0m
+D (4455) spi_master: device5 locked the bus[0m
+D (4459) spi_master: device5 release bus[0m
+D (4463) spi_master: device5 locked the bus[0m
+D (4468) spi_master: device5 release bus[0m
+D (4472) spi_master: device5 locked the bus[0m
+D (4476) spi_master: device5 release bus[0m
+D (4480) spi_master: device5 locked the bus[0m
+D (4484) spi_master: device5 release bus[0m
+D (4488) spi_master: device5 locked the bus[0m
+D (4492) spi_master: device5 release bus[0m
+D (4496) spi_master: device5 locked the bus[0m
+D (4501) spi_master: device5 release bus[0m
+D (4505) spi_master: device5 locked the bus[0m
+D (4509) spi_master: device5 release bus[0m
+D (4513) spi_master: device5 locked the bus[0m
+D (4517) spi_master: device5 release bus[0m
+D (4521) spi_master: device5 locked the bus[0m
+D (4525) spi_master: device5 release bus[0m
+D (4529) spi_master: device5 locked the bus[0m
+D (4534) spi_master: device5 release bus[0m
+D (4538) spi_master: device5 locked the bus[0m
+D (4542) spi_master: device5 release bus[0m
+D (4546) spi_master: device5 locked the bus[0m
+D (4550) spi_master: device5 release bus[0m
+D (4554) spi_master: device5 locked the bus[0m
+D (4558) spi_master: device5 release bus[0m
+D (4562) spi_master: device5 locked the bus[0m
+D (4567) spi_master: device5 release bus[0m
+D (4571) spi_master: device5 locked the bus[0m
+D (4575) spi_master: device5 release bus[0m
+D (4579) spi_master: device5 locked the bus[0m
+D (4583) spi_master: device5 release bus[0m
+D (4587) spi_master: device5 locked the bus[0m
+D (4591) spi_master: device5 release bus[0m
+D (4595) spi_master: device5 locked the bus[0m
+D (4600) spi_master: device5 release bus[0m
+D (4604) spi_master: device5 locked the bus[0m
+D (4608) spi_master: device5 release bus[0m
+D (4612) spi_master: device5 locked the bus[0m
+D (4616) spi_master: device5 release bus[0m
+D (4620) spi_master: device5 locked the bus[0m
+D (4624) spi_master: device5 release bus[0m
+D (4628) spi_master: device5 locked the bus[0m
+D (4633) spi_master: device5 release bus[0m
+D (4637) spi_master: device5 locked the bus[0m
+D (4641) spi_master: device5 release bus[0m
+D (4645) spi_master: device5 locked the bus[0m
+D (4649) spi_master: device5 release bus[0m
+D (4653) spi_master: device5 locked the bus[0m
+D (4657) spi_master: device5 release bus[0m
+D (4661) spi_master: device5 locked the bus[0m
+D (4666) spi_master: device5 release bus[0m
+D (4670) spi_master: device5 locked the bus[0m
+D (4674) spi_master: device5 release bus[0m
+D (4678) spi_master: device5 locked the bus[0m
+D (4682) spi_master: device5 release bus[0m
+D (4686) spi_master: device5 locked the bus[0m
+D (4690) spi_master: device5 release bus[0m
+D (4694) spi_master: device5 locked the bus[0m
+D (4699) spi_master: device5 release bus[0m
+D (4703) spi_master: device5 locked the bus[0m
+D (4707) spi_master: device5 release bus[0m
+D (4711) spi_master: device5 locked the bus[0m
+D (4715) spi_master: device5 release bus[0m
+D (4719) spi_master: device5 locked the bus[0m
+D (4723) spi_master: device5 release bus[0m
+D (4727) spi_master: device5 locked the bus[0m
+D (4732) spi_master: device5 release bus[0m
+D (4735) spi_master: device5 locked the bus[0m
+D (4740) spi_master: device5 release bus[0m
+D (4744) spi_master: device5 locked the bus[0m
+D (4748) spi_master: device5 release bus[0m
+D (4752) spi_master: device5 locked the bus[0m
+D (4756) spi_master: device5 release bus[0m
+D (4760) spi_master: device5 locked the bus[0m
+D (4765) spi_master: device5 release bus[0m
+D (4768) spi_master: device5 locked the bus[0m
+D (4773) spi_master: device5 release bus[0m
+D (4777) spi_master: device5 locked the bus[0m
+D (4781) spi_master: device5 release bus[0m
+D (4785) spi_master: device5 locked the bus[0m
+D (4789) spi_master: device5 release bus[0m
+D (4793) spi_master: device5 locked the bus[0m
+D (4798) spi_master: device5 release bus[0m
+D (4801) spi_master: device5 locked the bus[0m
+D (4806) spi_master: device5 release bus[0m
+D (4810) spi_master: device5 locked the bus[0m
+D (4814) spi_master: device5 release bus[0m
+D (4818) spi_master: device5 locked the bus[0m
+D (4822) spi_master: device5 release bus[0m
+D (4826) spi_master: device5 locked the bus[0m
+D (4831) spi_master: device5 release bus[0m
+D (4834) spi_master: device5 locked the bus[0m
+D (4839) spi_master: device5 release bus[0m
+D (4843) spi_master: device5 locked the bus[0m
+D (4847) spi_master: device5 release bus[0m
+D (4851) spi_master: device5 locked the bus[0m
+D (4855) spi_master: device5 release bus[0m
+D (4859) spi_master: device5 locked the bus[0m
+D (4864) spi_master: device5 release bus[0m
+D (4867) spi_master: device5 locked the bus[0m
+D (4872) spi_master: device5 release bus[0m
+D (4876) spi_master: device5 locked the bus[0m
+D (4880) spi_master: device5 release bus[0m
+D (4884) spi_master: device5 locked the bus[0m
+D (4888) spi_master: device5 release bus[0m
+D (4892) spi_master: device5 locked the bus[0m
+D (4897) spi_master: device5 release bus[0m
+D (4900) spi_master: device5 locked the bus[0m
+D (4905) spi_master: device5 release bus[0m
+D (4909) spi_master: device5 locked the bus[0m
+D (4913) spi_master: device5 release bus[0m
+D (4917) spi_master: device5 locked the bus[0m
+D (4921) spi_master: device5 release bus[0m
+D (4925) spi_master: device5 locked the bus[0m
+D (4930) spi_master: device5 release bus[0m
+D (4933) spi_master: device5 locked the bus[0m
+D (4938) spi_master: device5 release bus[0m
+D (4942) spi_master: device5 locked the bus[0m
+D (4946) spi_master: device5 release bus[0m
+D (4950) spi_master: device5 locked the bus[0m
+D (4954) spi_master: device5 release bus[0m
+D (4958) spi_master: device5 locked the bus[0m
+D (4962) spi_master: device5 release bus[0m
+D (4966) spi_master: device5 locked the bus[0m
+D (4971) spi_master: device5 release bus[0m
+D (4975) spi_master: device5 locked the bus[0m
+D (4979) spi_master: device5 release bus[0m
+D (4983) spi_master: device5 locked the bus[0m
+D (4987) spi_master: device5 release bus[0m
+D (4991) spi_master: device5 locked the bus[0m
+D (4995) spi_master: device5 release bus[0m
+D (4999) spi_master: device5 locked the bus[0m
+D (5004) spi_master: device5 release bus[0m
+D (5008) spi_master: device5 locked the bus[0m
+D (5012) spi_master: device5 release bus[0m
+D (5016) spi_master: device5 locked the bus[0m
+D (5020) spi_master: device5 release bus[0m
+D (5024) spi_master: device5 locked the bus[0m
+D (5028) spi_master: device5 release bus[0m
+D (5032) spi_master: device5 locked the bus[0m
+D (5037) spi_master: device5 release bus[0m
+D (5041) spi_master: device5 locked the bus[0m
+D (5045) spi_master: device5 release bus[0m
+D (5049) spi_master: device5 locked the bus[0m
+D (5053) spi_master: device5 release bus[0m
+D (5057) spi_master: device5 locked the bus[0m
+D (5061) spi_master: device5 release bus[0m
+D (5065) spi_master: device5 locked the bus[0m
+D (5070) spi_master: device5 release bus[0m
+D (5074) spi_master: device5 locked the bus[0m
+D (5078) spi_master: device5 release bus[0m
+D (5082) spi_master: device5 locked the bus[0m
+D (5086) spi_master: device5 release bus[0m
+D (5090) spi_master: device5 locked the bus[0m
+D (5094) spi_master: device5 release bus[0m
+D (5098) spi_master: device5 locked the bus[0m
+D (5103) spi_master: device5 release bus[0m
+D (5107) spi_master: device5 locked the bus[0m
+D (5111) spi_master: device5 release bus[0m
+D (5115) spi_master: device5 locked the bus[0m
+D (5119) spi_master: device5 release bus[0m
+D (5123) spi_master: device5 locked the bus[0m
+D (5127) spi_master: device5 release bus[0m
+D (5131) spi_master: device5 locked the bus[0m
+D (5136) spi_master: device5 release bus[0m
+D (5140) spi_master: device5 locked the bus[0m
+D (5144) spi_master: device5 release bus[0m
+D (5148) spi_master: device5 locked the bus[0m
+D (5152) spi_master: device5 release bus[0m
+D (5156) spi_master: device5 locked the bus[0m
+D (5160) spi_master: device5 release bus[0m
+D (5164) spi_master: device5 locked the bus[0m
+D (5169) spi_master: device5 release bus[0m
+D (5173) spi_master: device5 locked the bus[0m
+D (5177) spi_master: device5 release bus[0m
+D (5181) spi_master: device5 locked the bus[0m
+D (5185) spi_master: device5 release bus[0m
+D (5189) spi_master: device5 locked the bus[0m
+D (5193) spi_master: device5 release bus[0m
+D (5197) spi_master: device5 locked the bus[0m
+D (5202) spi_master: device5 release bus[0m
+D (5205) spi_master: device5 locked the bus[0m
+D (5210) spi_master: device5 release bus[0m
+D (5214) spi_master: device5 locked the bus[0m
+D (5218) spi_master: device5 release bus[0m
+D (5222) spi_master: device5 locked the bus[0m
+D (5226) spi_master: device5 release bus[0m
+D (5230) spi_master: device5 locked the bus[0m
+D (5235) spi_master: device5 release bus[0m
+D (5238) spi_master: device5 locked the bus[0m
+D (5243) spi_master: device5 release bus[0m
+D (5247) spi_master: device5 locked the bus[0m
+D (5251) spi_master: device5 release bus[0m
+D (5255) spi_master: device5 locked the bus[0m
+D (5259) spi_master: device5 release bus[0m
+D (5263) spi_master: device5 locked the bus[0m
+D (5268) spi_master: device5 release bus[0m
+D (5271) spi_master: device5 locked the bus[0m
+D (5276) spi_master: device5 release bus[0m
+D (5280) spi_master: device5 locked the bus[0m
+D (5284) spi_master: device5 release bus[0m
+D (5288) spi_master: device5 locked the bus[0m
+D (5292) spi_master: device5 release bus[0m
+D (5296) spi_master: device5 locked the bus[0m
+D (5301) spi_master: device5 release bus[0m
+D (5304) spi_master: device5 locked the bus[0m
+D (5309) spi_master: device5 release bus[0m
+D (5313) spi_master: device5 locked the bus[0m
+D (5317) spi_master: device5 release bus[0m
+D (5321) spi_master: device5 locked the bus[0m
+D (5325) spi_master: device5 release bus[0m
+D (5329) spi_master: device5 locked the bus[0m
+D (5334) spi_master: device5 release bus[0m
+D (5337) spi_master: device5 locked the bus[0m
+D (5342) spi_master: device5 release bus[0m
+D (5346) spi_master: device5 locked the bus[0m
+D (5350) spi_master: device5 release bus[0m
+D (5354) spi_master: device5 locked the bus[0m
+D (5358) spi_master: device5 release bus[0m
+D (5362) spi_master: device5 locked the bus[0m
+D (5367) spi_master: device5 release bus[0m
+D (5370) spi_master: device5 locked the bus[0m
+D (5375) spi_master: device5 release bus[0m
+D (5379) spi_master: device5 locked the bus[0m
+D (5383) spi_master: device5 release bus[0m
+D (5387) spi_master: device5 locked the bus[0m
+D (5391) spi_master: device5 release bus[0m
+D (5395) spi_master: device5 locked the bus[0m
+D (5400) spi_master: device5 release bus[0m
+D (5403) spi_master: device5 locked the bus[0m
+D (5408) spi_master: device5 release bus[0m
+D (5412) spi_master: device5 locked the bus[0m
+D (5416) spi_master: device5 release bus[0m
+D (5420) spi_master: device5 locked the bus[0m
+D (5424) spi_master: device5 release bus[0m
+D (5428) spi_master: device5 locked the bus[0m
+D (5432) spi_master: device5 release bus[0m
+D (5436) spi_master: device5 locked the bus[0m
+D (5441) spi_master: device5 release bus[0m
+D (5445) spi_master: device5 locked the bus[0m
+D (5449) spi_master: device5 release bus[0m
+D (5453) spi_master: device5 locked the bus[0m
+D (5457) spi_master: device5 release bus[0m
+D (5461) spi_master: device5 locked the bus[0m
+D (5465) spi_master: device5 release bus[0m
+D (5469) spi_master: device5 locked the bus[0m
+D (5474) spi_master: device5 release bus[0m
+D (5478) spi_master: device5 locked the bus[0m
+D (5482) spi_master: device5 release bus[0m
+D (5486) spi_master: device5 locked the bus[0m
+D (5490) spi_master: device5 release bus[0m
+D (5494) spi_master: device5 locked the bus[0m
+D (5498) spi_master: device5 release bus[0m
+D (5502) spi_master: device5 locked the bus[0m
+D (5507) spi_master: device5 release bus[0m
+D (5511) spi_master: device5 locked the bus[0m
+D (5515) spi_master: device5 release bus[0m
+D (5519) spi_master: device5 locked the bus[0m
+D (5523) spi_master: device5 release bus[0m
+D (5527) spi_master: device5 locked the bus[0m
+D (5531) spi_master: device5 release bus[0m
+D (5535) spi_master: device5 locked the bus[0m
+D (5540) spi_master: device5 release bus[0m
+D (5544) spi_master: device5 locked the bus[0m
+D (5548) spi_master: device5 release bus[0m
+D (5552) spi_master: device5 locked the bus[0m
+D (5556) spi_master: device5 release bus[0m
+D (5560) spi_master: device5 locked the bus[0m
+D (5564) spi_master: device5 release bus[0m
+D (5568) spi_master: device5 locked the bus[0m
+D (5573) spi_master: device5 release bus[0m
+D (5577) spi_master: device5 locked the bus[0m
+D (5581) spi_master: device5 release bus[0m
+D (5585) spi_master: device5 locked the bus[0m
+D (5589) spi_master: device5 release bus[0m
+D (5593) spi_master: device5 locked the bus[0m
+D (5597) spi_master: device5 release bus[0m
+D (5601) spi_master: device5 locked the bus[0m
+D (5606) spi_master: device5 release bus[0m
+D (5610) spi_master: device5 locked the bus[0m
+D (5614) spi_master: device5 release bus[0m
+D (5618) spi_master: device5 locked the bus[0m
+D (5622) spi_master: device5 release bus[0m
+D (5626) spi_master: device5 locked the bus[0m
+D (5630) spi_master: device5 release bus[0m
+D (5634) spi_master: device5 locked the bus[0m
+D (5639) spi_master: device5 release bus[0m
+D (5643) spi_master: device5 locked the bus[0m
+D (5647) spi_master: device5 release bus[0m
+D (5651) spi_master: device5 locked the bus[0m
+D (5655) spi_master: device5 release bus[0m
+D (5659) spi_master: device5 locked the bus[0m
+D (5663) spi_master: device5 release bus[0m
+D (5667) spi_master: device5 locked the bus[0m
+D (5672) spi_master: device5 release bus[0m
+D (5676) spi_master: device5 locked the bus[0m
+D (5680) spi_master: device5 release bus[0m
+D (5684) spi_master: device5 locked the bus[0m
+D (5688) spi_master: device5 release bus[0m
+D (5692) spi_master: device5 locked the bus[0m
+D (5696) spi_master: device5 release bus[0m
+D (5700) spi_master: device5 locked the bus[0m
+D (5705) spi_master: device5 release bus[0m
+D (5708) spi_master: device5 locked the bus[0m
+D (5713) spi_master: device5 release bus[0m
+D (5717) spi_master: device5 locked the bus[0m
+D (5721) spi_master: device5 release bus[0m
+D (5725) spi_master: device5 locked the bus[0m
+D (5729) spi_master: device5 release bus[0m
+D (5733) spi_master: device5 locked the bus[0m
+D (5738) spi_master: device5 release bus[0m
+D (5741) spi_master: device5 locked the bus[0m
+D (5746) spi_master: device5 release bus[0m
+D (5750) spi_master: device5 locked the bus[0m
+D (5754) spi_master: device5 release bus[0m
+D (5758) spi_master: device5 locked the bus[0m
+D (5762) spi_master: device5 release bus[0m
+D (5766) spi_master: device5 locked the bus[0m
+D (5771) spi_master: device5 release bus[0m
+D (5774) spi_master: device5 locked the bus[0m
+D (5779) spi_master: device5 release bus[0m
+D (5783) spi_master: device5 locked the bus[0m
+D (5787) spi_master: device5 release bus[0m
+D (5791) spi_master: device5 locked the bus[0m
+D (5795) spi_master: device5 release bus[0m
+D (5799) spi_master: device5 locked the bus[0m
+D (5804) spi_master: device5 release bus[0m
+D (5807) spi_master: device5 locked the bus[0m
+D (5812) spi_master: device5 release bus[0m
+D (5816) spi_master: device5 locked the bus[0m
+D (5820) spi_master: device5 release bus[0m
+D (5824) spi_master: device5 locked the bus[0m
+D (5828) spi_master: device5 release bus[0m
+D (5832) spi_master: device5 locked the bus[0m
+D (5837) spi_master: device5 release bus[0m
+D (5840) spi_master: device5 locked the bus[0m
+D (5845) spi_master: device5 release bus[0m
+D (5849) spi_master: device5 locked the bus[0m
+D (5853) spi_master: device5 release bus[0m
+D (5857) spi_master: device5 locked the bus[0m
+D (5861) spi_master: device5 release bus[0m
+D (5865) spi_master: device5 locked the bus[0m
+D (5870) spi_master: device5 release bus[0m
+D (5873) spi_master: device5 locked the bus[0m
+D (5878) spi_master: device5 release bus[0m
+D (5882) spi_master: device5 locked the bus[0m
+D (5886) spi_master: device5 release bus[0m
+D (5890) spi_master: device5 locked the bus[0m
+D (5894) spi_master: device5 release bus[0m
+D (5898) spi_master: device5 locked the bus[0m
+D (5902) spi_master: device5 release bus[0m
+D (5906) spi_master: device5 locked the bus[0m
+D (5911) spi_master: device5 release bus[0m
+D (5915) spi_master: device5 locked the bus[0m
+D (5919) spi_master: device5 release bus[0m
+D (5923) spi_master: device5 locked the bus[0m
+D (5927) spi_master: device5 release bus[0m
+D (5931) spi_master: device5 locked the bus[0m
+D (5935) spi_master: device5 release bus[0m
+D (5939) spi_master: device5 locked the bus[0m
+D (5944) spi_master: device5 release bus[0m
+D (5948) spi_master: device5 locked the bus[0m
+D (5952) spi_master: device5 release bus[0m
+D (5956) spi_master: device5 locked the bus[0m
+D (5960) spi_master: device5 release bus[0m
+D (5964) spi_master: device5 locked the bus[0m
+D (5968) spi_master: device5 release bus[0m
+D (5972) spi_master: device5 locked the bus[0m
+D (5977) spi_master: device5 release bus[0m
+D (5981) spi_master: device5 locked the bus[0m
+D (5985) spi_master: device5 release bus[0m
+D (5989) spi_master: device5 locked the bus[0m
+D (5993) spi_master: device5 release bus[0m
+D (5997) spi_master: device5 locked the bus[0m
+D (6001) spi_master: device5 release bus[0m
+D (6005) spi_master: device5 locked the bus[0m
+D (6010) spi_master: device5 release bus[0m
+D (6014) spi_master: device5 locked the bus[0m
+D (6018) spi_master: device5 release bus[0m
+D (6022) spi_master: device5 locked the bus[0m
+D (6026) spi_master: device5 release bus[0m
+D (6030) spi_master: device5 locked the bus[0m
+D (6034) spi_master: device5 release bus[0m
+D (6038) spi_master: device5 locked the bus[0m
+D (6043) spi_master: device5 release bus[0m
+D (6047) spi_master: device5 locked the bus[0m
+D (6051) spi_master: device5 release bus[0m
+D (6055) spi_master: device5 locked the bus[0m
+D (6059) spi_master: device5 release bus[0m
+D (6063) spi_master: device5 locked the bus[0m
+D (6067) spi_master: device5 release bus[0m
+D (6071) spi_master: device5 locked the bus[0m
+D (6076) spi_master: device5 release bus[0m
+D (6080) spi_master: device5 locked the bus[0m
+D (6084) spi_master: device5 release bus[0m
+D (6088) spi_master: device5 locked the bus[0m
+D (6092) spi_master: device5 release bus[0m
+D (6096) spi_master: device5 locked the bus[0m
+D (6100) spi_master: device5 release bus[0m
+D (6104) spi_master: device5 locked the bus[0m
+D (6109) spi_master: device5 release bus[0m
+D (6113) spi_master: device5 locked the bus[0m
+D (6117) spi_master: device5 release bus[0m
+D (6121) spi_master: device5 locked the bus[0m
+D (6125) spi_master: device5 release bus[0m
+D (6129) spi_master: device5 locked the bus[0m
+D (6133) spi_master: device5 release bus[0m
+D (6137) spi_master: device5 locked the bus[0m
+D (6142) spi_master: device5 release bus[0m
+D (6146) spi_master: device5 locked the bus[0m
+D (6150) spi_master: device5 release bus[0m
+D (6154) spi_master: device5 locked the bus[0m
+D (6158) spi_master: device5 release bus[0m
+D (6162) spi_master: device5 locked the bus[0m
+D (6166) spi_master: device5 release bus[0m
+D (6170) spi_master: device5 locked the bus[0m
+D (6175) spi_master: device5 release bus[0m
+D (6178) spi_master: device5 locked the bus[0m
+D (6183) spi_master: device5 release bus[0m
+D (6187) spi_master: device5 locked the bus[0m
+D (6191) spi_master: device5 release bus[0m
+D (6195) spi_master: device5 locked the bus[0m
+D (6199) spi_master: device5 release bus[0m
+D (6203) spi_master: device5 locked the bus[0m
+D (6208) spi_master: device5 release bus[0m
+D (6211) spi_master: device5 locked the bus[0m
+D (6216) spi_master: device5 release bus[0m
+D (6220) spi_master: device5 locked the bus[0m
+D (6224) spi_master: device5 release bus[0m
+D (6228) spi_master: device5 locked the bus[0m
+D (6232) spi_master: device5 release bus[0m
+D (6236) spi_master: device5 locked the bus[0m
+D (6241) spi_master: device5 release bus[0m
+D (6244) spi_master: device5 locked the bus[0m
+D (6249) spi_master: device5 release bus[0m
+D (6253) spi_master: device5 locked the bus[0m
+D (6257) spi_master: device5 release bus[0m
+D (6261) spi_master: device5 locked the bus[0m
+D (6265) spi_master: device5 release bus[0m
+D (6269) spi_master: device5 locked the bus[0m
+D (6274) spi_master: device5 release bus[0m
+D (6277) spi_master: device5 locked the bus[0m
+D (6282) spi_master: device5 release bus[0m
+D (6286) spi_master: device5 locked the bus[0m
+D (6290) spi_master: device5 release bus[0m
+D (6294) spi_master: device5 locked the bus[0m
+D (6298) spi_master: device5 release bus[0m
+D (6302) spi_master: device5 locked the bus[0m
+D (6307) spi_master: device5 release bus[0m
+D (6310) spi_master: device5 locked the bus[0m
+D (6315) spi_master: device5 release bus[0m
+D (6319) spi_master: device5 locked the bus[0m
+D (6323) spi_master: device5 release bus[0m
+D (6327) spi_master: device5 locked the bus[0m
+D (6331) spi_master: device5 release bus[0m
+D (6335) spi_master: device5 locked the bus[0m
+D (6340) spi_master: device5 release bus[0m
+D (6343) spi_master: device5 locked the bus[0m
+D (6348) spi_master: device5 release bus[0m
+D (6352) spi_master: device5 locked the bus[0m
+[0;31mE (6356) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (6356) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (6356) task_wdt: Tasks currently running:[0m
+[0;31mE (6356) task_wdt: CPU 0: main[0m
+[0;31mE (6356) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (6356) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200F25A:0x3FC94640 0x4200F66C:0x3FC94660 0x40378591:0x3FC94690 0x42007B0D:0x3FC9A7B0 0x4200828D:0x3FC9A7E0 0x42009059:0x3FC9A810 0x420075AA:0x3FC9A830 0x42001A30:0x3FC9A850 0x42009059:0x3FC9A870 0x420075AA:0x3FC9A890 0x420126ED:0x3FC9A8B0 0x4201092A:0x3FC9A8E0 0x42010D6D:0x3FC9A900 0x4201180B:0x3FC9A980 0x40380BF3:0x3FC9A9B0 0x40377F2F:0x3FC9AA10 0x4200AE1B:0x3FC9AA30 0x4200B0D9:0x3FC9AAE0 0x4200B278:0x3FC9AB10 0x4200AC70:0x3FC9AB30 0x42006F67:0x3FC9AB80 0x42016EAE:0x3FC9ABB0
+
+D (6356) spi_master: device5 release bus[0m
+D (6437) spi_master: device5 locked the bus[0m
+D (6441) spi_master: device5 release bus[0m
+D (6445) spi_master: device5 locked the bus[0m
+D (6449) spi_master: device5 release bus[0m
+D (6453) spi_master: device5 locked the bus[0m
+D (6457) spi_master: device5 release bus[0m
+D (6461) spi_master: device5 locked the bus[0m
+D (6466) spi_master: device5 release bus[0m
+D (6470) spi_master: device5 locked the bus[0m
+D (6474) spi_master: device5 release bus[0m
+D (6478) spi_master: device5 locked the bus[0m
+D (6482) spi_master: device5 release bus[0m
+D (6486) spi_master: device5 locked the bus[0m
+D (6490) spi_master: device5 release bus[0m
+D (6494) spi_master: device5 locked the bus[0m
+D (6499) spi_master: device5 release bus[0m
+D (6503) spi_master: device5 locked the bus[0m
+D (6507) spi_master: device5 release bus[0m
+D (6511) spi_master: device5 locked the bus[0m
+D (6515) spi_master: device5 release bus[0m
+D (6519) spi_master: device5 locked the bus[0m
+D (6523) spi_master: device5 release bus[0m
+D (6527) spi_master: device5 locked the bus[0m
+D (6532) spi_master: device5 release bus[0m
+D (6535) spi_master: device5 locked the bus[0m
+D (6540) spi_master: device5 release bus[0m
+D (6544) spi_master: device5 locked the bus[0m
+D (6548) spi_master: device5 release bus[0m
+D (6552) spi_master: device5 locked the bus[0m
+D (6556) spi_master: device5 release bus[0m
+D (6560) spi_master: device5 locked the bus[0m
+D (6565) spi_master: device5 release bus[0m
+D (6568) spi_master: device5 locked the bus[0m
+D (6573) spi_master: device5 release bus[0m
+D (6577) spi_master: device5 locked the bus[0m
+D (6581) spi_master: device5 release bus[0m
+D (6585) spi_master: device5 locked the bus[0m
+D (6589) spi_master: device5 release bus[0m
+D (6593) spi_master: device5 locked the bus[0m
+D (6598) spi_master: device5 release bus[0m
+D (6601) spi_master: device5 locked the bus[0m
+D (6606) spi_master: device5 release bus[0m
+D (6610) spi_master: device5 locked the bus[0m
+D (6614) spi_master: device5 release bus[0m
+D (6618) spi_master: device5 locked the bus[0m
+D (6622) spi_master: device5 release bus[0m
+D (6626) spi_master: device5 locked the bus[0m
+D (6631) spi_master: device5 release bus[0m
+D (6634) spi_master: device5 locked the bus[0m
+D (6639) spi_master: device5 release bus[0m
+D (6643) spi_master: device5 locked the bus[0m
+D (6647) spi_master: device5 release bus[0m
+D (6651) spi_master: device5 locked the bus[0m
+D (6655) spi_master: device5 release bus[0m
+D (6659) spi_master: device5 locked the bus[0m
+D (6664) spi_master: device5 release bus[0m
+D (6667) spi_master: device5 locked the bus[0m
+D (6672) spi_master: device5 release bus[0m
+D (6676) spi_master: device5 locked the bus[0m
+D (6680) spi_master: device5 release bus[0m
+D (6684) spi_master: device5 locked the bus[0m
+D (6688) spi_master: device5 release bus[0m
+D (6692) spi_master: device5 locked the bus[0m
+D (6697) spi_master: device5 release bus[0m
+D (6700) spi_master: device5 locked the bus[0m
+D (6705) spi_master: device5 release bus[0m
+D (6709) spi_master: device5 locked the bus[0m
+D (6713) spi_master: device5 release bus[0m
+D (6717) spi_master: device5 locked the bus[0m
+D (6721) spi_master: device5 release bus[0m
+D (6725) spi_master: device5 locked the bus[0m
+D (6729) spi_master: device5 release bus[0m
+D (6733) spi_master: device5 locked the bus[0m
+D (6738) spi_master: device5 release bus[0m
+D (6742) spi_master: device5 locked the bus[0m
+D (6746) spi_master: device5 release bus[0m
+D (6750) spi_master: device5 locked the bus[0m
+D (6754) spi_master: device5 release bus[0m
+D (6758) spi_master: device5 locked the bus[0m
+D (6762) spi_master: device5 release bus[0m
+D (6766) spi_master: device5 locked the bus[0m
+D (6771) spi_master: device5 release bus[0m
+D (6775) spi_master: device5 locked the bus[0m
+D (6779) spi_master: device5 release bus[0m
+D (6783) spi_master: device5 locked the bus[0m
+D (6787) spi_master: device5 release bus[0m
+D (6791) spi_master: device5 locked the bus[0m
+D (6795) spi_master: device5 release bus[0m
+D (6799) spi_master: device5 locked the bus[0m
+D (6804) spi_master: device5 release bus[0m
+D (6808) spi_master: device5 locked the bus[0m
+D (6812) spi_master: device5 release bus[0m
+D (6816) spi_master: device5 locked the bus[0m
+D (6820) spi_master: device5 release bus[0m
+D (6824) spi_master: device5 locked the bus[0m
+D (6828) spi_master: device5 release bus[0m
+D (6832) spi_master: device5 locked the bus[0m
+D (6837) spi_master: device5 release bus[0m
+D (6841) spi_master: device5 locked the bus[0m
+D (6845) spi_master: device5 release bus[0m
+D (6849) spi_master: device5 locked the bus[0m
+D (6853) spi_master: device5 release bus[0m
+D (6857) spi_master: device5 locked the bus[0m
+D (6861) spi_master: device5 release bus[0m
+D (6865) spi_master: device5 locked the bus[0m
+D (6870) spi_master: device5 release bus[0m
+D (6874) spi_master: device5 locked the bus[0m
+D (6878) spi_master: device5 release bus[0m
+D (6882) spi_master: device5 locked the bus[0m
+D (6886) spi_master: device5 release bus[0m
+D (6890) spi_master: device5 locked the bus[0m
+D (6894) spi_master: device5 release bus[0m
+D (6898) spi_master: device5 locked the bus[0m
+D (6903) spi_master: device5 release bus[0m
+D (6907) spi_master: device5 locked the bus[0m
+D (6911) spi_master: device5 release bus[0m
+D (6915) spi_master: device5 locked the bus[0m
+D (6919) spi_master: device5 release bus[0m
+D (6923) spi_master: device5 locked the bus[0m
+D (6927) spi_master: device5 release bus[0m
+D (6931) spi_master: device5 locked the bus[0m
+D (6936) spi_master: device5 release bus[0m
+D (6940) spi_master: device5 locked the bus[0m
+D (6944) spi_master: device5 release bus[0m
+D (6948) spi_master: device5 locked the bus[0m
+D (6952) spi_master: device5 release bus[0m
+D (6956) spi_master: device5 locked the bus[0m
+D (6960) spi_master: device5 release bus[0m
+D (6964) spi_master: device5 locked the bus[0m
+D (6969) spi_master: device5 release bus[0m
+D (6973) spi_master: device5 locked the bus[0m
+D (6977) spi_master: device5 release bus[0m
+D (6981) spi_master: device5 locked the bus[0m
+D (6985) spi_master: device5 release bus[0m
+D (6989) spi_master: device5 locked the bus[0m
+D (6993) spi_master: device5 release bus[0m
+D (6997) spi_master: device5 locked the bus[0m
+D (7002) spi_master: device5 release bus[0m
+D (7005) spi_master: device5 locked the bus[0m
+D (7010) spi_master: device5 release bus[0m
+D (7014) spi_master: device5 locked the bus[0m
+D (7018) spi_master: device5 release bus[0m
+D (7022) spi_master: device5 locked the bus[0m
+D (7026) spi_master: device5 release bus[0m
+D (7030) spi_master: device5 locked the bus[0m
+D (7035) spi_master: device5 release bus[0m
+D (7038) spi_master: device5 locked the bus[0m
+D (7043) spi_master: device5 release bus[0m
+D (7047) spi_master: device5 locked the bus[0m
+D (7051) spi_master: device5 release bus[0m
+D (7055) spi_master: device5 locked the bus[0m
+D (7059) spi_master: device5 release bus[0m
+D (7063) spi_master: device5 locked the bus[0m
+D (7068) spi_master: device5 release bus[0m
+D (7071) spi_master: device5 locked the bus[0m
+D (7076) spi_master: device5 release bus[0m
+D (7080) spi_master: device5 locked the bus[0m
+D (7084) spi_master: device5 release bus[0m
+D (7088) spi_master: device5 locked the bus[0m
+D (7092) spi_master: device5 release bus[0m
+D (7096) spi_master: device5 locked the bus[0m
+D (7101) spi_master: device5 release bus[0m
+D (7104) spi_master: device5 locked the bus[0m
+D (7109) spi_master: device5 release bus[0m
+D (7113) spi_master: device5 locked the bus[0m
+D (7117) spi_master: device5 release bus[0m
+D (7121) spi_master: device5 locked the bus[0m
+D (7125) spi_master: device5 release bus[0m
+D (7129) spi_master: device5 locked the bus[0m
+D (7134) spi_master: device5 release bus[0m
+D (7137) spi_master: device5 locked the bus[0m
+D (7142) spi_master: device5 release bus[0m
+D (7146) spi_master: device5 locked the bus[0m
+D (7150) spi_master: device5 release bus[0m
+D (7154) spi_master: device5 locked the bus[0m
+D (7158) spi_master: device5 release bus[0m
+D (7162) spi_master: device5 locked the bus[0m
+D (7167) spi_master: device5 release bus[0m
+D (7170) spi_master: device5 locked the bus[0m
+D (7175) spi_master: device5 release bus[0m
+D (7179) spi_master: device5 locked the bus[0m
+D (7183) spi_master: device5 release bus[0m
+D (7187) spi_master: device5 locked the bus[0m
+D (7191) spi_master: device5 release bus[0m
+D (7195) spi_master: device5 locked the bus[0m
+D (7200) spi_master: device5 release bus[0m
+D (7203) spi_master: device5 locked the bus[0m
+D (7208) spi_master: device5 release bus[0m
+D (7212) spi_master: device5 locked the bus[0m
+D (7216) spi_master: device5 release bus[0m
+D (7220) spi_master: device5 locked the bus[0m
+D (7224) spi_master: device5 release bus[0m
+D (7228) spi_master: device5 locked the bus[0m
+D (7232) spi_master: device5 release bus[0m
+D (7236) spi_master: device5 locked the bus[0m
+D (7241) spi_master: device5 release bus[0m
+D (7245) spi_master: device5 locked the bus[0m
+D (7249) spi_master: device5 release bus[0m
+D (7253) spi_master: device5 locked the bus[0m
+D (7257) spi_master: device5 release bus[0m
+D (7261) spi_master: device5 locked the bus[0m
+D (7265) spi_master: device5 release bus[0m
+D (7269) spi_master: device5 locked the bus[0m
+D (7274) spi_master: device5 release bus[0m
+D (7278) spi_master: device5 locked the bus[0m
+D (7282) spi_master: device5 release bus[0m
+D (7286) spi_master: device5 locked the bus[0m
+D (7290) spi_master: device5 release bus[0m
+D (7294) spi_master: device5 locked the bus[0m
+D (7298) spi_master: device5 release bus[0m
+D (7302) spi_master: device5 locked the bus[0m
+D (7307) spi_master: device5 release bus[0m
+D (7311) spi_master: device5 locked the bus[0m
+D (7315) spi_master: device5 release bus[0m
+D (7319) spi_master: device5 locked the bus[0m
+D (7323) spi_master: device5 release bus[0m
+D (7327) spi_master: device5 locked the bus[0m
+D (7331) spi_master: device5 release bus[0m
+D (7335) spi_master: device5 locked the bus[0m
+D (7340) spi_master: device5 release bus[0m
+D (7344) spi_master: device5 locked the bus[0m
+D (7348) spi_master: device5 release bus[0m
+D (7352) spi_master: device5 locked the bus[0m
+D (7356) spi_master: device5 release bus[0m
+D (7360) spi_master: device5 locked the bus[0m
+D (7364) spi_master: device5 release bus[0m
+D (7368) spi_master: device5 locked the bus[0m
+D (7373) spi_master: device5 release bus[0m
+D (7377) spi_master: device5 locked the bus[0m
+D (7381) spi_master: device5 release bus[0m
+D (7385) spi_master: device5 locked the bus[0m
+D (7389) spi_master: device5 release bus[0m
+D (7393) spi_master: device5 locked the bus[0m
+D (7397) spi_master: device5 release bus[0m
+D (7401) spi_master: device5 locked the bus[0m
+D (7406) spi_master: device5 release bus[0m
+D (7410) spi_master: device5 locked the bus[0m
+D (7414) spi_master: device5 release bus[0m
+D (7418) spi_master: device5 locked the bus[0m
+D (7422) spi_master: device5 release bus[0m
+D (7426) spi_master: device5 locked the bus[0m
+D (7430) spi_master: device5 release bus[0m
+D (7434) spi_master: device5 locked the bus[0m
+D (7439) spi_master: device5 release bus[0m
+D (7443) spi_master: device5 locked the bus[0m
+D (7447) spi_master: device5 release bus[0m
+D (7451) spi_master: device5 locked the bus[0m
+D (7455) spi_master: device5 release bus[0m
+D (7459) spi_master: device5 locked the bus[0m
+D (7463) spi_master: device5 release bus[0m
+D (7467) spi_master: device5 locked the bus[0m
+D (7472) spi_master: device5 release bus[0m
+D (7475) spi_master: device5 locked the bus[0m
+D (7480) spi_master: device5 release bus[0m
+D (7484) spi_master: device5 locked the bus[0m
+D (7488) spi_master: device5 release bus[0m
+D (7492) spi_master: device5 locked the bus[0m
+D (7496) spi_master: device5 release bus[0m
+D (7500) spi_master: device5 locked the bus[0m
+D (7505) spi_master: device5 release bus[0m
+D (7508) spi_master: device5 locked the bus[0m
+D (7513) spi_master: device5 release bus[0m
+D (7517) spi_master: device5 locked the bus[0m
+D (7521) spi_master: device5 release bus[0m
+D (7525) spi_master: device5 locked the bus[0m
+D (7529) spi_master: device5 release bus[0m
+D (7533) spi_master: device5 locked the bus[0m
+D (7538) spi_master: device5 release bus[0m
+D (7541) spi_master: device5 locked the bus[0m
+D (7546) spi_master: device5 release bus[0m
+D (7550) spi_master: device5 locked the bus[0m
+D (7554) spi_master: device5 release bus[0m
+D (7558) spi_master: device5 locked the bus[0m
+D (7562) spi_master: device5 release bus[0m
+D (7566) spi_master: device5 locked the bus[0m
+D (7571) spi_master: device5 release bus[0m
+D (7574) spi_master: device5 locked the bus[0m
+D (7579) spi_master: device5 release bus[0m
+D (7583) spi_master: device5 locked the bus[0m
+D (7587) spi_master: device5 release bus[0m
+D (7591) spi_master: device5 locked the bus[0m
+D (7595) spi_master: device5 release bus[0m
+D (7599) spi_master: device5 locked the bus[0m
+D (7604) spi_master: device5 release bus[0m
+D (7607) spi_master: device5 locked the bus[0m
+D (7612) spi_master: device5 release bus[0m
+D (7616) spi_master: device5 locked the bus[0m
+D (7620) spi_master: device5 release bus[0m
+D (7624) spi_master: device5 locked the bus[0m
+D (7628) spi_master: device5 release bus[0m
+D (7632) spi_master: device5 locked the bus[0m
+D (7637) spi_master: device5 release bus[0m
+D (7640) spi_master: device5 locked the bus[0m
+D (7645) spi_master: device5 release bus[0m
+D (7649) spi_master: device5 locked the bus[0m
+D (7653) spi_master: device5 release bus[0m
+D (7657) spi_master: device5 locked the bus[0m
+D (7661) spi_master: device5 release bus[0m
+D (7665) spi_master: device5 locked the bus[0m
+D (7670) spi_master: device5 release bus[0m
+D (7673) spi_master: device5 locked the bus[0m
+D (7678) spi_master: device5 release bus[0m
+D (7682) spi_master: device5 locked the bus[0m
+D (7686) spi_master: device5 release bus[0m
+D (7690) spi_master: device5 locked the bus[0m
+D (7694) spi_master: device5 release bus[0m
+D (7698) spi_master: device5 locked the bus[0m
+D (7702) spi_master: device5 release bus[0m
+D (7706) spi_master: device5 locked the bus[0m
+D (7711) spi_master: device5 release bus[0m
+D (7715) spi_master: device5 locked the bus[0m
+D (7719) spi_master: device5 release bus[0m
+D (7723) spi_master: device5 locked the bus[0m
+D (7727) spi_master: device5 release bus[0m
+D (7731) spi_master: device5 locked the bus[0m
+D (7735) spi_master: device5 release bus[0m
+D (7739) spi_master: device5 locked the bus[0m
+D (7744) spi_master: device5 release bus[0m
+D (7748) spi_master: device5 locked the bus[0m
+D (7752) spi_master: device5 release bus[0m
+D (7756) spi_master: device5 locked the bus[0m
+D (7760) spi_master: device5 release bus[0m
+D (7764) spi_master: device5 locked the bus[0m
+D (7768) spi_master: device5 release bus[0m
+D (7772) spi_master: device5 locked the bus[0m
+D (7777) spi_master: device5 release bus[0m
+D (7781) spi_master: device5 locked the bus[0m
+D (7785) spi_master: device5 release bus[0m
+D (7789) spi_master: device5 locked the bus[0m
+D (7793) spi_master: device5 release bus[0m
+D (7797) spi_master: device5 locked the bus[0m
+D (7801) spi_master: device5 release bus[0m
+D (7805) spi_master: device5 locked the bus[0m
+D (7810) spi_master: device5 release bus[0m
+D (7814) spi_master: device5 locked the bus[0m
+D (7818) spi_master: device5 release bus[0m
+D (7822) spi_master: device5 locked the bus[0m
+D (7826) spi_master: device5 release bus[0m
+D (7830) spi_master: device5 locked the bus[0m
+D (7834) spi_master: device5 release bus[0m
+D (7838) spi_master: device5 locked the bus[0m
+D (7843) spi_master: device5 release bus[0m
+D (7847) spi_master: device5 locked the bus[0m
+D (7851) spi_master: device5 release bus[0m
+D (7855) spi_master: device5 locked the bus[0m
+D (7859) spi_master: device5 release bus[0m
+D (7863) spi_master: device5 locked the bus[0m
+D (7867) spi_master: device5 release bus[0m
+D (7871) spi_master: device5 locked the bus[0m
+D (7876) spi_master: device5 release bus[0m
+D (7880) spi_master: device5 locked the bus[0m
+D (7884) spi_master: device5 release bus[0m
+D (7888) spi_master: device5 locked the bus[0m
+D (7892) spi_master: device5 release bus[0m
+D (7896) spi_master: device5 locked the bus[0m
+D (7900) spi_master: device5 release bus[0m
+D (7904) spi_master: device5 locked the bus[0m
+D (7909) spi_master: device5 release bus[0m
+D (7913) spi_master: device5 locked the bus[0m
+D (7917) spi_master: device5 release bus[0m
+D (7921) spi_master: device5 locked the bus[0m
+D (7925) spi_master: device5 release bus[0m
+D (7929) spi_master: device5 locked the bus[0m
+D (7933) spi_master: device5 release bus[0m
+D (7937) spi_master: device5 locked the bus[0m
+D (7942) spi_master: device5 release bus[0m
+D (7945) spi_master: device5 locked the bus[0m
+D (7950) spi_master: device5 release bus[0m
+D (7954) spi_master: device5 locked the bus[0m
+D (7958) spi_master: device5 release bus[0m
+D (7962) spi_master: device5 locked the bus[0m
+D (7966) spi_master: device5 release bus[0m
+D (7970) spi_master: device5 locked the bus[0m
+D (7975) spi_master: device5 release bus[0m
+D (7978) spi_master: device5 locked the bus[0m
+D (7983) spi_master: device5 release bus[0m
+D (7987) spi_master: device5 locked the bus[0m
+D (7991) spi_master: device5 release bus[0m
+D (7995) spi_master: device5 locked the bus[0m
+D (7999) spi_master: device5 release bus[0m
+D (8003) spi_master: device5 locked the bus[0m
+D (8008) spi_master: device5 release bus[0m
+D (8011) spi_master: device5 locked the bus[0m
+D (8016) spi_master: device5 release bus[0m
+D (8020) spi_master: device5 locked the bus[0m
+D (8024) spi_master: device5 release bus[0m
+D (8028) spi_master: device5 locked the bus[0m
+D (8032) spi_master: device5 release bus[0m
+D (8036) spi_master: device5 locked the bus[0m
+D (8041) spi_master: device5 release bus[0m
+D (8044) spi_master: device5 locked the bus[0m
+D (8049) spi_master: device5 release bus[0m
+D (8053) spi_master: device5 locked the bus[0m
+D (8057) spi_master: device5 release bus[0m
+D (8061) spi_master: device5 locked the bus[0m
+D (8065) spi_master: device5 release bus[0m
+D (8069) spi_master: device5 locked the bus[0m
+D (8074) spi_master: device5 release bus[0m
+D (8077) spi_master: device5 locked the bus[0m
+D (8082) spi_master: device5 release bus[0m
+D (8086) spi_master: device5 locked the bus[0m
+D (8090) spi_master: device5 release bus[0m
+D (8094) spi_master: device5 locked the bus[0m
+D (8098) spi_master: device5 release bus[0m
+D (8102) spi_master: device5 locked the bus[0m
+D (8107) spi_master: device5 release bus[0m
+D (8110) spi_master: device5 locked the bus[0m
+D (8115) spi_master: device5 release bus[0m
+D (8119) spi_master: device5 locked the bus[0m
+D (8123) spi_master: device5 release bus[0m
+D (8127) spi_master: device5 locked the bus[0m
+D (8131) spi_master: device5 release bus[0m
+D (8135) spi_master: device5 locked the bus[0m
+D (8140) spi_master: device5 release bus[0m
+D (8143) spi_master: device5 locked the bus[0m
+D (8148) spi_master: device5 release bus[0m
+D (8152) spi_master: device5 locked the bus[0m
+D (8156) spi_master: device5 release bus[0m
+D (8160) spi_master: device5 locked the bus[0m
+D (8164) spi_master: device5 release bus[0m
+D (8168) spi_master: device5 locked the bus[0m
+D (8172) spi_master: device5 release bus[0m
+D (8176) spi_master: device5 locked the bus[0m
+D (8181) spi_master: device5 release bus[0m
+D (8185) spi_master: device5 locked the bus[0m
+D (8189) spi_master: device5 release bus[0m
+D (8193) spi_master: device5 locked the bus[0m
+D (8197) spi_master: device5 release bus[0m
+D (8201) spi_master: device5 locked the bus[0m
+D (8205) spi_master: device5 release bus[0m
+D (8209) spi_master: device5 locked the bus[0m
+D (8214) spi_master: device5 release bus[0m
+D (8218) spi_master: device5 locked the bus[0m
+D (8222) spi_master: device5 release bus[0m
+D (8226) spi_master: device5 locked the bus[0m
+D (8230) spi_master: device5 release bus[0m
+D (8234) spi_master: device5 locked the bus[0m
+D (8238) spi_master: device5 release bus[0m
+D (8242) spi_master: device5 locked the bus[0m
+D (8247) spi_master: device5 release bus[0m
+D (8251) spi_master: device5 locked the bus[0m
+D (8255) spi_master: device5 release bus[0m
+D (8259) spi_master: device5 locked the bus[0m
+D (8263) spi_master: device5 release bus[0m
+D (8267) spi_master: device5 locked the bus[0m
+D (8271) spi_master: device5 release bus[0m
+D (8275) spi_master: device5 locked the bus[0m
+D (8280) spi_master: device5 release bus[0m
+D (8284) spi_master: device5 locked the bus[0m
+D (8288) spi_master: device5 release bus[0m
+D (8292) spi_master: device5 locked the bus[0m
+D (8296) spi_master: device5 release bus[0m
+D (8300) spi_master: device5 locked the bus[0m
+D (8304) spi_master: device5 release bus[0m
+D (8308) spi_master: device5 locked the bus[0m
+D (8313) spi_master: device5 release bus[0m
+D (8317) spi_master: device5 locked the bus[0m
+D (8321) spi_master: device5 release bus[0m
+D (8325) spi_master: device5 locked the bus[0m
+D (8329) spi_master: device5 release bus[0m
+D (8333) spi_master: device5 locked the bus[0m
+D (8337) spi_master: device5 release bus[0m
+D (8341) spi_master: device5 locked the bus[0m
+D (8346) spi_master: device5 release bus[0m
+D (8350) spi_master: device5 locked the bus[0m
+D (8354) spi_master: device5 release bus[0m
+D (8358) spi_master: device5 locked the bus[0m
+D (8362) spi_master: device5 release bus[0m
+D (8366) spi_master: device5 locked the bus[0m
+D (8370) spi_master: device5 release bus[0m
+D (8374) spi_master: device5 locked the bus[0m
+D (8379) spi_master: device5 release bus[0m
+D (8383) spi_master: device5 locked the bus[0m
+D (8387) spi_master: device5 release bus[0m
+D (8391) spi_master: device5 locked the bus[0m
+D (8395) spi_master: device5 release bus[0m
+D (8399) spi_master: device5 locked the bus[0m
+D (8403) spi_master: device5 release bus[0m
+D (8407) spi_master: device5 locked the bus[0m
+D (8412) spi_master: device5 release bus[0m
+D (8416) spi_master: device5 locked the bus[0m
+D (8420) spi_master: device5 release bus[0m
+D (8424) spi_master: device5 locked the bus[0m
+D (8428) spi_master: device5 release bus[0m
+D (8432) spi_master: device5 locked the bus[0m
+D (8436) spi_master: device5 release bus[0m
+D (8440) spi_master: device5 locked the bus[0m
+D (8445) spi_master: device5 release bus[0m
+D (8448) spi_master: device5 locked the bus[0m
+D (8453) spi_master: device5 release bus[0m
+D (8457) spi_master: device5 locked the bus[0m
+D (8461) spi_master: device5 release bus[0m
+D (8465) spi_master: device5 locked the bus[0m
+D (8469) spi_master: device5 release bus[0m
+D (8473) spi_master: device5 locked the bus[0m
+D (8478) spi_master: device5 release bus[0m
+D (8481) spi_master: device5 locked the bus[0m
+D (8486) spi_master: device5 release bus[0m
+D (8490) spi_master: device5 locked the bus[0m
+D (8494) spi_master: device5 release bus[0m
+D (8498) spi_master: device5 locked the bus[0m
+D (8502) spi_master: device5 release bus[0m
+D (8506) spi_master: device5 locked the bus[0m
+D (8511) spi_master: device5 release bus[0m
+D (8514) spi_master: device5 locked the bus[0m
+D (8519) spi_master: device5 release bus[0m
+D (8523) spi_master: device5 locked the bus[0m
+D (8527) spi_master: device5 release bus[0m
+D (8531) spi_master: device5 locked the bus[0m
+D (8535) spi_master: device5 release bus[0m
+D (8539) spi_master: device5 locked the bus[0m
+D (8544) spi_master: device5 release bus[0m
+D (8547) spi_master: device5 locked the bus[0m
+D (8552) spi_master: device5 release bus[0m
+D (8556) spi_master: device5 locked the bus[0m
+D (8560) spi_master: device5 release bus[0m
+D (8564) spi_master: device5 locked the bus[0m
+D (8568) spi_master: device5 release bus[0m
+D (8572) spi_master: device5 locked the bus[0m
+D (8577) spi_master: device5 release bus[0m
+D (8580) spi_master: device5 locked the bus[0m
+D (8585) spi_master: device5 release bus[0m
+D (8589) spi_master: device5 locked the bus[0m
+D (8593) spi_master: device5 release bus[0m
+D (8597) spi_master: device5 locked the bus[0m
+D (8601) spi_master: device5 release bus[0m
+D (8605) spi_master: device5 locked the bus[0m
+D (8610) spi_master: device5 release bus[0m
+D (8613) spi_master: device5 locked the bus[0m
+D (8618) spi_master: device5 release bus[0m
+D (8622) spi_master: device5 locked the bus[0m
+D (8626) spi_master: device5 release bus[0m
+D (8630) spi_master: device5 locked the bus[0m
+D (8634) spi_master: device5 release bus[0m
+D (8638) spi_master: device5 locked the bus[0m
+D (8643) spi_master: device5 release bus[0m
+D (8646) spi_master: device5 locked the bus[0m
+D (8651) spi_master: device5 release bus[0m
+D (8655) spi_master: device5 locked the bus[0m
+D (8659) spi_master: device5 release bus[0m
+D (8663) spi_master: device5 locked the bus[0m
+D (8667) spi_master: device5 release bus[0m
+D (8671) spi_master: device5 locked the bus[0m
+D (8675) spi_master: device5 release bus[0m
+D (8679) spi_master: device5 locked the bus[0m
+D (8684) spi_master: device5 release bus[0m
+D (8688) spi_master: device5 locked the bus[0m
+D (8692) spi_master: device5 release bus[0m
+D (8696) spi_master: device5 locked the bus[0m
+D (8700) spi_master: device5 release bus[0m
+D (8704) spi_master: device5 locked the bus[0m
+D (8708) spi_master: device5 release bus[0m
+D (8712) spi_master: device5 locked the bus[0m
+D (8717) spi_master: device5 release bus[0m
+D (8721) spi_master: device5 locked the bus[0m
+D (8725) spi_master: device5 release bus[0m
+D (8729) spi_master: device5 locked the bus[0m
+D (8733) spi_master: device5 release bus[0m
+D (8737) spi_master: device5 locked the bus[0m
+D (8741) spi_master: device5 release bus[0m
+D (8745) spi_master: device5 locked the bus[0m
+D (8750) spi_master: device5 release bus[0m
+D (8754) spi_master: device5 locked the bus[0m
+D (8758) spi_master: device5 release bus[0m
+D (8762) spi_master: device5 locked the bus[0m
+D (8766) spi_master: device5 release bus[0m
+D (8770) spi_master: device5 locked the bus[0m
+D (8774) spi_master: device5 release bus[0m
+D (8778) spi_master: device5 locked the bus[0m
+D (8783) spi_master: device5 release bus[0m
+D (8787) spi_master: device5 locked the bus[0m
+D (8791) spi_master: device5 release bus[0m
+D (8795) spi_master: device5 locked the bus[0m
+D (8799) spi_master: device5 release bus[0m
+D (8803) spi_master: device5 locked the bus[0m
+D (8807) spi_master: device5 release bus[0m
+D (8811) spi_master: device5 locked the bus[0m
+D (8816) spi_master: device5 release bus[0m
+D (8820) spi_master: device5 locked the bus[0m
+D (8824) spi_master: device5 release bus[0m
+D (8828) spi_master: device5 locked the bus[0m
+D (8832) spi_master: device5 release bus[0m
+D (8836) spi_master: device5 locked the bus[0m
+D (8840) spi_master: device5 release bus[0m
+D (8844) spi_master: device5 locked the bus[0m
+D (8849) spi_master: device5 release bus[0m
+D (8853) spi_master: device5 locked the bus[0m
+D (8857) spi_master: device5 release bus[0m
+D (8861) spi_master: device5 locked the bus[0m
+D (8865) spi_master: device5 release bus[0m
+D (8869) spi_master: device5 locked the bus[0m
+D (8873) spi_master: device5 release bus[0m
+D (8877) spi_master: device5 locked the bus[0m
+D (8882) spi_master: device5 release bus[0m
+D (8886) spi_master: device5 locked the bus[0m
+D (8890) spi_master: device5 release bus[0m
+D (8894) spi_master: device5 locked the bus[0m
+D (8898) spi_master: device5 release bus[0m
+D (8902) spi_master: device5 locked the bus[0m
+D (8906) spi_master: device5 release bus[0m
+D (8910) spi_master: device5 locked the bus[0m
+D (8915) spi_master: device5 release bus[0m
+D (8918) spi_master: device5 locked the bus[0m
+D (8923) spi_master: device5 release bus[0m
+D (8927) spi_master: device5 locked the bus[0m
+D (8931) spi_master: device5 release bus[0m
+D (8935) spi_master: device5 locked the bus[0m
+D (8939) spi_master: device5 release bus[0m
+D (8943) spi_master: device5 locked the bus[0m
+D (8948) spi_master: device5 release bus[0m
+D (8951) spi_master: device5 locked the bus[0m
+D (8956) spi_master: device5 release bus[0m
+D (8960) spi_master: device5 locked the bus[0m
+D (8964) spi_master: device5 release bus[0m
+D (8968) spi_master: device5 locked the bus[0m
+D (8972) spi_master: device5 release bus[0m
+D (8976) spi_master: device5 locked the bus[0m
+D (8981) spi_master: device5 release bus[0m
+D (8984) spi_master: device5 locked the bus[0m
+D (8989) spi_master: device5 release bus[0m
+D (8993) spi_master: device5 locked the bus[0m
+D (8997) spi_master: device5 release bus[0m
+D (9001) spi_master: device5 locked the bus[0m
+D (9005) spi_master: device5 release bus[0m
+D (9009) spi_master: device5 locked the bus[0m
+D (9014) spi_master: device5 release bus[0m
+D (9017) spi_master: device5 locked the bus[0m
+D (9022) spi_master: device5 release bus[0m
+D (9026) spi_master: device5 locked the bus[0m
+D (9030) spi_master: device5 release bus[0m
+D (9034) spi_master: device5 locked the bus[0m
+D (9038) spi_master: device5 release bus[0m
+D (9042) spi_master: device5 locked the bus[0m
+D (9047) spi_master: device5 release bus[0m
+D (9050) spi_master: device5 locked the bus[0m
+D (9055) spi_master: device5 release bus[0m
+D (9059) spi_master: device5 locked the bus[0m
+D (9063) spi_master: device5 release bus[0m
+D (9067) spi_master: device5 locked the bus[0m
+D (9071) spi_master: device5 release bus[0m
+D (9075) spi_master: device5 locked the bus[0m
+D (9080) spi_master: device5 release bus[0m
+D (9083) spi_master: device5 locked the bus[0m
+D (9088) spi_master: device5 release bus[0m
+D (9092) spi_master: device5 locked the bus[0m
+D (9096) spi_master: device5 release bus[0m
+D (9100) spi_master: device5 locked the bus[0m
+D (9104) spi_master: device5 release bus[0m
+D (9108) spi_master: device5 locked the bus[0m
+D (9113) spi_master: device5 release bus[0m
+D (9116) spi_master: device5 locked the bus[0m
+D (9121) spi_master: device5 release bus[0m
+D (9125) spi_master: device5 locked the bus[0m
+D (9129) spi_master: device5 release bus[0m
+D (9133) spi_master: device5 locked the bus[0m
+D (9137) spi_master: device5 release bus[0m
+D (9141) spi_master: device5 locked the bus[0m
+D (9145) spi_master: device5 release bus[0m
+D (9149) spi_master: device5 locked the bus[0m
+D (9154) spi_master: device5 release bus[0m
+D (9158) spi_master: device5 locked the bus[0m
+D (9162) spi_master: device5 release bus[0m
+D (9166) spi_master: device5 locked the bus[0m
+D (9170) spi_master: device5 release bus[0m
+D (9174) spi_master: device5 locked the bus[0m
+D (9178) spi_master: device5 release bus[0m
+D (9182) spi_master: device5 locked the bus[0m
+D (9187) spi_master: device5 release bus[0m
+D (9191) spi_master: device5 locked the bus[0m
+D (9195) spi_master: device5 release bus[0m
+D (9199) spi_master: device5 locked the bus[0m
+D (9203) spi_master: device5 release bus[0m
+D (9207) spi_master: device5 locked the bus[0m
+D (9211) spi_master: device5 release bus[0m
+D (9215) spi_master: device5 locked the bus[0m
+D (9220) spi_master: device5 release bus[0m
+D (9224) spi_master: device5 locked the bus[0m
+D (9228) spi_master: device5 release bus[0m
+D (9232) spi_master: device5 locked the bus[0m
+D (9236) spi_master: device5 release bus[0m
+D (9240) spi_master: device5 locked the bus[0m
+D (9244) spi_master: device5 release bus[0m
+D (9248) spi_master: device5 locked the bus[0m
+D (9253) spi_master: device5 release bus[0m
+D (9257) spi_master: device5 locked the bus[0m
+D (9261) spi_master: device5 release bus[0m
+D (9265) spi_master: device5 locked the bus[0m
+D (9269) spi_master: device5 release bus[0m
+D (9273) spi_master: device5 locked the bus[0m
+D (9277) spi_master: device5 release bus[0m
+D (9281) spi_master: device5 locked the bus[0m
+D (9286) spi_master: device5 release bus[0m
+D (9290) spi_master: device5 locked the bus[0m
+D (9294) spi_master: device5 release bus[0m
+D (9298) spi_master: device5 locked the bus[0m
+D (9302) spi_master: device5 release bus[0m
+D (9306) spi_master: device5 locked the bus[0m
+D (9310) spi_master: device5 release bus[0m
+D (9314) spi_master: device5 locked the bus[0m
+D (9319) spi_master: device5 release bus[0m
+D (9323) spi_master: device5 locked the bus[0m
+D (9327) spi_master: device5 release bus[0m
+D (9331) spi_master: device5 locked the bus[0m
+D (9335) spi_master: device5 release bus[0m
+D (9339) spi_master: device5 locked the bus[0m
+D (9343) spi_master: device5 release bus[0m
+D (9347) spi_master: device5 locked the bus[0m
+D (9352) spi_master: device5 release bus[0m
+D (9356) spi_master: device5 locked the bus[0m
+D (9360) spi_master: device5 release bus[0m
+D (9364) spi_master: device5 locked the bus[0m
+D (9368) spi_master: device5 release bus[0m
+D (9372) spi_master: device5 locked the bus[0m
+D (9376) spi_master: device5 release bus[0m
+D (9380) spi_master: device5 locked the bus[0m
+D (9385) spi_master: device5 release bus[0m
+D (9388) spi_master: device5 locked the bus[0m
+D (9393) spi_master: device5 release bus[0m
+D (9397) spi_master: device5 locked the bus[0m
+D (9401) spi_master: device5 release bus[0m
+D (9405) spi_master: device5 locked the bus[0m
+D (9409) spi_master: device5 release bus[0m
+D (9413) spi_master: device5 locked the bus[0m
+D (9418) spi_master: device5 release bus[0m
+D (9421) spi_master: device5 locked the bus[0m
+D (9426) spi_master: device5 release bus[0m
+D (9430) spi_master: device5 locked the bus[0m
+D (9434) spi_master: device5 release bus[0m
+D (9438) spi_master: device5 locked the bus[0m
+D (9442) spi_master: device5 release bus[0m
+D (9446) spi_master: device5 locked the bus[0m
+D (9451) spi_master: device5 release bus[0m
+D (9454) spi_master: device5 locked the bus[0m
+D (9459) spi_master: device5 release bus[0m
+D (9463) spi_master: device5 locked the bus[0m
+D (9467) spi_master: device5 release bus[0m
+D (9471) spi_master: device5 locked the bus[0m
+D (9475) spi_master: device5 release bus[0m
+D (9479) spi_master: device5 locked the bus[0m
+D (9484) spi_master: device5 release bus[0m
+D (9487) spi_master: device5 locked the bus[0m
+D (9492) spi_master: device5 release bus[0m
+D (9496) spi_master: device5 locked the bus[0m
+D (9500) spi_master: device5 release bus[0m
+D (9504) spi_master: device5 locked the bus[0m
+D (9508) spi_master: device5 release bus[0m
+D (9512) spi_master: device5 locked the bus[0m
+D (9517) spi_master: device5 release bus[0m
+D (9520) spi_master: device5 locked the bus[0m
+D (9525) spi_master: device5 release bus[0m
+D (9529) spi_master: device5 locked the bus[0m
+D (9533) spi_master: device5 release bus[0m
+D (9537) spi_master: device5 locked the bus[0m
+D (9541) spi_master: device5 release bus[0m
+D (9545) spi_master: device5 locked the bus[0m
+D (9550) spi_master: device5 release bus[0m
+D (9553) spi_master: device5 locked the bus[0m
+D (9558) spi_master: device5 release bus[0m
+D (9562) spi_master: device5 locked the bus[0m
+D (9566) spi_master: device5 release bus[0m
+D (9570) spi_master: device5 locked the bus[0m
+D (9574) spi_master: device5 release bus[0m
+D (9578) spi_master: device5 locked the bus[0m
+D (9583) spi_master: device5 release bus[0m
+D (9586) spi_master: device5 locked the bus[0m
+D (9591) spi_master: device5 release bus[0m
+D (9595) spi_master: device5 locked the bus[0m
+D (9599) spi_master: device5 release bus[0m
+D (9603) spi_master: device5 locked the bus[0m
+D (9607) spi_master: device5 release bus[0m
+D (9611) spi_master: device5 locked the bus[0m
+D (9615) spi_master: device5 release bus[0m
+D (9619) spi_master: device5 locked the bus[0m
+D (9624) spi_master: device5 release bus[0m
+D (9628) spi_master: device5 locked the bus[0m
+D (9632) spi_master: device5 release bus[0m
+D (9636) spi_master: device5 locked the bus[0m
+D (9640) spi_master: device5 release bus[0m
+D (9644) spi_master: device5 locked the bus[0m
+D (9648) spi_master: device5 release bus[0m
+D (9652) spi_master: device5 locked the bus[0m
+D (9657) spi_master: device5 release bus[0m
+D (9661) spi_master: device5 locked the bus[0m
+D (9665) spi_master: device5 release bus[0m
+D (9669) spi_master: device5 locked the bus[0m
+D (9673) spi_master: device5 release bus[0m
+D (9677) spi_master: device5 locked the bus[0m
+D (9681) spi_master: device5 release bus[0m
+D (9685) spi_master: device5 locked the bus[0m
+D (9690) spi_master: device5 release bus[0m
+D (9694) spi_master: device5 locked the bus[0m
+D (9698) spi_master: device5 release bus[0m
+D (9702) spi_master: device5 locked the bus[0m
+D (9706) spi_master: device5 release bus[0m
+D (9710) spi_master: device5 locked the bus[0m
+D (9714) spi_master: device5 release bus[0m
+D (9718) spi_master: device5 locked the bus[0m
+D (9723) spi_master: device5 release bus[0m
+D (9727) spi_master: device5 locked the bus[0m
+D (9731) spi_master: device5 release bus[0m
+D (9735) spi_master: device5 locked the bus[0m
+D (9739) spi_master: device5 release bus[0m
+D (9743) spi_master: device5 locked the bus[0m
+D (9747) spi_master: device5 release bus[0m
+D (9751) spi_master: device5 locked the bus[0m
+D (9756) spi_master: device5 release bus[0m
+D (9760) spi_master: device5 locked the bus[0m
+D (9764) spi_master: device5 release bus[0m
+D (9768) spi_master: device5 locked the bus[0m
+D (9772) spi_master: device5 release bus[0m
+D (9776) spi_master: device5 locked the bus[0m
+D (9780) spi_master: device5 release bus[0m
+D (9784) spi_master: device5 locked the bus[0m
+D (9789) spi_master: device5 release bus[0m
+D (9793) spi_master: device5 locked the bus[0m
+D (9797) spi_master: device5 release bus[0m
+D (9801) spi_master: device5 locked the bus[0m
+D (9805) spi_master: device5 release bus[0m
+D (9809) spi_master: device5 locked the bus[0m
+D (9813) spi_master: device5 release bus[0m
+D (9817) spi_master: device5 locked the bus[0m
+D (9822) spi_master: device5 release bus[0m
+D (9826) spi_master: device5 locked the bus[0m
+D (9830) spi_master: device5 release bus[0m
+D (9834) spi_master: device5 locked the bus[0m
+D (9838) spi_master: device5 release bus[0m
+D (9842) spi_master: device5 locked the bus[0m
+D (9846) spi_master: device5 release bus[0m
+D (9850) spi_master: device5 locked the bus[0m
+D (9855) spi_master: device5 release bus[0m
+D (9859) spi_master: device5 locked the bus[0m
+D (9863) spi_master: device5 release bus[0m
+D (9867) spi_master: device5 locked the bus[0m
+D (9871) spi_master: device5 release bus[0m
+D (9875) spi_master: device5 locked the bus[0m
+D (9879) spi_master: device5 release bus[0m
+D (9883) spi_master: device5 locked the bus[0m
+D (9888) spi_master: device5 release bus[0m
+D (9891) spi_master: device5 locked the bus[0m
+D (9896) spi_master: device5 release bus[0m
+D (9900) spi_master: device5 locked the bus[0m
+D (9904) spi_master: device5 release bus[0m
+D (9908) spi_master: device5 locked the bus[0m
+D (9912) spi_master: device5 release bus[0m
+D (9916) spi_master: device5 locked the bus[0m
+D (9921) spi_master: device5 release bus[0m
+D (9924) spi_master: device5 locked the bus[0m
+D (9929) spi_master: device5 release bus[0m
+D (9933) spi_master: device5 locked the bus[0m
+D (9937) spi_master: device5 release bus[0m
+D (9941) spi_master: device5 locked the bus[0m
+D (9945) spi_master: device5 release bus[0m
+D (9949) spi_master: device5 locked the bus[0m
+D (9954) spi_master: device5 release bus[0m
+D (9957) spi_master: device5 locked the bus[0m
+D (9962) spi_master: device5 release bus[0m
+D (9966) spi_master: device5 locked the bus[0m
+D (9970) spi_master: device5 release bus[0m
+D (9974) spi_master: device5 locked the bus[0m
+D (9978) spi_master: device5 release bus[0m
+D (9982) spi_master: device5 locked the bus[0m
+D (9987) spi_master: device5 release bus[0m
+D (9990) spi_master: device5 locked the bus[0m
+D (9995) spi_master: device5 release bus[0m
+D (9999) spi_master: device5 locked the bus[0m
+D (10003) spi_master: device5 release bus[0m
+D (10007) spi_master: device5 locked the bus[0m
+D (10011) spi_master: device5 release bus[0m
+D (10015) spi_master: device5 locked the bus[0m
+D (10020) spi_master: device5 release bus[0m
+D (10024) spi_master: device5 locked the bus[0m
+D (10028) spi_master: device5 release bus[0m
+D (10032) spi_master: device5 locked the bus[0m
+D (10037) spi_master: device5 release bus[0m
+D (10041) spi_master: device5 locked the bus[0m
+D (10045) spi_master: device5 release bus[0m
+D (10049) spi_master: device5 locked the bus[0m
+D (10054) spi_master: device5 release bus[0m
+D (10058) spi_master: device5 locked the bus[0m
+D (10062) spi_master: device5 release bus[0m
+D (10066) spi_master: device5 locked the bus[0m
+D (10070) spi_master: device5 release bus[0m
+D (10074) spi_master: device5 locked the bus[0m
+D (10079) spi_master: device5 release bus[0m
+D (10083) spi_master: device5 locked the bus[0m
+D (10087) spi_master: device5 release bus[0m
+D (10091) spi_master: device5 locked the bus[0m
+D (10096) spi_master: device5 release bus[0m
+D (10100) spi_master: device5 locked the bus[0m
+D (10104) spi_master: device5 release bus[0m
+D (10108) spi_master: device5 locked the bus[0m
+D (10112) spi_master: device5 release bus[0m
+D (10116) spi_master: device5 locked the bus[0m
+D (10121) spi_master: device5 release bus[0m
+D (10125) spi_master: device5 locked the bus[0m
+D (10129) spi_master: device5 release bus[0m
+D (10133) spi_master: device5 locked the bus[0m
+D (10138) spi_master: device5 release bus[0m
+D (10142) spi_master: device5 locked the bus[0m
+D (10146) spi_master: device5 release bus[0m
+D (10150) spi_master: device5 locked the bus[0m
+D (10155) spi_master: device5 release bus[0m
+D (10159) spi_master: device5 locked the bus[0m
+D (10163) spi_master: device5 release bus[0m
+D (10167) spi_master: device5 locked the bus[0m
+D (10171) spi_master: device5 release bus[0m
+D (10175) spi_master: device5 locked the bus[0m
+D (10180) spi_master: device5 release bus[0m
+D (10184) spi_master: device5 locked the bus[0m
+D (10188) spi_master: device5 release bus[0m
+D (10192) spi_master: device5 locked the bus[0m
+D (10197) spi_master: device5 release bus[0m
+D (10201) spi_master: device5 locked the bus[0m
+D (10205) spi_master: device5 release bus[0m
+D (10209) spi_master: device5 locked the bus[0m
+D (10214) spi_master: device5 release bus[0m
+D (10217) spi_master: device5 locked the bus[0m
+D (10222) spi_master: device5 release bus[0m
+D (10226) spi_master: device5 locked the bus[0m
+D (10230) spi_master: device5 release bus[0m
+D (10234) spi_master: device5 locked the bus[0m
+D (10239) spi_master: device5 release bus[0m
+D (10243) spi_master: device5 locked the bus[0m
+D (10247) spi_master: device5 release bus[0m
+D (10251) spi_master: device5 locked the bus[0m
+D (10256) spi_master: device5 release bus[0m
+D (10260) spi_master: device5 locked the bus[0m
+D (10264) spi_master: device5 release bus[0m
+D (10268) spi_master: device5 locked the bus[0m
+D (10272) spi_master: device5 release bus[0m
+D (10276) spi_master: device5 locked the bus[0m
+D (10281) spi_master: device5 release bus[0m
+D (10285) spi_master: device5 locked the bus[0m
+D (10289) spi_master: device5 release bus[0m
+D (10293) spi_master: device5 locked the bus[0m
+D (10298) spi_master: device5 release bus[0m
+D (10302) spi_master: device5 locked the bus[0m
+D (10306) spi_master: device5 release bus[0m
+D (10310) spi_master: device5 locked the bus[0m
+D (10315) spi_master: device5 release bus[0m
+D (10319) spi_master: device5 locked the bus[0m
+D (10323) spi_master: device5 release bus[0m
+D (10327) spi_master: device5 locked the bus[0m
+D (10331) spi_master: device5 release bus[0m
+D (10335) spi_master: device5 locked the bus[0m
+D (10340) spi_master: device5 release bus[0m
+D (10344) spi_master: device5 locked the bus[0m
+D (10348) spi_master: device5 release bus[0m
+D (10352) spi_master: device5 locked the bus[0m
+D (10357) spi_master: device5 release bus[0m
+D (10361) spi_master: device5 locked the bus[0m
+D (10365) spi_master: device5 release bus[0m
+D (10369) spi_master: device5 locked the bus[0m
+D (10373) spi_master: device5 release bus[0m
+D (10377) spi_master: device5 locked the bus[0m
+D (10382) spi_master: device5 release bus[0m
+D (10386) spi_master: device5 locked the bus[0m
+D (10390) spi_master: device5 release bus[0m
+D (10394) spi_master: device5 locked the bus[0m
+D (10399) spi_master: device5 release bus[0m
+D (10403) spi_master: device5 locked the bus[0m
+D (10407) spi_master: device5 release bus[0m
+D (10411) spi_master: device5 locked the bus[0m
+D (10416) spi_master: device5 release bus[0m
+D (10420) spi_master: device5 locked the bus[0m
+D (10424) spi_master: device5 release bus[0m
+D (10428) spi_master: device5 locked the bus[0m
+D (10432) spi_master: device5 release bus[0m
+D (10436) spi_master: device5 locked the bus[0m
+D (10441) spi_master: device5 release bus[0m
+D (10445) spi_master: device5 locked the bus[0m
+D (10449) spi_master: device5 release bus[0m
+D (10453) spi_master: device5 locked the bus[0m
+D (10458) spi_master: device5 release bus[0m
+D (10462) spi_master: device5 locked the bus[0m
+D (10466) spi_master: device5 release bus[0m
+D (10470) spi_master: device5 locked the bus[0m
+D (10475) spi_master: device5 release bus[0m
+D (10478) spi_master: device5 locked the bus[0m
+D (10483) spi_master: device5 release bus[0m
+D (10487) spi_master: device5 locked the bus[0m
+D (10491) spi_master: device5 release bus[0m
+D (10495) spi_master: device5 locked the bus[0m
+D (10500) spi_master: device5 release bus[0m
+D (10504) spi_master: device5 locked the bus[0m
+D (10508) spi_master: device5 release bus[0m
+D (10512) spi_master: device5 locked the bus[0m
+D (10517) spi_master: device5 release bus[0m
+D (10521) spi_master: device5 locked the bus[0m
+D (10525) spi_master: device5 release bus[0m
+D (10529) spi_master: device5 locked the bus[0m
+D (10533) spi_master: device5 release bus[0m
+D (10537) spi_master: device5 locked the bus[0m
+D (10542) spi_master: device5 release bus[0m
+D (10546) spi_master: device5 locked the bus[0m
+D (10550) spi_master: device5 release bus[0m
+D (10554) spi_master: device5 locked the bus[0m
+D (10559) spi_master: device5 release bus[0m
+D (10563) spi_master: device5 locked the bus[0m
+D (10567) spi_master: device5 release bus[0m
+D (10571) spi_master: device5 locked the bus[0m
+D (10576) spi_master: device5 release bus[0m
+D (10580) spi_master: device5 locked the bus[0m
+D (10584) spi_master: device5 release bus[0m
+D (10588) spi_master: device5 locked the bus[0m
+D (10592) spi_master: device5 release bus[0m
+D (10596) spi_master: device5 locked the bus[0m
+D (10601) spi_master: device5 release bus[0m
+D (10605) spi_master: device5 locked the bus[0m
+D (10609) spi_master: device5 release bus[0m
+D (10613) spi_master: device5 locked the bus[0m
+D (10618) spi_master: device5 release bus[0m
+D (10622) spi_master: device5 locked the bus[0m
+D (10626) spi_master: device5 release bus[0m
+D (10630) spi_master: device5 locked the bus[0m
+D (10634) spi_master: device5 release bus[0m
+D (10638) spi_master: device5 locked the bus[0m
+D (10643) spi_master: device5 release bus[0m
+D (10647) spi_master: device5 locked the bus[0m
+D (10651) spi_master: device5 release bus[0m
+D (10655) spi_master: device5 locked the bus[0m
+D (10660) spi_master: device5 release bus[0m
+D (10664) spi_master: device5 locked the bus[0m
+D (10668) spi_master: device5 release bus[0m
+D (10672) spi_master: device5 locked the bus[0m
+D (10677) spi_master: device5 release bus[0m
+D (10681) spi_master: device5 locked the bus[0m
+D (10685) spi_master: device5 release bus[0m
+D (10689) spi_master: device5 locked the bus[0m
+D (10693) spi_master: device5 release bus[0m
+D (10697) spi_master: device5 locked the bus[0m
+D (10702) spi_master: device5 release bus[0m
+D (10706) spi_master: device5 locked the bus[0m
+D (10710) spi_master: device5 release bus[0m
+D (10714) spi_master: device5 locked the bus[0m
+D (10719) spi_master: device5 release bus[0m
+D (10723) spi_master: device5 locked the bus[0m
+D (10727) spi_master: device5 release bus[0m
+D (10731) spi_master: device5 locked the bus[0m
+D (10736) spi_master: device5 release bus[0m
+D (10739) spi_master: device5 locked the bus[0m
+D (10744) spi_master: device5 release bus[0m
+D (10748) spi_master: device5 locked the bus[0m
+D (10752) spi_master: device5 release bus[0m
+D (10756) spi_master: device5 locked the bus[0m
+D (10761) spi_master: device5 release bus[0m
+D (10765) spi_master: device5 locked the bus[0m
+D (10769) spi_master: device5 release bus[0m
+D (10773) spi_master: device5 locked the bus[0m
+D (10778) spi_master: device5 release bus[0m
+D (10782) spi_master: device5 locked the bus[0m
+D (10786) spi_master: device5 release bus[0m
+D (10790) spi_master: device5 locked the bus[0m
+D (10794) spi_master: device5 release bus[0m
+D (10798) spi_master: device5 locked the bus[0m
+D (10803) spi_master: device5 release bus[0m
+D (10807) spi_master: device5 locked the bus[0m
+D (10811) spi_master: device5 release bus[0m
+D (10815) spi_master: device5 locked the bus[0m
+D (10820) spi_master: device5 release bus[0m
+D (10824) spi_master: device5 locked the bus[0m
+D (10828) spi_master: device5 release bus[0m
+D (10832) spi_master: device5 locked the bus[0m
+D (10837) spi_master: device5 release bus[0m
+D (10841) spi_master: device5 locked the bus[0m
+D (10845) spi_master: device5 release bus[0m
+D (10849) spi_master: device5 locked the bus[0m
+D (10853) spi_master: device5 release bus[0m
+D (10857) spi_master: device5 locked the bus[0m
+D (10862) spi_master: device5 release bus[0m
+D (10866) spi_master: device5 locked the bus[0m
+D (10870) spi_master: device5 release bus[0m
+D (10874) spi_master: device5 locked the bus[0m
+D (10879) spi_master: device5 release bus[0m
+D (10883) spi_master: device5 locked the bus[0m
+D (10887) spi_master: device5 release bus[0m
+D (10891) spi_master: device5 locked the bus[0m
+D (10895) spi_master: device5 release bus[0m
+D (10899) spi_master: device5 locked the bus[0m
+D (10904) spi_master: device5 release bus[0m
+D (10908) spi_master: device5 locked the bus[0m
+D (10912) spi_master: device5 release bus[0m
+D (10916) spi_master: device5 locked the bus[0m
+D (10921) spi_master: device5 release bus[0m
+D (10925) spi_master: device5 locked the bus[0m
+D (10929) spi_master: device5 release bus[0m
+D (10933) spi_master: device5 locked the bus[0m
+D (10938) spi_master: device5 release bus[0m
+D (10942) spi_master: device5 locked the bus[0m
+D (10946) spi_master: device5 release bus[0m
+D (10950) spi_master: device5 locked the bus[0m
+D (10954) spi_master: device5 release bus[0m
+D (10958) spi_master: device5 locked the bus[0m
+D (10963) spi_master: device5 release bus[0m
+D (10967) spi_master: device5 locked the bus[0m
+D (10971) spi_master: device5 release bus[0m
+D (10975) spi_master: device5 locked the bus[0m
+D (10980) spi_master: device5 release bus[0m
+D (10984) spi_master: device5 locked the bus[0m
+D (10988) spi_master: device5 release bus[0m
+D (10992) spi_master: device5 locked the bus[0m
+D (10997) spi_master: device5 release bus[0m
+D (11000) spi_master: device5 locked the bus[0m
+D (11005) spi_master: device5 release bus[0m
+D (11009) spi_master: device5 locked the bus[0m
+D (11013) spi_master: device5 release bus[0m
+D (11017) spi_master: device5 locked the bus[0m
+D (11022) spi_master: device5 release bus[0m
+D (11026) spi_master: device5 locked the bus[0m
+D (11030) spi_master: device5 release bus[0m
+D (11034) spi_master: device5 locked the bus[0m
+D (11039) spi_master: device5 release bus[0m
+D (11043) spi_master: device5 locked the bus[0m
+D (11047) spi_master: device5 release bus[0m
+D (11051) spi_master: device5 locked the bus[0m
+D (11055) spi_master: device5 release bus[0m
+D (11059) spi_master: device5 locked the bus[0m
+D (11064) spi_master: device5 release bus[0m
+D (11068) spi_master: device5 locked the bus[0m
+D (11072) spi_master: device5 release bus[0m
+D (11076) spi_master: device5 locked the bus[0m
+D (11081) spi_master: device5 release bus[0m
+D (11085) spi_master: device5 locked the bus[0m
+D (11089) spi_master: device5 release bus[0m
+D (11093) spi_master: device5 locked the bus[0m
+D (11098) spi_master: device5 release bus[0m
+D (11102) spi_master: device5 locked the bus[0m
+D (11106) spi_master: device5 release bus[0m
+D (11110) spi_master: device5 locked the bus[0m
+D (11114) spi_master: device5 release bus[0m
+D (11118) spi_master: device5 locked the bus[0m
+D (11123) spi_master: device5 release bus[0m
+D (11127) spi_master: device5 locked the bus[0m
+D (11131) spi_master: device5 release bus[0m
+D (11135) spi_master: device5 locked the bus[0m
+D (11140) spi_master: device5 release bus[0m
+D (11144) spi_master: device5 locked the bus[0m
+D (11148) spi_master: device5 release bus[0m
+D (11152) spi_master: device5 locked the bus[0m
+D (11156) spi_master: device5 release bus[0m
+D (11160) spi_master: device5 locked the bus[0m
+D (11165) spi_master: device5 release bus[0m
+D (11169) spi_master: device5 locked the bus[0m
+D (11173) spi_master: device5 release bus[0m
+D (11177) spi_master: device5 locked the bus[0m
+D (11182) spi_master: device5 release bus[0m
+D (11186) spi_master: device5 locked the bus[0m
+D (11190) spi_master: device5 release bus[0m
+D (11194) spi_master: device5 locked the bus[0m
+D (11199) spi_master: device5 release bus[0m
+D (11203) spi_master: device5 locked the bus[0m
+D (11207) spi_master: device5 release bus[0m
+D (11211) spi_master: device5 locked the bus[0m
+D (11215) spi_master: device5 release bus[0m
+D (11219) spi_master: device5 locked the bus[0m
+D (11224) spi_master: device5 release bus[0m
+D (11228) spi_master: device5 locked the bus[0m
+D (11232) spi_master: device5 release bus[0m
+D (11236) spi_master: device5 locked the bus[0m
+D (11241) spi_master: device5 release bus[0m
+D (11245) spi_master: device5 locked the bus[0m
+D (11249) spi_master: device5 release bus[0m
+D (11253) spi_master: device5 locked the bus[0m
+D (11258) spi_master: device5 release bus[0m
+D (11261) spi_master: device5 locked the bus[0m
+D (11266) spi_master: device5 release bus[0m
+D (11270) spi_master: device5 locked the bus[0m
+D (11274) spi_master: device5 release bus[0m
+D (11278) spi_master: device5 locked the bus[0m
+D (11283) spi_master: device5 release bus[0m
+D (11287) spi_master: device5 locked the bus[0m
+D (11291) spi_master: device5 release bus[0m
+D (11295) spi_master: device5 locked the bus[0m
+D (11300) spi_master: device5 release bus[0m
+D (11304) spi_master: device5 locked the bus[0m
+D (11308) spi_master: device5 release bus[0m
+D (11312) spi_master: device5 locked the bus[0m
+D (11316) spi_master: device5 release bus[0m
+D (11320) spi_master: device5 locked the bus[0m
+D (11325) spi_master: device5 release bus[0m
+D (11329) spi_master: device5 locked the bus[0m
+D (11333) spi_master: device5 release bus[0m
+D (11337) spi_master: device5 locked the bus[0m
+D (11342) spi_master: device5 release bus[0m
+D (11346) spi_master: device5 locked the bus[0m
+D (11350) spi_master: device5 release bus[0m
+[0;31mE (11356) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (11356) task_wdt:  - IDLE0 (CPU 0)[0m
+[0;31mE (11356) task_wdt: Tasks currently running:[0m
+[0;31mE (11356) task_wdt: CPU 0: main[0m
+[0;31mE (11356) task_wdt: CPU 1: IDLE1[0m
+[0;31mE (11356) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200F25A:0x3FC94640 0x4200F66C:0x3FC94660 0x40378591:0x3FC94690 0x42007B12:0x3FC9A7B0 0x4200828D:0x3FC9A7E0 0x42009059:0x3FC9A810 0x420075AA:0x3FC9A830 0x42001A30:0x3FC9A850 0x42009059:0x3FC9A870 0x420075AA:0x3FC9A890 0x420126ED:0x3FC9A8B0 0x4201092A:0x3FC9A8E0 0x42010D6D:0x3FC9A900 0x4201180B:0x3FC9A980 0x40380BF3:0x3FC9A9B0 0x40377ED1:0x3FC9AA10 0x4200ADFC:0x3FC9AA30 0x4200B0D9:0x3FC9AAE0 0x4200B278:0x3FC9AB10 0x4200AC70:0x3FC9AB30 0x42006F67:0x3FC9AB80 0x42016EAE:0x3FC9ABB0
+
+D (11354) spi_master: device5 locked the bus[0m
+D (11436) spi_master: device5 release bus[0m
+D (11440) spi_master: device5 locked the bus[0m
+D (11444) spi_master: device5 release bus[0m
+D (11448) spi_master: device5 locked the bus[0m
+D (11453) spi_master: device5 release bus[0m
+D (11457) spi_master: device5 locked the bus[0m
+D (11461) spi_master: device5 release bus[0m
+D (11465) spi_master: device5 locked the bus[0m
+D (11469) spi_master: device5 release bus[0m
+D (11473) spi_master: device5 locked the bus[0m
+D (11478) spi_master: device5 release bus[0m
+D (11482) spi_master: device5 locked the bus[0m
+D (11486) spi_master: device5 release bus[0m
+D (11490) spi_master: device5 locked the bus[0m
+D (11495) spi_master: device5 release bus[0m
+D (11499) spi_master: device5 locked the bus[0m
+D (11503) spi_master: device5 release bus[0m
+D (11507) spi_master: device5 locked the bus[0m
+D (11511) spi_master: device5 release bus[0m
+D (11515) spi_master: device5 locked the bus[0m
+D (11520) spi_master: device5 release bus[0m
+D (11524) spi_master: device5 locked the bus[0m
+D (11528) spi_master: device5 release bus[0m
+D (11532) spi_master: device5 locked the bus[0m
+D (11537) spi_master: device5 release bus[0m
+D (11541) spi_master: device5 locked the bus[0m
+D (11545) spi_master: device5 release bus[0m
+D (11549) spi_master: device5 locked the bus[0m
+D (11554) spi_master: device5 release bus[0m
+D (11558) spi_master: device5 locked the bus[0m
+D (11562) spi_master: device5 release bus[0m
+D (11566) spi_master: device5 locked the bus[0m
+D (11570) spi_master: device5 release bus[0m
+D (11574) spi_master: device5 locked the bus[0m
+D (11579) spi_master: device5 release bus[0m
+D (11583) spi_master: device5 locked the bus[0m
+D (11587) spi_master: device5 release bus[0m
+D (11591) spi_master: device5 locked the bus[0m
+D (11596) spi_master: device5 release bus[0m
+D (11600) spi_master: device5 locked the bus[0m
+D (11604) spi_master: device5 release bus[0m
+D (11608) spi_master: device5 locked the bus[0m
+D (11613) spi_master: device5 release bus[0m
+D (11616) spi_master: device5 locked the bus[0m
+D (11621) spi_master: device5 release bus[0m
+D (11625) spi_master: device5 locked the bus[0m
+D (11629) spi_master: device5 release bus[0m
+D (11633) spi_master: device5 locked the bus[0m
+D (11638) spi_master: device5 release bus[0m
+D (11642) spi_master: device5 locked the bus[0m
+D (11646) spi_master: device5 release bus[0m
+D (11650) spi_master: device5 locked the bus[0m
+D (11655) spi_master: device5 release bus[0m
+D (11659) spi_master: device5 locked the bus[0m
+D (11663) spi_master: device5 release bus[0m
+D (11667) spi_master: device5 locked the bus[0m
+D (11671) spi_master: device5 release bus[0m
+D (11675) spi_master: device5 locked the bus[0m
+D (11680) spi_master: device5 release bus[0m
+D (11684) spi_master: device5 locked the bus[0m
+D (11688) spi_master: device5 release bus[0m
+D (11692) spi_master: device5 locked the bus[0m
+D (11697) spi_master: device5 release bus[0m
+D (11701) spi_master: device5 locked the bus[0m
+D (11705) spi_master: device5 release bus[0m
+D (11709) spi_master: device5 locked the bus[0m
+D (11714) spi_master: device5 release bus[0m
+D (11718) spi_master: device5 locked the bus[0m
+D (11722) spi_master: device5 release bus[0m
+D (11726) spi_master: device5 locked the bus[0m
+D (11730) spi_master: device5 release bus[0m
+D (11734) spi_master: device5 locked the bus[0m
+D (11739) spi_master: device5 release bus[0m
+D (11743) spi_master: device5 locked the bus[0m
+D (11747) spi_master: device5 release bus[0m
+D (11751) spi_master: device5 locked the bus[0m
+D (11756) spi_master: device5 release bus[0m
+D (11760) spi_master: device5 locked the bus[0m
+D (11764) spi_master: device5 release bus[0m
+D (11768) spi_master: device5 locked the bus[0m
+D (11772) spi_master: device5 release bus[0m
+D (11776) spi_master: device5 locked the bus[0m
+D (11781) spi_master: device5 release bus[0m
+D (11785) spi_master: device5 locked the bus[0m
+D (11789) spi_master: device5 release bus[0m
+D (11793) spi_master: device5 locked the bus[0m
+D (11798) spi_master: device5 release bus[0m
+D (11802) spi_master: device5 locked the bus[0m
+D (11806) spi_master: device5 release bus[0m
+D (11810) spi_master: device5 locked the bus[0m
+D (11815) spi_master: device5 release bus[0m
+D (11819) spi_master: device5 locked the bus[0m
+D (11823) spi_master: device5 release bus[0m
+D (11827) spi_master: device5 locked the bus[0m
+D (11831) spi_master: device5 release bus[0m
+D (11835) spi_master: device5 locked the bus[0m
+D (11840) spi_master: device5 release bus[0m
+D (11844) spi_master: device5 locked the bus[0m
+D (11848) spi_master: device5 release bus[0m
+D (11852) spi_master: device5 locked the bus[0m
+D (11857) spi_master: device5 release bus[0m
+D (11861) spi_master: device5 locked the bus[0m
+D (11865) spi_master: device5 release bus[0m
+D (11869) spi_master: device5 locked the bus[0m
+D (11874) spi_master: device5 release bus[0m
+D (11877) spi_master: device5 locked the bus[0m
+D (11882) spi_master: device5 release bus[0m
+D (11886) spi_master: device5 locked the bus[0m
+D (11890) spi_master: device5 release bus[0m
+D (11894) spi_master: device5 locked the bus[0m
+D (11899) spi_master: device5 release bus[0m
+D (11903) spi_master: device5 locked the bus[0m
+D (11907) spi_master: device5 release bus[0m
+D (11911) spi_master: device5 locked the bus[0m
+D (11916) spi_master: device5 release bus[0m
+D (11920) spi_master: device5 locked the bus[0m
+D (11924) spi_master: device5 release bus[0m
+D (11928) spi_master: device5 locked the bus[0m
+D (11932) spi_master: device5 release bus[0m
+D (11936) spi_master: device5 locked the bus[0m
+D (11941) spi_master: device5 release bus[0m
+D (11945) spi_master: device5 locked the bus[0m
+D (11949) spi_master: device5 release bus[0m
+D (11953) spi_master: device5 locked the bus[0m
+D (11958) spi_master: device5 release bus[0m
+D (11962) spi_master: device5 locked the bus[0m
+D (11966) spi_master: device5 release bus[0m
+D (11970) spi_master: device5 locked the bus[0m
+D (11975) spi_master: device5 release bus[0m
+D (11979) spi_master: device5 locked the bus[0m
+D (11983) spi_master: device5 release bus[0m
+D (11987) spi_master: device5 locked the bus[0m
+D (11991) spi_master: device5 release bus[0m
+D (11995) spi_master: device5 locked the bus[0m
+D (12000) spi_master: device5 release bus[0m
+D (12004) spi_master: device5 locked the bus[0m
+D (12008) spi_master: device5 release bus[0m
+D (12012) spi_master: device5 locked the bus[0m
+D (12017) spi_master: device5 release bus[0m
+D (12021) spi_master: device5 locked the bus[0m
+D (12025) spi_master: device5 release bus[0m
+D (12029) spi_master: device5 locked the bus[0m
+D (12033) spi_master: device5 release bus[0m
+D (12037) spi_master: device5 locked the bus[0m
+D (12042) spi_master: device5 release bus[0m
+D (12046) spi_master: device5 locked the bus[0m
+D (12050) spi_master: device5 release bus[0m
+D (12054) spi_master: device5 locked the bus[0m
+D (12059) spi_master: device5 release bus[0m
+D (12063) spi_master: device5 locked the bus[0m
+D (12067) spi_master: device5 release bus[0m
+D (12071) spi_master: device5 locked the bus[0m
+D (12076) spi_master: device5 release bus[0m
+D (12080) spi_master: device5 locked the bus[0m
+D (12084) spi_master: device5 release bus[0m
+D (12088) spi_master: device5 locked the bus[0m
+D (12092) spi_master: device5 release bus[0m
+D (12096) spi_master: device5 locked the bus[0m
+D (12101) spi_master: device5 release bus[0m
+D (12105) spi_master: device5 locked the bus[0m
+D (12109) spi_master: device5 release bus[0m
+D (12113) spi_master: device5 locked the bus[0m
+D (12118) spi_master: device5 release bus[0m
+D (12122) spi_master: device5 locked the bus[0m
+D (12126) spi_master: device5 release bus[0m
+D (12130) spi_master: device5 locked the bus[0m
+D (12135) spi_master: device5 release bus[0m
+D (12138) spi_master: device5 locked the bus[0m
+D (12143) spi_master: device5 release bus[0m
+D (12147) spi_master: device5 locked the bus[0m
+D (12151) spi_master: device5 release bus[0m
+D (12155) spi_master: device5 locked the bus[0m
+D (12160) spi_master: device5 release bus[0m
+D (12164) spi_master: device5 locked the bus[0m
+D (12168) spi_master: device5 release bus[0m
+D (12172) spi_master: device5 locked the bus[0m
+D (12177) spi_master: device5 release bus[0m
+D (12181) spi_master: device5 locked the bus[0m
+D (12185) spi_master: device5 release bus[0m
+D (12189) spi_master: device5 locked the bus[0m
+D (12193) spi_master: device5 release bus[0m
+D (12197) spi_master: device5 locked the bus[0m
+D (12202) spi_master: device5 release bus[0m
+D (12206) spi_master: device5 locked the bus[0m
+D (12210) spi_master: device5 release bus[0m
+D (12214) spi_master: device5 locked the bus[0m
+D (12219) spi_master: device5 release bus[0m
+D (12223) spi_master: device5 locked the bus[0m
+D (12227) spi_master: device5 release bus[0m
+D (12231) spi_master: device5 locked the bus[0m
+D (12236) spi_master: device5 release bus[0m
+D (12240) spi_master: device5 locked the bus[0m
+D (12244) spi_master: device5 release bus[0m
+D (12248) spi_master: device5 locked the bus[0m
+D (12252) spi_master: device5 release bus[0m
+D (12256) spi_master: device5 locked the bus[0m
+D (12261) spi_master: device5 release bus[0m
+D (12265) spi_master: device5 locked the bus[0m
+D (12269) spi_master: device5 release bus[0m
+D (12273) spi_master: device5 locked the bus[0m
+D (12278) spi_master: device5 release bus[0m
+D (12282) spi_master: device5 locked the bus[0m
+D (12286) spi_master: device5 release bus[0m
+D (12290) spi_master: device5 locked the bus[0m
+D (12294) spi_master: device5 release bus[0m
+D (12298) spi_master: device5 locked the bus[0m
+D (12303) spi_master: device5 release bus[0m
+D (12307) spi_master: device5 locked the bus[0m
+D (12311) spi_master: device5 release bus[0m
+D (12315) spi_master: device5 locked the bus[0m
+D (12320) spi_master: device5 release bus[0m
+D (12324) spi_master: device5 locked the bus[0m
+D (12328) spi_master: device5 release bus[0m
+D (12332) spi_master: device5 locked the bus[0m
+D (12337) spi_master: device5 release bus[0m
+D (12341) spi_master: device5 locked the bus[0m
+D (12345) spi_master: device5 release bus[0m
+D (12349) spi_master: device5 locked the bus[0m
+D (12353) spi_master: device5 release bus[0m
+D (12357) spi_master: device5 locked the bus[0m
+D (12362) spi_master: device5 release bus[0m
+D (12366) spi_master: device5 locked the bus[0m
+D (12370) spi_master: device5 release bus[0m
+D (12374) spi_master: device5 locked the bus[0m
+D (12379) spi_master: device5 release bus[0m
+D (12383) spi_master: device5 locked the bus[0m
+D (12387) spi_master: device5 release bus[0m
+D (12391) spi_master: device5 locked the bus[0m
+D (12396) spi_master: device5 release bus[0m
+D (12399) spi_master: device5 locked the bus[0m
+D (12404) spi_master: device5 release bus[0m
+D (12408) spi_master: device5 locked the bus[0m
+D (12412) spi_master: device5 release bus[0m
+D (12416) spi_master: device5 locked the bus[0m
+D (12421) spi_master: device5 release bus[0m
+D (12425) spi_master: device5 locked the bus[0m
+D (12429) spi_master: device5 release bus[0m
+D (12433) spi_master: device5 locked the bus[0m
+D (12438) spi_master: device5 release bus[0m
+D (12442) spi_master: device5 locked the bus[0m
+D (12446) spi_master: device5 release bus[0m
+D (12450) spi_master: device5 locked the bus[0m
+D (12454) spi_master: device5 release bus[0m
+D (12458) spi_master: device5 locked the bus[0m
+D (12463) spi_master: device5 release bus[0m
+D (12467) spi_master: device5 locked the bus[0m
+D (12471) spi_master: device5 release bus[0m
+D (12475) spi_master: device5 locked the bus[0m
+D (12480) spi_master: device5 release bus[0m
+D (12484) spi_master: device5 locked the bus[0m
+D (12488) spi_master: device5 release bus[0m
+D (12492) spi_master: device5 locked the bus[0m
+D (12497) spi_master: device5 release bus[0m
+D (12501) spi_master: device5 locked the bus[0m
+D (12505) spi_master: device5 release bus[0m
+D (12509) spi_master: device5 locked the bus[0m
+D (12513) spi_master: device5 release bus[0m
+D (12517) spi_master: device5 locked the bus[0m
+D (12522) spi_master: device5 release bus[0m
+D (12526) spi_master: device5 locked the bus[0m
+D (12530) spi_master: device5 release bus[0m
+D (12534) spi_master: device5 locked the bus[0m
+D (12539) spi_master: device5 release bus[0m
+D (12543) spi_master: device5 locked the bus[0m
+D (12547) spi_master: device5 release bus[0m
+D (12551) spi_master: device5 locked the bus[0m
+D (12555) spi_master: device5 release bus[0m
+D (12559) spi_master: device5 locked the bus[0m
+D (12564) spi_master: device5 release bus[0m
+D (12568) spi_master: device5 locked the bus[0m
+D (12572) spi_master: device5 release bus[0m
+D (12576) spi_master: device5 locked the bus[0m
+D (12581) spi_master: device5 release bus[0m
+D (12585) spi_master: device5 locked the bus[0m
+D (12589) spi_master: device5 release bus[0m
+D (12593) spi_master: device5 locked the bus[0m
+D (12598) spi_master: device5 release bus[0m
+D (12602) spi_master: device5 locked the bus[0m
+D (12606) spi_master: device5 release bus[0m
+D (12610) spi_master: device5 locked the bus[0m
+D (12614) spi_master: device5 release bus[0m
+D (12618) spi_master: device5 locked the bus[0m
+D (12623) spi_master: device5 release bus[0m
+D (12627) spi_master: device5 locked the bus[0m
+D (12631) spi_master: device5 release bus[0m
+D (12635) spi_master: device5 locked the bus[0m
+D (12640) spi_master: device5 release bus[0m
+D (12644) spi_master: device5 locked the bus[0m
+D (12648) spi_master: device5 release bus[0m
+D (12652) spi_master: device5 locked the bus[0m
+D (12657) spi_master: device5 release bus[0m
+D (12660) spi_master: device5 locked the bus[0m
+D (12665) spi_master: device5 release bus[0m
+D (12669) spi_master: device5 locked the bus[0m
+D (12673) spi_master: device5 release bus[0m
+D (12677) spi_master: device5 locked the bus[0m
+D (12682) spi_master: device5 release bus[0m
+D (12686) spi_master: device5 locked the bus[0m
+D (12690) spi_master: device5 release bus[0m
+D (12694) spi_master: device5 locked the bus[0m
+D (12699) spi_master: device5 release bus[0m
+D (12703) spi_master: device5 locked the bus[0m
+D (12707) spi_master: device5 release bus[0m
+D (12711) spi_master: device5 locked the bus[0m
+D (12715) spi_master: device5 release bus[0m
+D (12719) spi_master: device5 locked the bus[0m
+D (12724) spi_master: device5 release bus[0m
+D (12728) spi_master: device5 locked the bus[0m
+D (12732) spi_master: device5 release bus[0m
+D (12736) spi_master: device5 locked the bus[0m
+D (12741) spi_master: device5 release bus[0m
+D (12745) spi_master: device5 locked the bus[0m
+D (12749) spi_master: device5 release bus[0m
+D (12753) spi_master: device5 locked the bus[0m
+D (12758) spi_master: device5 release bus[0m
+D (12762) spi_master: device5 locked the bus[0m
+D (12766) spi_master: device5 release bus[0m
+D (12770) spi_master: device5 locked the bus[0m
+D (12774) spi_master: device5 release bus[0m
+D (12778) spi_master: device5 locked the bus[0m
+D (12783) spi_master: device5 release bus[0m
+D (12787) spi_master: device5 locked the bus[0m
+D (12791) spi_master: device5 release bus[0m
+D (12795) spi_master: device5 locked the bus[0m
+D (12800) spi_master: device5 release bus[0m
+D (12804) spi_master: device5 locked the bus[0m
+D (12808) spi_master: device5 release bus[0m
+D (12812) spi_master: device5 locked the bus[0m
+D (12816) spi_master: device5 release bus[0m
+D (12820) spi_master: device5 locked the bus[0m
+D (12825) spi_master: device5 release bus[0m
+D (12829) spi_master: device5 locked the bus[0m
+D (12833) spi_master: device5 release bus[0m
+D (12837) spi_master: device5 locked the bus[0m
+D (12842) spi_master: device5 release bus[0m
+D (12846) spi_master: device5 locked the bus[0m
+D (12850) spi_master: device5 release bus[0m
+D (12854) spi_master: device5 locked the bus[0m
+D (12859) spi_master: device5 release bus[0m
+D (12863) spi_master: device5 locked the bus[0m
+D (12867) spi_master: device5 release bus[0m
+D (12871) spi_master: device5 locked the bus[0m
+D (12875) spi_master: device5 release bus[0m
+D (12879) spi_master: device5 locked the bus[0m
+D (12884) spi_master: device5 release bus[0m
+D (12888) spi_master: device5 locked the bus[0m
+D (12892) spi_master: device5 release bus[0m
+D (12896) spi_master: device5 locked the bus[0m
+D (12901) spi_master: device5 release bus[0m
+D (12905) spi_master: device5 locked the bus[0m
+D (12909) spi_master: device5 release bus[0m
+D (12913) spi_master: device5 locked the bus[0m
+D (12918) spi_master: device5 release bus[0m
+D (12921) spi_master: device5 locked the bus[0m
+D (12926) spi_master: device5 release bus[0m
+D (12930) spi_master: device5 locked the bus[0m
+D (12934) spi_master: device5 release bus[0m
+D (12938) spi_master: device5 locked the bus[0m
+D (12943) spi_master: device5 release bus[0m
+D (12947) spi_master: device5 locked the bus[0m
+D (12951) spi_master: device5 release bus[0m
+D (12955) spi_master: device5 locked the bus[0m
+D (12960) spi_master: device5 release bus[0m
+D (12964) spi_master: device5 locked the bus[0m
+D (12968) spi_master: device5 release bus[0m
+D (12972) spi_master: device5 locked the bus[0m
+D (12976) spi_master: device5 release bus[0m
+D (12980) spi_master: device5 locked the bus[0m
+D (12985) spi_master: device5 release bus[0m
+D (12989) spi_master: device5 locked the bus[0m
+D (12993) spi_master: device5 release bus[0m
+D (12997) spi_master: device5 locked the bus[0m
+D (13002) spi_master: device5 release bus[0m
+D (13006) spi_master: device5 locked the bus[0m
+D (13010) spi_master: device5 release bus[0m
+D (13014) spi_master: device5 locked the bus[0m
+D (13019) spi_master: device5 release bus[0m
+D (13023) spi_master: device5 locked the bus[0m
+D (13027) spi_master: device5 release bus[0m
+D (13031) spi_master: device5 locked the bus[0m
+D (13035) spi_master: device5 release bus[0m
+D (13039) spi_master: device5 locked the bus[0m
+D (13044) spi_master: device5 release bus[0m
+D (13048) spi_master: device5 locked the bus[0m
+D (13052) spi_master: device5 release bus[0m
+D (13056) spi_master: device5 locked the bus[0m
+D (13061) spi_master: device5 release bus[0m
+D (13065) spi_master: device5 locked the bus[0m
+D (13069) spi_master: device5 release bus[0m
+D (13073) spi_master: device5 locked the bus[0m
+D (13077) spi_master: device5 release bus[0m
+D (13081) spi_master: device5 locked the bus[0m
+D (13086) spi_master: device5 release bus[0m
+D (13090) spi_master: device5 locked the bus[0m
+D (13094) spi_master: device5 release bus[0m
+D (13098) spi_master: device5 locked the bus[0m
+D (13103) spi_master: device5 release bus[0m
+D (13107) spi_master: device5 locked the bus[0m
+D (13111) spi_master: device5 release bus[0m
+D (13115) spi_master: device5 locked the bus[0m
+D (13120) spi_master: device5 release bus[0m
+D (13124) spi_master: device5 locked the bus[0m
+D (13128) spi_master: device5 release bus[0m
+D (13132) spi_master: device5 locked the bus[0m
+D (13136) spi_master: device5 release bus[0m
+D (13140) spi_master: device5 locked the bus[0m
+D (13145) spi_master: device5 release bus[0m
+D (13149) spi_master: device5 locked the bus[0m
+D (13153) spi_master: device5 release bus[0m
+D (13157) spi_master: device5 locked the bus[0m
+D (13162) spi_master: device5 release bus[0m
+D (13166) spi_master: device5 locked the bus[0m
+D (13170) spi_master: device5 release bus[0m
+D (13174) spi_master: device5 locked the bus[0m
+D (13179) spi_master: device5 release bus[0m
+D (13182) spi_master: device5 locked the bus[0m
+D (13187) spi_master: device5 release bus[0m
+D (13191) spi_master: device5 locked the bus[0m
+D (13195) spi_master: device5 release bus[0m
+D (13199) spi_master: device5 locked the bus[0m
+D (13204) spi_master: device5 release bus[0m
+D (13208) spi_master: device5 locked the bus[0m
+D (13212) spi_master: device5 release bus[0m
+D (13216) spi_master: device5 locked the bus[0m
+D (13221) spi_master: device5 release bus[0m
+D (13225) spi_master: device5 locked the bus[0m
+D (13229) spi_master: device5 release bus[0m
+D (13233) spi_master: device5 locked the bus[0m
+D (13237) spi_master: device5 release bus[0m
+D (13241) spi_master: device5 locked the bus[0m
+D (13246) spi_master: device5 release bus[0m
+D (13250) spi_master: device5 locked the bus[0m
+D (13254) spi_master: device5 release bus[0m
+D (13258) spi_master: device5 locked the bus[0m
+D (13263) spi_master: device5 release bus[0m
+D (13267) spi_master: device5 locked the bus[0m
+D (13271) spi_master: device5 release bus[0m
+D (13275) spi_master: device5 locked the bus[0m
+D (13280) spi_master: device5 release bus[0m
+D (13284) spi_master: device5 locked the bus[0m
+D (13288) spi_master: device5 release bus[0m
+D (13292) spi_master: device5 locked the bus[0m
+D (13296) spi_master: device5 release bus[0m
+D (13300) spi_master: device5 locked the bus[0m
+D (13305) spi_master: device5 release bus[0m
+D (13309) spi_master: device5 locked the bus[0m
+D (13313) spi_master: device5 release bus[0m
+D (13317) spi_master: device5 locked the bus[0m
+D (13322) spi_master: device5 release bus[0m
+D (13326) spi_master: device5 locked the bus[0m
+D (13330) spi_master: device5 release bus[0m
+D (13334) spi_master: device5 locked the bus[0m
+D (13338) spi_master: device5 release bus[0m
+D (13342) spi_master: device5 locked the bus[0m
+D (13347) spi_master: device5 release bus[0m
+D (13351) spi_master: device5 locked the bus[0m
+D (13355) spi_master: device5 release bus[0m
+D (13359) spi_master: device5 locked the bus[0m
+D (13364) spi_master: device5 release bus[0m
+D (13368) spi_master: device5 locked the bus[0m
+D (13372) spi_master: device5 release bus[0m
+D (13376) spi_master: device5 locked the bus[0m
+D (13381) spi_master: device5 release bus[0m
+D (13385) spi_master: device5 locked the bus[0m
+D (13389) spi_master: device5 release bus[0m
+D (13393) spi_master: device5 locked the bus[0m
+D (13397) spi_master: device5 release bus[0m
+D (13401) spi_master: device5 locked the bus[0m
+D (13406) spi_master: device5 release bus[0m
+D (13410) spi_master: device5 locked the bus[0m
+D (13414) spi_master: device5 release bus[0m
+D (13418) spi_master: device5 locked the bus[0m
+D (13423) spi_master: device5 release bus[0m
+D (13427) spi_master: device5 locked the bus[0m
+D (13431) spi_master: device5 release bus[0m
+D (13435) spi_master: device5 locked the bus[0m
+D (13440) spi_master: device5 release bus[0m
+D (13443) spi_master: device5 locked the bus[0m
+D (13448) spi_master: device5 release bus[0m
+D (13452) spi_master: device5 locked the bus[0m
+D (13456) spi_master: device5 release bus[0m
+D (13460) spi_master: device5 locked the bus[0m
+D (13465) spi_master: device5 release bus[0m
+D (13469) spi_master: device5 locked the bus[0m
+D (13473) spi_master: device5 release bus[0m
+D (13477) spi_master: device5 locked the bus[0m
+D (13482) spi_master: device5 release bus[0m
+D (13486) spi_master: device5 locked the bus[0m
+D (13490) spi_master: device5 release bus[0m
+D (13494) spi_master: device5 locked the bus[0m
+D (13498) spi_master: device5 release bus[0m
+D (13502) spi_master: device5 locked the bus[0m
+D (13507) spi_master: device5 release bus[0m
+D (13511) spi_master: device5 locked the bus[0m
+D (13515) spi_master: device5 release bus[0m
+D (13519) spi_master: device5 locked the bus[0m
+D (13524) spi_master: device5 release bus[0m
+D (13528) spi_master: device5 locked the bus[0m
+D (13532) spi_master: device5 release bus[0m
+D (13536) spi_master: device5 locked the bus[0m
+D (13541) spi_master: device5 release bus[0m
+D (13545) spi_master: device5 locked the bus[0m
+D (13549) spi_master: device5 release bus[0m
+D (13553) spi_master: device5 locked the bus[0m
+D (13557) spi_master: device5 release bus[0m
+D (13561) spi_master: device5 locked the bus[0m
+D (13566) spi_master: device5 release bus[0m
+D (13570) spi_master: device5 locked the bus[0m
+D (13574) spi_master: device5 release bus[0m
+D (13578) spi_master: device5 locked the bus[0m
+D (13583) spi_master: device5 release bus[0m
+D (13587) spi_master: device5 locked the bus[0m
+D (13591) spi_master: device5 release bus[0m
+D (13595) spi_master: device5 locked the bus[0m
+D (13599) spi_master: device5 release bus[0m
+D (13603) spi_master: device5 locked the bus[0m
+D (13608) spi_master: device5 release bus[0m
+D (13612) spi_master: device5 locked the bus[0m
+D (13616) spi_master: device5 release bus[0m
+D (13620) spi_master: device5 locked the bus[0m
+D (13625) spi_master: device5 release bus[0m
+D (13629) spi_master: device5 locked the bus[0m
+D (13633) spi_master: device5 release bus[0m
+D (13637) spi_master: device5 locked the bus[0m
+D (13642) spi_master: device5 release bus[0m
+D (13646) spi_master: device5 locked the bus[0m
+D (13650) spi_master: device5 release bus[0m
+D (13654) spi_master: device5 locked the bus[0m
+D (13658) spi_master: device5 release bus[0m
+D (13662) spi_master: device5 locked the bus[0m
+D (13667) spi_master: device5 release bus[0m
+D (13671) spi_master: device5 locked the bus[0m
+D (13675) spi_master: device5 release bus[0m
+D (13679) spi_master: device5 locked the bus[0m
+D (13684) spi_master: device5 release bus[0m
+D (13688) spi_master: device5 locked the bus[0m
+D (13692) spi_master: device5 release bus[0m
+D (13696) spi_master: device5 locked the bus[0m
+D (13701) spi_master: device5 release bus[0m
+D (13704) spi_master: device5 locked the bus[0m
+D (13709) spi_master: device5 release bus[0m
+D (13713) spi_master: device5 locked the bus[0m
+D (13717) spi_master: device5 release bus[0m
+D (13721) spi_master: device5 locked the bus[0m
+D (13726) spi_master: device5 release bus[0m
+D (13730) spi_master: device5 locked the bus[0m
+D (13734) spi_master: device5 release bus[0m
+D (13738) spi_master: device5 locked the bus[0m
+D (13743) spi_master: device5 release bus[0m
+D (13747) spi_master: device5 locked the bus[0m
+D (13751) spi_master: device5 release bus[0m
+D (13755) spi_master: device5 locked the bus[0m
+D (13759) spi_master: device5 release bus[0m
+D (13763) spi_master: device5 locked the bus[0m
+D (13768) spi_master: device5 release bus[0m
+D (13772) spi_master: device5 locked the bus[0m
+D (13776) spi_master: device5 release bus[0m
+D (13780) spi_master: device5 locked the bus[0m
+D (13785) spi_master: device5 release bus[0m
+D (13789) spi_master: device5 locked the bus[0m
+D (13793) spi_master: device5 release bus[0m
+D (13797) spi_master: device5 locked the bus[0m
+D (13802) spi_master: device5 release bus[0m
+D (13806) spi_master: device5 locked the bus[0m
+D (13810) spi_master: device5 release bus[0m
+D (13814) spi_master: device5 locked the bus[0m
+D (13818) spi_master: device5 release bus[0m
+D (13822) spi_master: device5 locked the bus[0m
+D (13827) spi_master: device5 release bus[0m
+D (13831) spi_master: device5 locked the bus[0m
+D (13835) spi_master: device5 release bus[0m
+D (13839) spi_master: device5 locked the bus[0m
+D (13844) spi_master: device5 release bus[0m
+D (13848) spi_master: device5 locked the bus[0m
+D (13852) spi_master: device5 release bus[0m
+D (13856) spi_master: device5 locked the bus[0m
+D (13860) spi_master: device5 release bus[0m
+D (13864) spi_master: device5 locked the bus[0m
+D (13869) spi_master: device5 release bus[0m
+D (13873) spi_master: device5 locked the bus[0m
+D (13877) spi_master: device5 release bus[0m
+D (13881) spi_master: device5 locked the bus[0m
+D (13886) spi_master: device5 release bus[0m
+D (13890) spi_master: device5 locked the bus[0m
+D (13894) spi_master: device5 release bus[0m
+D (13898) spi_master: device5 locked the bus[0m
+D (13903) spi_master: device5 release bus[0m
+D (13907) spi_master: device5 locked the bus[0m
+D (13911) spi_master: device5 release bus[0m
+D (13915) spi_master: device5 locked the bus[0m
+D (13919) spi_master: device5 release bus[0m
+D (13923) spi_master: device5 locked the bus[0m
+D (13928) spi_master: device5 release bus[0m
+D (13932) spi_master: device5 locked the bus[0m
+D (13936) spi_master: device5 release bus[0m
+D (13940) spi_master: device5 locked the bus[0m
+D (13945) spi_master: device5 release bus[0m
+D (13949) spi_master: device5 locked the bus[0m
+D (13953) spi_master: device5 release bus[0m
+D (13957) spi_master: device5 locked the bus[0m
+D (13962) spi_master: device5 release bus[0m
+[0;32mI (13965) epd: Buffer send complete[0m
+[0;32mI (13980) epd: CMD DTM send[0m
+D (13980) spi_master: device5 locked the bus[0m
+D (13980) spi_master: device5 release bus[0m
+[0;32mI (13992) epd: CMD POwerON send[0m
+D (13992) spi_master: device5 locked the bus[0m
+D (13992) spi_master: device5 release bus[0m
+D (14004) spi_master: device5 locked the bus[0m
+D (14004) spi_master: device5 release bus[0m
+D (14014) spi_master: device5 locked the bus[0m
+D (14014) spi_master: device5 release bus[0m
+[0;32mI (14014) epd: refresh done[0m
+[0;32mI (14014) main: Display update finished[0m
+[0;32mI (14019) main: Putting display into sleep mode...[0m
+[0;32mI (14024) main: Display test completed[0m
+[0;32mI (14029) main: Framebuffer freed[0m

@@ -1,0 +1,34 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /workspace/tesserae-device-photopainter-7.3-bin/build/bootloader && /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /workspace/tesserae-device-photopainter-7.3-bin/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/src/CMakeFiles/__idf_src.dir/main.c.obj
+[5/9] Linking C static library esp-idf/src/libsrc.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+NOTE: /opt/esp/idf/components/bt/host/nimble/Kconfig.in:1421: 
+BT_NIMBLE_MESH_PROVISIONER: 'default 0' is not a valid bool value (only 'y' and 
+'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/fatfs/Kconfig:230: FATFS_PRINT_LLI: 'default 0' is
+not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/fatfs/Kconfig:235: FATFS_PRINT_FLOAT: 'default 0' 
+is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 
+'n'.
+NOTE: 
+/workspace/tesserae-device-photopainter-7.3-bin/components/sd_card_cxx/Kconfig:2
+4: SDCARD_SDMMC_CUSTOM_PINS: 'default true' is not a valid bool value (only 'y' 
+and 'n' are allowed). Value is treated as 'n'.
+NOTE: 
+/workspace/tesserae-device-photopainter-7.3-bin/components/sd_card_cxx/Kconfig:6
+4: SDMMC_DEBUG_PIN_CONNECTIONS: 'default false' is not a valid bool value (only 
+'y' and 'n' are allowed). Value is treated as 'n'.
+[7/9] Linking CXX executable tesserae-photopainter-7.3-bin-client.elf
+[8/9] Generating binary image from built executable
+esptool v5.3.1
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+Generated /workspace/tesserae-device-photopainter-7.3-bin/build/tesserae-photopainter-7.3-bin-client.bin
+[9/9] cd /workspace/tesserae-device-photopainter-7.3-bin/build && /opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python /opt/esp/idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /workspace/tesserae-device-photopainter-7.3-bin/build/partition_table/partition-table.bin /workspace/tesserae-device-photopainter-7.3-bin/build/tesserae-photopainter-7.3-bin-client.bin
+tesserae-photopainter-7.3-bin-client.bin binary size 0x4cd10 bytes. Smallest app partition is 0x300000 bytes. 0x2b32f0 bytes (90%) free.

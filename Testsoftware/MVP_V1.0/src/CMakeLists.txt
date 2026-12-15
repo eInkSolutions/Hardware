@@ -1,0 +1,20 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "epd_driver.c"
+        "bq25601.c"
+    INCLUDE_DIRS
+        "."
+        "../include"
+    REQUIRES
+        driver
+        esp_driver_gpio
+        esp_driver_i2c
+        esp_driver_spi
+        esp_driver_usb_serial_jtag
+        esp_timer
+        freertos
+        mbedtls
+        nvs_flash
+        sd_card_cxx
+)

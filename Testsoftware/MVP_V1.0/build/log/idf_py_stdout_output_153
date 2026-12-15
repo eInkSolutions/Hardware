@@ -1,0 +1,15 @@
+Command: ninja all
+[0/1] Re-running CMake...
+-- Component directory /opt/esp/idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- ccache will be used for faster recompilation
+-- git rev-parse returned 'fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+NOTE: Manifest files have changed, solving dependencies.
+...NOTE: Updating lock file at /workspace/tesserae-device-photopainter-7.3-bin/dependencies.lock
+NOTE: Processing 2 dependencies:
+NOTE: [1/2] espressif/mdns (1.14.1)
+NOTE: [2/2] idf (6.0.2)
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs

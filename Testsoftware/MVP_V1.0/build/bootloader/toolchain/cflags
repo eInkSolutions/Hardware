@@ -1,0 +1,5 @@
+"-specs=/workspace/tesserae-device-photopainter-7.3-bin/build/bootloader/specs/picolibc.specs"
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero

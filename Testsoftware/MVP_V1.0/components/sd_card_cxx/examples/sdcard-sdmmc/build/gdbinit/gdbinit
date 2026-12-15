@@ -1,0 +1,2 @@
+source /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/gdbinit/symbols
+source /workspace/components/sd_card_cxx/examples/sdcard-sdmmc/build/gdbinit/connect

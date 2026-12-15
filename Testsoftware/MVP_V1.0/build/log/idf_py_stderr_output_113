@@ -1,0 +1,2 @@
+Command: ninja all
+ninja: error: '/workspace/tesserae-device-photopainter-7.3-bin/src/pmic.c', needed by 'esp-idf/src/CMakeFiles/__idf_src.dir/pmic.c.obj', missing and no known rule to make it

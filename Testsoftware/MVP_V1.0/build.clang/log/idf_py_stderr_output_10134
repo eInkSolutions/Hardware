@@ -1,0 +1,11 @@
+Command: cmake -G Ninja -B /workspace/tesserae-device-photopainter-7.3-bin/build.clang -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/opt/esp/tools/python_env/idf6.0_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=True /workspace/tesserae-device-photopainter-7.3-bin
+NOTE: /opt/esp/idf/components/bt/host/nimble/Kconfig.in:1421: BT_NIMBLE_MESH_PROVISIONER: 'default 0' is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/bt/controller/esp32/Kconfig.in:177: BTDM_CTRL_LEGACY_AUTH_VENDOR_EVT_EFF: 'default 0' is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/fatfs/Kconfig:230: FATFS_PRINT_LLI: 'default 0' is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+NOTE: /opt/esp/idf/components/fatfs/Kconfig:235: FATFS_PRINT_FLOAT: 'default 0' is not a valid bool value (only 'y' and 'n' are allowed). Value is treated as 'n'.
+Loading defaults file /workspace/tesserae-device-photopainter-7.3-bin/sdkconfig.defaults...
+NOTE: unknown kconfig symbol 'SPIRAM_MODE_OCT' assigned to 'y' in /workspace/tesserae-device-photopainter-7.3-bin/sdkconfig.defaults
+NOTE: unknown kconfig symbol 'MQTT_PROTOCOL_311' assigned to 'y' in /workspace/tesserae-device-photopainter-7.3-bin/sdkconfig.defaults
+NOTE: Kconfig parser version: 1
+NOTE: Kconfig defaults policy: use sdkconfig
+NOTE: Status: Finished successfully
